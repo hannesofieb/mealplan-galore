@@ -1,0 +1,73 @@
+{
+  "id": "veggie-festive-sarnies",
+  "name": "Veggie Festive Sarnies",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DRuFUB1ijaX/",
+  "image": "images/recipes/veggie-festive-sarnies.jpg",
+  "servings": "2-4",
+  "time": "30 min",
+  "meal_type": "dinner",
+  "leftover_lunch": true,
+  "season": [
+    "winter"
+  ],
+  "tags": [
+    "vegetarian",
+    "festive",
+    "comfort",
+    "budget"
+  ],
+  "ingredients": {
+    "protein": [
+      "0.5 block halloumi"
+    ],
+    "grains_and_carbs": [
+      "handful baby potatoes",
+      "100g sage & onion stuffing mix",
+      "1 white baguette"
+    ],
+    "vegetables": [
+      "3 small shallots",
+      "handful rocket"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp mayo",
+      "1 tbsp oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic"
+    ],
+    "pantry": [
+      "2 tbsp cranberry sauce",
+      "1 tbsp gravy granules (optional)",
+      "1 tsp onion powder",
+      "1 tsp dried parsley",
+      "1 tsp rosemary",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Dice baby potatoes and drizzle with oil. Season with garlic, onion powder, parsley, rosemary, salt and pepper. Air fry at 180°C for 15 minutes.",
+    "Make up stuffing mix with boiling water (and optional butter). Roll into balls and add to the air fryer after 15 minutes. Cook for a further 10–15 minutes.",
+    "Slice shallots and fry in oil until soft.",
+    "Slice halloumi and add to the same pan. When browning, brush with cranberry sauce and keep flipping until caramelised.",
+    "Halve the baguette, drizzle with oil and grill or air fry for a couple of minutes.",
+    "Assemble: spread mayo and rocket with cranberry-glazed halloumi on one side; cranberry sauce, potatoes, shallots and stuffing balls on the other.",
+    "Optional: make up a little gravy with granules and serve on the side for dipping."
+  ],
+  "bulk_up": "Use more potatoes, the full block of halloumi and all of the stuffing mix. Use a full-sized baguette.",
+  "bulk_down": null,
+  "storage": "Store extras in the fridge and reheat in oven or air fryer before assembling a fresh sarnie.",
+  "notes": "The gravy dipping sauce is optional but highly recommended. Butter in the stuffing is optional — creator adds it because her mum does.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "alternative_proteins": [
+    "turkey breast",
+    "pulled pork",
+    "smoked salmon",
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "teriyaki-tofu-noodle-bowls",
+  "name": "Teriyaki Tofu Noodle Bowls",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DTNWnPQCv91/",
+  "image": "images/recipes/teriyaki-tofu-noodle-bowls.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "asian-inspired",
+    "meal-prep",
+    "budget",
+    "girl-dinner"
+  ],
+  "ingredients": {
+    "protein": [
+      "300g super firm tofu",
+      "2 eggs"
+    ],
+    "grains_and_carbs": [
+      "2 nests dried noodles"
+    ],
+    "vegetables": [
+      "2 pak choi",
+      "handful tenderstem broccoli"
+    ],
+    "dairy_and_fats": [
+      "1 tsp oil"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "3 tbsp cornflour",
+      "2 tbsp teriyaki sauce",
+      "1 tsp sesame seeds",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Squeeze moisture out of tofu with a paper towel.",
+    "Add cornflour to a lidded container and season with salt and pepper. Break tofu into chunks, add to the container, put the lid on and shake well to coat.",
+    "Air fry tofu at 180°C for 15 minutes until crispy.",
+    "Meanwhile prep veggies and boil eggs for 6 minutes. Transfer eggs to cold water until ready to peel.",
+    "Heat a little oil in a pan. Add crispy tofu and 1 tbsp teriyaki sauce. Cook until sticky, adding sesame seeds. Push to one side of the pan.",
+    "Cook noodles as per packet instructions. Add broccoli to the noodle water for the last couple of minutes.",
+    "Add pak choi and par-boiled broccoli to the tofu pan. Flash fry with a splash of water if needed.",
+    "Add 1 tsp teriyaki sauce to the bottom of each bowl. Add noodles and mix well.",
+    "Top with sticky teriyaki tofu, veggies and halved boiled egg. Finish with sesame seeds."
+  ],
+  "bulk_up": "You'll have enough noodles, eggs and teriyaki — double the tofu and veggies.",
+  "bulk_down": null,
+  "storage": "Airtight container in fridge. Reheat thoroughly in microwave.",
+  "notes": "The shake-in-a-container method for coating tofu in cornflour is very effective and less messy than tossing in a bowl. Teriyaki goes in both the pan and the bowl — key to flavour at both stages.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "twin": {
+    "twin_id": "tofu-fried-rice",
+    "twin_reason": "Both are tofu-based Asian-inspired bowls. The fried rice is quicker and uses pantry staples; the teriyaki noodles are slightly more hands-on but very satisfying."
+  },
+  "alternative_proteins": [
+    "chicken breast",
+    "beef strips",
+    "prawns"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "marry-me-butterbean-potato-bowls",
+  "name": "Marry Me Butterbean Potato Bowls",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DQoiQBsCto1/",
+  "image": "images/recipes/marry-me-butterbean-potato-bowls.jpg",
+  "servings": "3",
+  "time": "30 min",
+  "meal_type": "dinner",
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "gluten-free",
+    "meal-prep",
+    "freezer-friendly",
+    "budget"
+  ],
+  "ingredients": {
+    "protein": [
+      "500g butter beans (drained)"
+    ],
+    "grains_and_carbs": [
+      "4 white potatoes"
+    ],
+    "vegetables": [
+      "1 white onion",
+      "handful of spinach",
+      "tenderstem broccoli (side)"
+    ],
+    "dairy_and_fats": [
+      "2 tbsp crème fraîche",
+      "handful mature cheddar (grated)",
+      "olive oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "70g sun-dried tomatoes",
+      "handful fresh basil"
+    ],
+    "pantry": [
+      "1 tbsp tomato puree",
+      "0.5 veggie stock cube",
+      "1 tsp smoked paprika",
+      "1 tsp garlic granules",
+      "1 tsp mixed herbs",
+      "1 tsp cayenne pepper",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Chop potatoes into small chunks. Drizzle with olive oil, garlic granules, smoked paprika, salt and pepper. Air fry for 30 minutes.",
+    "Dice onion and fry in oil until soft, then add garlic.",
+    "Add tomato puree and diced sun-dried tomatoes and cook for a few minutes.",
+    "Add drained butter beans and season with smoked paprika, mixed herbs, cayenne pepper, salt and pepper. Mix well.",
+    "Add half a veggie stock cube with 100–200ml water, adding slowly until at desired consistency.",
+    "Once simmering, stir through crème fraîche, basil and spinach.",
+    "Top with grated cheddar and serve layered over the air-fried potato chunks.",
+    "Serve with air-fried tenderstem broccoli on the side."
+  ],
+  "bulk_up": "More butter beans and more potatoes.",
+  "bulk_down": null,
+  "storage": "Fridge up to 3 days or freeze.",
+  "notes": null,
+  "season_note": "Available year-round — season tags are suggestions only",
+  "alternative_proteins": [
+    "chicken thigh (sliced)",
+    "chorizo",
+    "bacon lardons"
+  ]
+}

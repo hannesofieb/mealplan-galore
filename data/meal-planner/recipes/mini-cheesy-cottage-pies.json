@@ -1,0 +1,89 @@
+{
+  "id": "mini-cheesy-cottage-pies",
+  "name": "Mini Cheesy Cottage Pies",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/reel/DVi0X3jioKZ/",
+  "image": "images/recipes/mini-cheesy-cottage-pies.jpg",
+  "servings": "2",
+  "time": "45 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "comfort",
+    "meal-prep",
+    "budget",
+    "girl-dinner",
+    "winter",
+    "bake"
+  ],
+  "ingredients": {
+    "protein": [
+      "80g mince"
+    ],
+    "grains_and_carbs": [
+      "2 white potatoes (diced, for mash)"
+    ],
+    "vegetables": [
+      "1 white onion (finely diced)",
+      "1 small carrot (finely diced)",
+      "4-5 mushrooms (diced)",
+      "handful frozen peas (optional)",
+      "tenderstem broccoli (side)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp butter (optional)",
+      "splash of milk (optional)",
+      "1 tbsp mayo",
+      "handful mature cheddar (grated)",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic"
+    ],
+    "pantry": [
+      "0.25 veggie stock cube (200ml stock)",
+      "2 tbsp gravy granules",
+      "1 tbsp tomato puree",
+      "1 tbsp ketchup or BBQ sauce",
+      "1 tsp marmite (optional)",
+      "1 tsp mixed herbs",
+      "1 tsp dried rosemary",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Dice potatoes and boil until soft. Drain and set aside.",
+    "Finely dice onion and carrot. Sweat in olive oil for 5–10 minutes. Add diced mushrooms.",
+    "Once veg is soft, add minced garlic, mixed herbs and dried rosemary, then add veggie mince.",
+    "Add veggie stock with around 200ml water.",
+    "Add gravy granules, tomato puree, salt and pepper, ketchup or BBQ sauce, marmite and frozen peas if using. Mix well and simmer, adding water if needed.",
+    "Mash potatoes with butter, mayo, milk and salt and pepper until smooth.",
+    "Spoon mince into mini pie dishes. Top with mashed potato and cover with grated cheddar.",
+    "Bake in air fryer or oven for around 20 minutes until golden.",
+    "Serve with tenderstem broccoli on the side."
+  ],
+  "bulk_up": "More veg and the rest of the veggie mince.",
+  "bulk_down": null,
+  "storage": "Airtight container in fridge. Reheat in microwave — gets better the longer it sits.",
+  "notes": "Marmite adds a deep umami base — optional but recommended. For the mash, just mayo will work if you don't have butter or milk. Works well in individual ramekins or any small oven-safe dish.",
+  "twin": {
+    "twin_id": "cheesy-mushroom-sausage-pot-pie",
+    "twin_reason": "Both are veggie comfort pies — one with a bread topping, one with mashed potato. Same cosy winter energy, different format."
+  },
+  "alternative_proteins": [
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "salmon-ceviche",
+  "name": "Salmon Ceviche with Mango, Avocado & Sriracha Dressing",
+  "source_account": "@baregodt",
+  "source_url": "https://www.instagram.com/p/DOK_bAODCVL/",
+  "image": "images/recipes/salmon-ceviche.jpg",
+  "servings": "2-3",
+  "time": "20 min + 10-15 min marinating",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "gluten-free",
+    "high-protein",
+    "hosting",
+    "girl-dinner",
+    "summer",
+    "no-cook"
+  ],
+  "original_language": "Norwegian",
+  "original_title": "Lakseceviche",
+  "alternative_proteins": [
+    "sea bass (raw, lime-cured)",
+    "scallops",
+    "tuna"
+  ],
+  "ingredients": {
+    "protein": [
+      "300g fresh salmon (diced into small cubes)"
+    ],
+    "grains_and_carbs": [
+      "nachochips (to serve)"
+    ],
+    "vegetables": [
+      "2 ripe avocados (diced small)",
+      "1 large red onion (finely chopped)",
+      "handful cherry tomatoes (halved or quartered)",
+      "fresh coriander (chopped, to garnish)"
+    ],
+    "dairy_and_fats": [
+      "300g sour cream (for sriracha dressing)"
+    ],
+    "aromatics": [
+      "juice of 2 limes (for marinating salmon)",
+      "juice of 1 lime (for vegetables)"
+    ],
+    "pantry": [
+      "1 mango (diced small)",
+      "1 pomegranate (seeds removed)",
+      "1-2 tbsp sriracha (for dressing, adjust to heat preference)",
+      "1 tbsp lime juice (for dressing)",
+      "pinch of salt",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Dice salmon into small cubes and place in a bowl. Squeeze juice of 2 limes over the salmon, mix well to coat evenly. Marinate in fridge for 10–15 minutes until salmon turns opaque.",
+    "Meanwhile, dice avocado, mango and red onion into small pieces. Halve cherry tomatoes. Combine in a bowl with the juice of 1 lime. Season with salt and pepper.",
+    "Remove pomegranate seeds and gently fold into the vegetable mix.",
+    "Make sriracha dressing: mix sour cream, sriracha, lime juice and a pinch of salt. Adjust sriracha to taste.",
+    "Once salmon is marinated, drain most of the lime juice and gently fold salmon into the vegetable and fruit mixture.",
+    "Serve with nachos on the side, sriracha dressing as a dip or topping, and fresh coriander to garnish."
+  ],
+  "bulk_up": "Easily scales — double all quantities for hosting 6.",
+  "bulk_down": "Halve quantities for 1 portion.",
+  "storage": "Best eaten same day — lime continues to cook the salmon and the avocado browns. If prepping ahead, keep components separate and combine max 1 hour before serving.",
+  "notes": "Creator makes this at least once a week. The mango and pomegranate combination with the salmon is what makes this distinctive. The sriracha sour cream dressing is optional but highly recommended as a dip. Use very fresh salmon only.",
+  "twin": {
+    "twin_id": "fresh-shrimp-ceviche",
+    "twin_reason": "Both are lime-cured ceviche dishes — shrimp vs salmon. Both great for hosting in summer. The salmon version adds mango and pomegranate for a tropical twist."
+  }
+}

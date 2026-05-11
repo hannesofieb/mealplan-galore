@@ -1,0 +1,68 @@
+{
+  "id": "creamy-boursin-sausage-sprout-pasta",
+  "name": "Creamy Boursin, Sausage & Sprout Pasta",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DR1ze1UilRO/",
+  "image": "images/recipes/creamy-boursin-sausage-sprout-pasta.jpg",
+  "servings": "3",
+  "time": "20 min",
+  "meal_type": "dinner",
+  "leftover_lunch": true,
+  "season": [
+    "winter"
+  ],
+  "tags": [
+    "vegetarian",
+    "pasta",
+    "comfort",
+    "festive",
+    "budget",
+    "quick"
+  ],
+  "ingredients": {
+    "protein": [
+      "6-8 sausages"
+    ],
+    "grains_and_carbs": [
+      "200g pasta"
+    ],
+    "vegetables": [
+      "4 small shallots",
+      "150g brussels sprouts (finely shredded)"
+    ],
+    "dairy_and_fats": [
+      "150g boursin",
+      "1 tbsp crème fraîche",
+      "handful mature cheddar (grated)",
+      "1 tbsp oil"
+    ],
+    "aromatics": [
+      "1 lemon (juice)"
+    ],
+    "pantry": [
+      "crispy fried onions (optional topping)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Remove skins from sausages and cook in olive oil, breaking into pieces until browned. Remove from pan and set aside.",
+    "Boil pasta and save a large mug of pasta water before draining.",
+    "Add shallots to the same pan and cook for a few minutes. Add finely shredded sprouts and a splash of water.",
+    "Season generously with salt and pepper and cook for around 5 minutes.",
+    "Add sausage back to the pan.",
+    "Stir through boursin and pasta water to create a creamy sauce. Add crème fraîche and mix well.",
+    "Add drained pasta and combine. Loosen with more pasta water if needed. Add lemon juice.",
+    "Top with grated cheddar and optional crispy fried onions.",
+    "Grill for 5 minutes until golden and bubbling."
+  ],
+  "bulk_up": "More pasta, more sprouts and another dollop of crème fraîche easily makes 4 portions. Serve with garlic baguette.",
+  "bulk_down": null,
+  "storage": "Fridge in an airtight container for up to 3 days.",
+  "notes": "Finely shredding the sprouts is key — it makes them cook quickly and integrates them into the pasta much better than halving them. Crispy onions are optional but add great texture.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "alternative_proteins": [
+    "bacon lardons",
+    "pancetta",
+    "chicken thigh (sliced)"
+  ]
+}

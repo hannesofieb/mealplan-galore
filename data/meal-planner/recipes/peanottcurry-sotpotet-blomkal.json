@@ -1,0 +1,84 @@
+{
+  "id": "peanottcurry-sotpotet-blomkal",
+  "name": "Peanut Butter Curry with Sweet Potato and Cauliflower",
+  "original_title": "Peanøttcurry med søtpotet og blomkål",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/peanottcurry-med-sotpotet-og-blomkal/",
+  "image": "images/recipes/peanottcurry-sotpotet-blomkal.jpg",
+  "servings": "2",
+  "time": "40 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "high-protein",
+    "comfort",
+    "budget",
+    "meal-prep",
+    "freezer-friendly"
+  ],
+  "alternative_proteins": [
+    "chicken thigh (diced)",
+    "prawns",
+    "tofu (pressed, cubed)"
+  ],
+  "ingredients": {
+    "protein": [
+      "400g tin chickpeas (drained) or extra firm tofu"
+    ],
+    "grains_and_carbs": [
+      "rice or naan (to serve)"
+    ],
+    "vegetables": [
+      "0.5 red onion (diced)",
+      "250g sweet potato (cubed)",
+      "0.5 head cauliflower (in florets)",
+      "400g tin chopped tomatoes"
+    ],
+    "dairy_and_fats": [
+      "3 tbsp peanut butter",
+      "200ml coconut milk",
+      "1 tbsp neutral oil"
+    ],
+    "aromatics": [
+      "2 garlic cloves (minced)",
+      "1 tsp fresh ginger (grated)",
+      "fresh coriander (to serve)",
+      "juice of 0.5 lime"
+    ],
+    "pantry": [
+      "1 tbsp red or yellow curry paste",
+      "1 tsp cumin",
+      "1 tsp turmeric",
+      "0.5 tsp chilli flakes",
+      "salt & pepper",
+      "100ml water or vegetable stock"
+    ]
+  },
+  "steps": [
+    "Fry red onion in neutral oil until soft. Add garlic, ginger, curry paste, cumin, turmeric and chilli flakes. Cook for 2 minutes until fragrant.",
+    "Add cubed sweet potato and cauliflower florets. Stir to coat in spices.",
+    "Pour in chopped tomatoes, coconut milk and water/stock. Stir in peanut butter until dissolved.",
+    "Add chickpeas or tofu. Bring to a simmer and cook for 20-25 minutes until sweet potato is tender.",
+    "Add lime juice and season with salt and pepper.",
+    "Serve with rice or naan and fresh coriander."
+  ],
+  "bulk_up": "Double all quantities — freezes very well.",
+  "bulk_down": null,
+  "storage": "Fridge 4 days or freeze. One of the best batch-cook curries.",
+  "notes": "Peanut butter dissolves into the sauce creating a rich, creamy texture. Thai red curry paste gives more heat; yellow curry paste is milder. Adjust chilli to taste.",
+  "twin": {
+    "twin_id": "roasted-sweet-potato-paneer-curry",
+    "twin_reason": "Both are sweet potato-based curries with a creamy sauce — peanut butter and coconut vs paneer. Same warming comfort format."
+  }
+}

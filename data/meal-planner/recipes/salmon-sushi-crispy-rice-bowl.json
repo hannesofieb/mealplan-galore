@@ -1,0 +1,77 @@
+{
+  "id": "salmon-sushi-crispy-rice-bowl",
+  "name": "Salmon Sushi Crispy Rice Bowl",
+  "source_account": "@faithsfresh",
+  "source_url": "https://www.instagram.com/p/DJaj630Jep4/",
+  "image": "images/recipes/salmon-sushi-crispy-rice-bowl.jpg",
+  "servings": "2",
+  "time": "70 min (includes 1 hour rice cooling)",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "girl-dinner",
+    "hosting",
+    "asian-inspired",
+    "air-fryer"
+  ],
+  "alternative_proteins": [
+    "tuna (raw sashimi-grade, diced — skip the air fry)",
+    "prawns (air fry 8-10 min)",
+    "tofu (press, cube, air fry)",
+    "chicken breast (diced)"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g salmon fillet (skin removed, cubed)"
+    ],
+    "grains_and_carbs": [
+      "200g (240ml) rice"
+    ],
+    "vegetables": [
+      "240ml cucumber (sliced)",
+      "0.5 avocado (sliced or cubed)",
+      "0.5 cup edamame (cooked, shelled)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp oil (for rice)",
+      "1 tbsp olive oil (for salmon)",
+      "2 tbsp mayo",
+      "1-2 tsp sriracha (for spicy mayo)"
+    ],
+    "aromatics": [
+      "garlic powder (for salmon)",
+      "onion powder (for salmon)",
+      "paprika (for salmon)",
+      "pinch of cayenne pepper (for salmon)"
+    ],
+    "pantry": [
+      "2 tbsp soy sauce or coconut aminos (for rice)"
+    ]
+  },
+  "steps": [
+    "Cook rice as per packet instructions. Spread onto a large plate or tray and leave to cool for at least 1 hour — this is essential.",
+    "Once cooled, mix rice with 1 tbsp oil and 2 tbsp soy sauce until evenly coated. Spread onto a lined baking sheet.",
+    "Bake at 200°C for 45 minutes or until browned and crispy.",
+    "Season cubed salmon with olive oil, garlic powder, onion powder, paprika and a pinch of cayenne.",
+    "Air fry salmon at 215°C for 15–18 minutes until cooked through.",
+    "Mix mayo and sriracha together to make spicy mayo.",
+    "Assemble bowls: sliced cucumber, edamame, avocado, cooked salmon and crispy rice. Top with spicy mayo."
+  ],
+  "bulk_up": "More salmon and double the rice — easy to scale.",
+  "bulk_down": "Half quantities for 1 portion.",
+  "storage": "Keep crispy rice separate — goes soggy if dressed. Best assembled fresh.",
+  "notes": "The 1-hour rice cooling step is non-negotiable for crispy rice — warm rice steams instead of crisping. A simpler, bowl-format version of the salmon crispy rice bites (which are fried into individual portions). This is the quicker weeknight version.",
+  "twin": {
+    "twin_id": "salmon-crispy-rice-bites",
+    "twin_reason": "Both are salmon and crispy rice dishes with similar garnishes. The bites are fried into individual portions for hosting; this is the baked bowl version — same flavours, much less effort."
+  }
+}

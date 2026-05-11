@@ -1,0 +1,85 @@
+{
+  "id": "tandoori-paneer-loaded-naans",
+  "name": "Tandoori Paneer Loaded Naans",
+  "source_account": "@emsbalance",
+  "source_url": "https://emsbalance.substack.com/p/week-8-babe-on-a-budget",
+  "image": "images/recipes/tandoori-paneer-loaded-naans.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "spicy",
+    "quick",
+    "budget",
+    "girl-dinner",
+    "air-fryer"
+  ],
+  "alternative_proteins": [
+    "chicken thigh (marinated)",
+    "lamb (diced)",
+    "prawns",
+    "beef mince",
+    "lamb mince",
+    "chicken mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 block paneer (diced)"
+    ],
+    "grains_and_carbs": [
+      "2 peshwari naans"
+    ],
+    "vegetables": [
+      "1 red onion (diced)",
+      "1 bell pepper (diced)",
+      "cucumber (diced, to serve)",
+      "baby plum tomatoes (to serve)",
+      "fresh coriander (to serve)",
+      "fresh red chilli (to serve)"
+    ],
+    "dairy_and_fats": [
+      "2-3 tbsp yoghurt (for marinade)",
+      "1 tbsp yoghurt (for dressing)"
+    ],
+    "aromatics": [
+      "1 tsp minced ginger",
+      "1 tsp minced garlic",
+      "juice of 0.5 lemon",
+      "1 tsp dried mint"
+    ],
+    "pantry": [
+      "2 tsp tandoori seasoning",
+      "2 tbsp mango chutney",
+      "salt & pepper",
+      "red food colouring (optional)"
+    ]
+  },
+  "steps": [
+    "Dice paneer, red onion and bell pepper.",
+    "Mix yoghurt with tandoori seasoning, minced ginger and garlic, lemon juice and salt and pepper. Add optional red food colouring.",
+    "Toss diced veg and paneer in the marinade until fully coated.",
+    "Air fry for 15 minutes, turning halfway. Keep an eye on them — they can catch quickly.",
+    "Make yoghurt dressing: mix yoghurt with dried mint, a splash of lemon juice, salt and pepper.",
+    "Dice cucumber, tomatoes, fresh chilli and coriander.",
+    "Warm naans: lay on a baking dish, sprinkle with a little water and warm in the oven or under the grill.",
+    "Wrap naan in foil, layer with yoghurt dressing, tandoori paneer mix, mango chutney, fresh veg and coriander. Wrap and serve."
+  ],
+  "bulk_up": "Extra veggies — plenty in the food shop already.",
+  "bulk_down": null,
+  "storage": "Store tandoori mix in fridge. Reheat in microwave and assemble with a fresh naan.",
+  "notes": "Peshwari naans are specifically recommended — the slight sweetness works really well against the spiced tandoori. Red food colouring gives the classic tandoori look but is purely aesthetic. Don't over-cook in the air fryer — paneer becomes tough if overdone.",
+  "twin": {
+    "twin_id": "tofu-potato-chickpea-curry-naan",
+    "twin_reason": "Both are naan-based Indian-spiced dishes served with yoghurt and mango chutney. Paneer tandoori vs tofu and chickpea curry — same occasion, different spice route."
+  }
+}

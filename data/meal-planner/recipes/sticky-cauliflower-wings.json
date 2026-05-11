@@ -1,0 +1,75 @@
+{
+  "id": "sticky-cauliflower-wings",
+  "name": "Sticky Cauliflower Wings",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/",
+  "image": "images/recipes/sticky-cauliflower-wings.jpg",
+  "servings": "2 as a side, 1 as a main",
+  "time": "25 min",
+  "meal_type": [
+    "snack",
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "girl-dinner",
+    "budget",
+    "flexible",
+    "air-fryer",
+    "hosting"
+  ],
+  "flexibility_note": "The sauce is completely interchangeable — Korean hot sauce, buffalo, hot honey, sweet & sour, teriyaki all work. Use whatever you have.",
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [
+      "0.5 cup plain flour",
+      "1 tbsp panko breadcrumbs (optional)"
+    ],
+    "vegetables": [
+      "0.5 head cauliflower (broken into small florets)"
+    ],
+    "dairy_and_fats": [
+      "oil spray",
+      "mayonnaise (for dressing, optional)"
+    ],
+    "aromatics": [
+      "lemon juice (for dressing)",
+      "1 tsp dried parsley"
+    ],
+    "pantry": [
+      "3 tbsp sauce of choice (Korean hot sauce, buffalo, hot honey, teriyaki, sweet & sour)",
+      "1 tsp smoked paprika",
+      "1 tsp onion powder",
+      "1 tsp cayenne pepper",
+      "1 tsp dried parsley",
+      "1 tsp sesame seeds",
+      "salt & pepper",
+      "0.5 cup water (for batter)"
+    ]
+  },
+  "steps": [
+    "Break cauliflower into small florets.",
+    "Make batter: mix flour with smoked paprika, onion powder, cayenne, dried parsley, salt and pepper until combined. Add half a cup of water and mix — add a little more to loosen if needed.",
+    "Coat cauliflower florets in the batter. Lay flat and separately on the air fryer tray.",
+    "Scatter over panko breadcrumbs, spray with oil and air fry for 10 minutes.",
+    "Flip, spray with more oil and cook for another 10 minutes.",
+    "Once crispy, smother in your sauce of choice and air fry for a further 5 minutes.",
+    "Mix mayonnaise with lemon juice and dried parsley to make a tangy dipping sauce.",
+    "Serve with the mayo dressing, sesame seeds and a sprinkle of dried parsley."
+  ],
+  "bulk_up": "Use a whole head of cauliflower and double the batter.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh and crispy. Reheating in the air fryer helps.",
+  "notes": "Kewpie mayo is ideal for the dressing if you have it. Lay the battered florets separately — don't pile them — so they crisp evenly. Great for a bring-a-dish situation or as a side. Sauce is the main creative variable here.",
+  "alternative_proteins": [
+    "chicken wings",
+    "chicken drumsticks"
+  ]
+}

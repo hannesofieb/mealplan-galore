@@ -1,0 +1,94 @@
+{
+  "id": "emsbalance-veggie-budget-week-1",
+  "name": "5 Veggie Dinners: Chickpeas, Halloumi, Paneer, Tofu & Sausage",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DPwdGESiqID/?img_index=1",
+  "image": "images/meal-plans/emsbalance-veggie-budget-week-1.jpg",
+  "season": "all",
+  "tags": ["vegetarian", "budget", "meal-prep", "leftovers-for-lunch", "freezer-friendly"],
+  "total_shop_cost": "£35.79 (Sainsbury's, prices vary)",
+  "series": "Babe on a Budget — Episode 1",
+  "notes": "The paneer curry is described as more autumn/winter coded. All other meals work year-round. All dinners make enough for leftover lunches the next day.",
+  "days": {
+    "monday": {
+      "dinner": "creamy-red-pesto-sausage-pasta",
+      "lunch": "leftovers"
+    },
+    "tuesday": {
+      "dinner": "chipotle-chickpeas-baked-sweet-potato",
+      "lunch": "leftovers"
+    },
+    "wednesday": {
+      "dinner": "halloumi-black-bean-tray-bake-tacos",
+      "lunch": "leftovers"
+    },
+    "thursday": {
+      "dinner": "tofu-fried-rice",
+      "lunch": "leftovers"
+    },
+    "friday": {
+      "dinner": "roasted-sweet-potato-paneer-curry",
+      "lunch": "leftovers",
+      "note": "Intentionally last — uses up leftover sweet potatoes from Tuesday's dinner"
+    }
+  },
+  "breakfast_options": "emsbalance-budget-week-1-breakfasts",
+  "store_cupboard_staples": [
+    "oil",
+    "salt & pepper",
+    "minced garlic / garlic granules",
+    "minced chilli / chilli flakes",
+    "paprika",
+    "onion powder",
+    "cinnamon",
+    "veggie stock",
+    "mixed herbs",
+    "soy sauce",
+    "curry powder / paste",
+    "cumin",
+    "ground coriander",
+    "BBQ sauce"
+  ],
+  "shopping_list": {
+    "protein": [
+      "12x eggs",
+      "6-8 veggie sausages",
+      "400g tin chickpeas",
+      "400g tin black beans",
+      "300g super firm tofu",
+      "225g halloumi",
+      "200g paneer"
+    ],
+    "grains_and_carbs": [
+      "500g basmati rice",
+      "500g pasta",
+      "6/8 mini wraps",
+      "bread (of choice)",
+      "1.25kg sweet potatoes"
+    ],
+    "vegetables": [
+      "red onions (bag)",
+      "bell peppers (bag)",
+      "120g baby leaf spinach",
+      "loose broccoli",
+      "850g frozen peas",
+      "400g mushrooms",
+      "100g spring onions",
+      "large avocado",
+      "30g flat leaf parsley"
+    ],
+    "dairy_and_fats": [
+      "125g mozzarella ball",
+      "200g soft cheese / cream cheese",
+      "300ml sour cream",
+      "400ml coconut milk",
+      "250ml sesame oil"
+    ],
+    "pantry": [
+      "2x 400g tins chopped tomatoes",
+      "1 jar red pesto",
+      "chipotle chilli paste",
+      "sweet mango chutney"
+    ]
+  }
+}

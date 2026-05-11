@@ -1,0 +1,57 @@
+{
+  "id": "lemon-curd-white-chocolate-chia-pudding",
+  "name": "Lemon Curd & White Chocolate Chia Pudding",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DVRNmdcimCI/",
+  "image": "images/recipes/lemon-curd-white-chocolate-chia-pudding.jpg",
+  "servings": "1",
+  "time": "5 min + overnight",
+  "meal_type": [
+    "breakfast"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "no-cook",
+    "high-protein",
+    "meal-prep",
+    "budget",
+    "girl-dinner"
+  ],
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "150g yoghurt",
+      "splash of milk (if using thick yoghurt)",
+      "white chocolate (melted, to top)"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "1 tbsp chia seeds",
+      "fresh raspberries",
+      "1 tsp lemon curd"
+    ]
+  },
+  "steps": [
+    "Add yoghurt to a bowl — if using a thick yoghurt, stir through a splash of milk first to loosen.",
+    "Mix through chia seeds, fresh raspberries and lemon curd.",
+    "Top with melted white chocolate.",
+    "Refrigerate overnight.",
+    "Enjoy straight from the fridge."
+  ],
+  "bulk_up": "Make a batch of 3–4 in separate containers for the whole week.",
+  "bulk_down": null,
+  "storage": "Fridge overnight or up to 2 days.",
+  "notes": "A lighter, citrus variation of the dark chocolate and raspberry chia pudding from week 5. The lemon curd and white chocolate make it feel more spring/summery. Great for batch prepping multiple portions at once.",
+  "twin": {
+    "twin_id": "emsbalance-budget-week-5-breakfast",
+    "twin_reason": "Both are overnight chia puddings — same base method, different flavour profile. Dark chocolate & raspberry vs white chocolate & lemon curd. Make both in the same batch prep session."
+  }
+}

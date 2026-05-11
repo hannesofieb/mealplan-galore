@@ -1,0 +1,80 @@
+{
+  "id": "koreansk-kjottgryte-wokede-gronnsaker",
+  "name": "Korean Beef Stir-Fry with Wok Vegetables",
+  "original_title": "Koreansk kjøttgryte med wokede grønnsaker",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/koreansk-kjottgryte-med-wokede-gronnsaker/",
+  "image": "images/recipes/koreansk-kjottgryte-wokede-gronnsaker.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "asian-inspired",
+    "quick",
+    "comfort",
+    "girl-dinner",
+    "budget",
+    "spicy",
+    "freezer-friendly"
+  ],
+  "alternative_proteins": [
+    "chicken mince",
+    "pork mince",
+    "lamb mince",
+    "turkey mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "300g beef mince (karbonadedeig)"
+    ],
+    "grains_and_carbs": [
+      "rice (to serve)"
+    ],
+    "vegetables": [
+      "0.5 red pepper (sliced)",
+      "1 carrot (julienned)",
+      "handful broccoli florets",
+      "2 spring onions (sliced, to serve)",
+      "sesame seeds (to serve)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp neutral oil"
+    ],
+    "aromatics": [
+      "2 garlic cloves (minced)",
+      "1 tsp ginger (grated)"
+    ],
+    "pantry": [
+      "2 tbsp gochujang paste",
+      "2 tbsp soy sauce",
+      "1 tbsp honey or brown sugar",
+      "1 tbsp rice vinegar",
+      "1 tsp sesame oil",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Mix sauce: gochujang, soy sauce, honey, rice vinegar and sesame oil in a small bowl.",
+    "Fry beef mince in neutral oil over high heat until browned. Add garlic and ginger.",
+    "Add sauce and cook for 2-3 minutes until the mince is coated and sticky.",
+    "In a separate pan or wok, stir-fry vegetables in a little oil over high heat for 3-4 minutes until just tender.",
+    "Serve mince over rice with stir-fried vegetables alongside. Top with spring onions and sesame seeds."
+  ],
+  "bulk_up": "Use 600g mince for 4 portions — freezes very well.",
+  "bulk_down": null,
+  "storage": "Fridge 3 days or freeze. Reheat mince in pan with a splash of water.",
+  "notes": "Trine's version of Korean beef — a Norwegian home-cooking classic now. Gochujang is the defining flavour — sweet, fermented and gently spicy. Don't substitute with regular chilli paste.",
+  "twin": {
+    "twin_id": "korean-chicken-mince-bowl",
+    "twin_reason": "Both are Korean-inspired gochujang mince bowls served over rice. The Danish version adds sesame cucumber and mayo; Trine's has wok vegetables alongside."
+  }
+}

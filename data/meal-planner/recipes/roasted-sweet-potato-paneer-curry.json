@@ -1,0 +1,74 @@
+{
+  "id": "roasted-sweet-potato-paneer-curry",
+  "name": "Roasted Sweet Potato & Paneer Curry",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DPwdGESiqID/?img_index=1",
+  "image": "images/recipes/roasted-sweet-potato-paneer-curry.jpg",
+  "servings": "3-4",
+  "time": "30-40 min",
+  "meal_type": "dinner",
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "meal-prep",
+    "freezer-friendly",
+    "budget",
+    "curry",
+    "gluten-free"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 block paneer (200g)"
+    ],
+    "grains_and_carbs": [
+      "100g basmati rice (dry weight)",
+      "remaining sweet potatoes from the week (approx. 500g)"
+    ],
+    "vegetables": [
+      "120ml frozen peas"
+    ],
+    "dairy_and_fats": [
+      "200-300ml coconut milk",
+      "1 tbsp oil"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "400g chopped tomatoes",
+      "2 tsp curry powder",
+      "1 tsp chilli powder",
+      "1 tsp onion powder",
+      "1 tsp garam masala",
+      "0.5 tsp cumin",
+      "0.5 tsp ground coriander",
+      "1 tbsp mango chutney",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Cook rice as per packet instructions.",
+    "Dice sweet potato, drizzle with oil and season with chilli powder, onion powder and garam masala. Roast in oven or air fryer for 20–25 minutes until soft.",
+    "Pan fry paneer until crispy. Add curry powder, cumin and ground coriander with a splash of water and cook for 20 seconds.",
+    "Add chopped tomatoes and coconut milk and peas. Bring to a boil then simmer to your desired consistency.",
+    "Stir in the roasted sweet potato and mango chutney.",
+    "Drizzle with remaining coconut milk and serve with rice."
+  ],
+  "bulk_up": "Throw in any leftover veggies from the fridge — this is designed as a fridge-raid meal.",
+  "bulk_down": null,
+  "storage": "Fridge up to 3 days. Freezes well.",
+  "notes": "Intentionally uses up leftover sweet potatoes from earlier in the week. Creator describes this as a 'fridge raid meal' — great for using up any remaining veg.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "twin": {
+    "twin_id": "tofu-potato-chickpea-curry-naan",
+    "twin_reason": "Both are coconut-based curries with similar spice profiles — paneer vs tofu and chickpeas as the protein swap. Easy to alternate week to week."
+  },
+  "alternative_proteins": [
+    "chicken thigh",
+    "lamb",
+    "prawns"
+  ]
+}

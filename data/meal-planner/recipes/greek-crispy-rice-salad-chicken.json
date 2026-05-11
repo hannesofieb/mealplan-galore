@@ -1,0 +1,87 @@
+{
+  "id": "greek-crispy-rice-salad-chicken",
+  "name": "Greek Inspired Crispy Rice Salad with Chicken",
+  "source_account": "@picnicdate",
+  "source_url": "https://picnicdate.substack.com/p/dont-think-about-dinner",
+  "image": "images/recipes/greek-crispy-rice-salad-chicken.jpg",
+  "servings": "2-3",
+  "time": "90 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "salad",
+    "girl-dinner",
+    "hosting",
+    "summer"
+  ],
+  "alternative_proteins": [
+    "prawns",
+    "salmon (flaked)",
+    "tofu (pan-fried)",
+    "tinned chickpeas (vegan version)"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 large chicken breast"
+    ],
+    "grains_and_carbs": [
+      "240ml long grain rice"
+    ],
+    "vegetables": [
+      "4-5 Persian cucumbers (diced)",
+      "2 medium tomatoes (seeds removed, diced)",
+      "0.5 large avocado (diced)",
+      "1 red onion (for pickled onions)"
+    ],
+    "dairy_and_fats": [
+      "80ml yoghurt (plain, dairy-free or regular)",
+      "80ml crumbled feta (dairy-free or regular)",
+      "1 tbsp olive oil (for rice)",
+      "olive oil (for chicken)"
+    ],
+    "aromatics": [
+      "1 garlic clove (minced, for tzatziki sauce)",
+      "juice of 0.25 lemon",
+      "0.5 tsp lemon zest",
+      "1 tsp dried dill"
+    ],
+    "pantry": [
+      "2 tbsp soy sauce (for rice)",
+      "0.5 cup apple cider vinegar (for pickling)",
+      "0.5 cup water (for pickling)",
+      "pinch of salt (for pickling)",
+      "smoked paprika (for chicken)",
+      "garlic powder (for chicken)",
+      "1 tbsp almond milk or regular milk (for tzatziki sauce)",
+      "0.25 tsp salt (for tzatziki sauce)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Cook 240ml of long grain rice according to packet instructions. Transfer to a large bowl and leave to cool for at least 30 minutes — this is essential for crispy rice.",
+    "While rice cools, make pickled onions: thinly slice red onion into a jar. Bring vinegar, water and a pinch of salt to a simmer, pour over onions, top with lid and set aside.",
+    "Preheat oven to 200°C. Add soy sauce and olive oil to the cooled rice, mix well, and spread onto a large baking sheet. Bake for 35–45 minutes until browned and crispy, checking periodically.",
+    "Butterfly the chicken breast and cut into 2 pieces. Season generously with smoked paprika, garlic powder, salt and pepper on both sides. Pan-fry in olive oil over medium heat for 5 minutes each side, then cover and cook on medium-low for 10 minutes until cooked through. Slice into small cubes.",
+    "Make tzatziki sauce: mix together yoghurt, lemon juice, lemon zest, minced garlic, dried dill, milk and salt.",
+    "Dice cucumbers. Halve tomatoes, scoop out seeds and dice. Dice avocado.",
+    "Assemble bowls: cucumber, tomato, chicken, avocado, a large scoop of pickled onions, feta and crispy rice. Top with a drizzle of tzatziki and mix."
+  ],
+  "bulk_up": "More rice and more chicken — scales easily.",
+  "bulk_down": "Half quantities for 1-2 portions.",
+  "storage": "Keep crispy rice separate — add just before eating or it goes soggy. Dressed salad keeps 1 day.",
+  "notes": "Rice must be fully cooled before baking for crispiness — do not skip the 30-minute cooling step. From Picnic Date Substack by Faith Fresh. The Marry Me Turkey Meatballs recipe from the same post is paywalled — will update if access is obtained.",
+  "twin": {
+    "twin_id": "crispy-baked-rice-chicken-salad",
+    "twin_reason": "Both are crispy baked rice salad bowls with chicken and bold dressings — this one is Greek-inspired with tzatziki, feta and pickled onions; the BOAB version uses gochujang and spicy mayo. Same technique, different flavour world."
+  }
+}

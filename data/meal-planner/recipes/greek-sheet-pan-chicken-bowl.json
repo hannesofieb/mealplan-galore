@@ -1,0 +1,90 @@
+{
+  "id": "greek-sheet-pan-chicken-bowl",
+  "name": "Greek Sheet Pan Chicken Bowl",
+  "source_account": "@nourished_and_whole",
+  "source_url": "https://www.instagram.com/p/DDaLne9RVLq/",
+  "image": "images/recipes/greek-sheet-pan-chicken-bowl.jpg",
+  "servings": "2",
+  "time": "45 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "hosting",
+    "girl-dinner",
+    "meal-prep",
+    "tray-bake"
+  ],
+  "scaling_note": "Original serves 4. Scaled to 2 portions. Double for hosting.",
+  "alternative_proteins": [
+    "pork tenderloin",
+    "lamb thigh",
+    "halloumi (vegetarian version)"
+  ],
+  "ingredients": {
+    "protein": [
+      "340g chicken breast (cut into strips)"
+    ],
+    "grains_and_carbs": [
+      "rice or pita bread (to serve)"
+    ],
+    "vegetables": [
+      "1 bell pepper (chopped into 1-inch pieces)",
+      "0.5 zucchini / courgette (half-coins)",
+      "0.5 yellow squash (half-coins)",
+      "0.25 sweet onion (chopped into 1-inch pieces)",
+      "0.5 cup cherry tomatoes"
+    ],
+    "dairy_and_fats": [
+      "0.5 cup full-fat greek yoghurt (for tzatziki)",
+      "1.5 tbsp olive oil (split between veg and chicken)"
+    ],
+    "aromatics": [
+      "0.5 garlic clove",
+      "2 tbsp fresh dill",
+      "1 tbsp fresh parsley",
+      "juice of 0.5 lemon (for tzatziki)"
+    ],
+    "pantry": [
+      "0.75 tsp turmeric",
+      "0.5 tsp smoked paprika",
+      "0.5 tsp chilli powder",
+      "0.5 tsp ginger",
+      "0.5 tsp garlic powder",
+      "0.5 tsp cumin",
+      "0.5 tsp oregano (for veg)",
+      "1 tsp smoked paprika",
+      "1 tsp cumin",
+      "1 tsp oregano",
+      "0.5 tsp chilli powder",
+      "0.5 tsp ginger",
+      "0.5 tsp garlic powder",
+      "0.5 tsp turmeric (for chicken)",
+      "0.25 English cucumber (for tzatziki)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 220°C. Prepare 2 sheet pans with parchment paper.",
+    "Chop all vegetables into similar-sized pieces. Toss with olive oil and the veg spices. Spread evenly on one pan. Roast for 30–35 minutes.",
+    "Toss chicken strips in olive oil and chicken spices. Spread on the second pan. Roast for 20–25 minutes until internal temperature reaches 74°C.",
+    "Make tzatziki: blend or process greek yoghurt, cucumber, dill, parsley, garlic and lemon juice until combined.",
+    "Serve veg and chicken over rice or with pita bread. Top with tzatziki and extra herbs and cucumber if desired."
+  ],
+  "bulk_up": "Double back to original 680g chicken for 4 portions.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Reheats well in microwave. Store tzatziki separately.",
+  "notes": "Two separate pans for chicken and veg are important — they have different cooking times. The spice blend is bold but not hot — adjust to taste. Creator notes this is great for meal prep as it reheats like a charm.",
+  "twin": {
+    "twin_id": "harissa-paneer-sweet-potato-tray-bake",
+    "twin_reason": "Both are spiced tray bake bowls served with a yoghurt-based sauce. Greek flavours vs harissa — same easy sheet pan method."
+  }
+}

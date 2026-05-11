@@ -1,0 +1,77 @@
+{
+  "id": "creamy-sausage-broccoli-pasta",
+  "name": "Creamy Sausage & Broccoli Pasta",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DTKx0YOCtjq/",
+  "image": "images/recipes/creamy-sausage-broccoli-pasta.jpg",
+  "servings": "2-3",
+  "time": "25 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "tags": [
+    "vegetarian",
+    "pasta",
+    "comfort",
+    "quick",
+    "meal-prep",
+    "budget",
+    "girl-dinner"
+  ],
+  "ingredients": {
+    "protein": [
+      "4 sausages"
+    ],
+    "grains_and_carbs": [
+      "150g pasta"
+    ],
+    "vegetables": [
+      "1 small head of broccoli (stalk and all)",
+      "0.5 red onion"
+    ],
+    "dairy_and_fats": [
+      "2 tbsp soft cream cheese",
+      "handful mature cheddar (grated)",
+      "1 tbsp oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic"
+    ],
+    "pantry": [
+      "1 tsp dried parsley",
+      "1 tsp mixed herbs",
+      "1 tsp chilli flakes",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Chop broccoli into chunks — stalk and all — and boil for 6–8 minutes until soft.",
+    "Meanwhile, fry diced red onion in olive oil until soft. Add minced garlic and cook for 2 more minutes.",
+    "Remove skins from sausages and add to the pan, breaking up and cooking until browned.",
+    "Remove broccoli with a slotted spoon and set aside. Cook pasta in the same water as per packet instructions. Save a mug of pasta water before draining.",
+    "Chop broccoli into smaller chunks and add to the sausage pan.",
+    "Season generously with salt, pepper, dried parsley, mixed herbs and chilli flakes.",
+    "Stir through cream cheese and loosen with pasta water to desired consistency.",
+    "Add cooked pasta and combine, adding more pasta water if needed.",
+    "Top with grated cheddar and an extra sprinkle of chilli flakes to serve."
+  ],
+  "bulk_up": "Use all 8 sausages and double the pasta. Add peas for extra greens.",
+  "bulk_down": null,
+  "storage": "Airtight container in fridge. Reheat thoroughly in microwave.",
+  "notes": "Cook broccoli in the pasta water to save a pot — smart one-pan approach. Use stalk and all for less waste. Leftover sausages work as a side to the egg muffin breakfast.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "twin": {
+    "twin_id": "baked-feta-sausage-chickpea-pasta",
+    "twin_reason": "Both are sausage-based pasta dishes with a creamy element — similar ingredient base, different flavour profiles. Good swap suggestions for each other."
+  },
+  "alternative_proteins": [
+    "bacon lardons",
+    "chicken thigh (sliced)",
+    "chorizo"
+  ]
+}

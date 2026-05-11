@@ -1,0 +1,82 @@
+{
+  "id": "spicy-crispy-rice-salad-chili-crisp",
+  "name": "Spicy Crispy Rice Salad with Creamy Chili Crisp Dressing",
+  "source_account": "@emily.eats.things",
+  "source_url": "https://www.instagram.com/p/DObUfpZDQ3b/",
+  "image": "images/recipes/spicy-crispy-rice-salad-chili-crisp.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan-adaptable",
+    "high-protein",
+    "quick",
+    "girl-dinner",
+    "hosting",
+    "asian-inspired",
+    "salad"
+  ],
+  "alternative_proteins": [
+    "grilled chicken breast (sliced)",
+    "crispy tofu",
+    "prawns",
+    "shrimp",
+    "edamame only (vegan)"
+  ],
+  "ingredients": {
+    "protein": [
+      "0.5 cup cooked edamame"
+    ],
+    "grains_and_carbs": [
+      "240ml cooked jasmine rice (day-old or cold works best)",
+      "80ml panko breadcrumbs"
+    ],
+    "vegetables": [
+      "half small bunch lacinato kale (ribs removed, thinly sliced)",
+      "1-2 Persian cucumbers or 0.5 regular cucumber (chopped)",
+      "0.5 small avocado (cubed)",
+      "2 green onions (sliced)",
+      "big handful fresh herbs — coriander, mint and/or basil"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp olive oil (for crispy rice)",
+      "80ml kewpie mayo (for dressing — see note)",
+      "0.5 tsp toasted sesame oil (for dressing)"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "1 tbsp soy sauce (for rice)",
+      "1 tbsp chili crisp (for rice)",
+      "1 tbsp chili crisp (for dressing)",
+      "2 tbsp rice vinegar (for dressing)",
+      "1 tbsp soy sauce (for dressing)",
+      "2 tsp honey (for dressing)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "On a parchment-lined baking sheet, combine rice, panko breadcrumbs, olive oil, soy sauce and chili crisp. Toss thoroughly. Spread in a 2–3cm layer, keeping some bigger chunks intact.",
+    "Bake for 20–25 minutes, stirring a few times to prevent burning, until golden and crispy.",
+    "Meanwhile, combine all dressing ingredients in a jar and shake until combined.",
+    "In a large bowl, combine kale, cucumber, avocado, edamame, green onions and fresh herbs.",
+    "Fold in the crispy rice last to keep it crunchy.",
+    "Drizzle dressing over. Serve immediately."
+  ],
+  "bulk_up": "Double all quantities — great for hosting as a centrepiece salad.",
+  "bulk_down": "Half quantities for 1 serving.",
+  "storage": "Best eaten immediately — crispy rice softens quickly. Keep components separate if prepping ahead.",
+  "notes": "Inspired by Laotian nam khao. Day-old or cold rice works best — fresh rice is too moist to crisp. Kewpie mayo is noticeably different from regular mayo and highly recommended. Chili crisp is key — it's both in the rice and the dressing. Add any protein of choice on the side.",
+  "twin": {
+    "twin_id": "crispy-rice-salad-peanut-dressing",
+    "twin_reason": "Both are crispy baked rice salad bowls with an Asian-inspired dressing. Peanut dressing vs chili crisp dressing — same crispy rice technique, different flavour direction."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "chili-sin-carne-enkel",
+  "name": "Chili sin Carne (Simple Version with Rice)",
+  "original_title": "Chili sin carne",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/chili-sin-carne/",
+  "image": "images/recipes/chili-sin-carne-enkel.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "high-protein",
+    "quick",
+    "comfort",
+    "budget",
+    "freezer-friendly"
+  ],
+  "method_note": "Simpler and faster version than the søtpotet variant — no sweet potato, serves with rice instead of tortilla chips.",
+  "alternative_proteins": [
+    "beef mince (makes it chili con carne)",
+    "chicken mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "150g tinned kidney beans",
+      "150g tinned black beans"
+    ],
+    "grains_and_carbs": [
+      "rice (to serve)"
+    ],
+    "vegetables": [
+      "0.5 red onion (diced)",
+      "2 garlic cloves (minced)",
+      "1 carrot (sliced)",
+      "handful sweetcorn (tinned or frozen)",
+      "400g tinned chopped tomatoes"
+    ],
+    "dairy_and_fats": [
+      "sour cream (to serve)",
+      "1 tbsp neutral oil"
+    ],
+    "aromatics": [
+      "0.5 red chilli (finely chopped)",
+      "fresh coriander (to serve)",
+      "lime (to serve)"
+    ],
+    "pantry": [
+      "1 tsp cumin",
+      "1 tsp smoked paprika",
+      "0.5 tsp chilli powder",
+      "1 small square dark chocolate (finely chopped) — the secret ingredient",
+      "salt & pepper",
+      "100ml water or stock"
+    ]
+  },
+  "steps": [
+    "Fry red onion in neutral oil until soft. Add garlic and chilli.",
+    "Add cumin, paprika and chilli powder. Cook for 1 minute.",
+    "Add carrot, chopped tomatoes and water/stock. Simmer for 15 minutes.",
+    "Add drained beans and sweetcorn. Simmer for 5 more minutes.",
+    "Stir in dark chocolate until melted. Season with salt and pepper.",
+    "Serve with rice, sour cream, fresh coriander and a wedge of lime."
+  ],
+  "bulk_up": "Double all quantities — freezes brilliantly.",
+  "bulk_down": null,
+  "storage": "Fridge 4 days or freeze.",
+  "notes": "Simpler version of the sweet potato chili — same dark chocolate secret ingredient. Serve with rice rather than tortilla chips. Both versions are in the dataset.",
+  "twin": {
+    "twin_id": "chili-sin-carne-sotpotet",
+    "twin_reason": "Both are Trine's chili sin carne recipes — this one is faster and simpler (30 min, served with rice); the søtpotet version adds sweet potato and takes 40 minutes. Same dark chocolate secret."
+  }
+}

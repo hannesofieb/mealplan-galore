@@ -1,0 +1,82 @@
+{
+  "id": "hot-honey-halloumi-chickpea-salad",
+  "name": "Hot Honey Halloumi & Chickpea Salad",
+  "source_account": "@doctorbowl",
+  "source_url": "https://www.instagram.com/p/DQm6xESDVIE/",
+  "image": "images/recipes/hot-honey-halloumi-chickpea-salad.jpg",
+  "servings": "2",
+  "time": "40 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "gluten-free",
+    "salad",
+    "quick",
+    "girl-dinner",
+    "hosting",
+    "budget",
+    "summer"
+  ],
+  "scaling_note": "Original appears to serve 3-4. Scaled to 2 portions. Easy to scale up for hosting.",
+  "alternative_proteins": [
+    "grilled chicken breast (instead of halloumi)",
+    "feta instead of halloumi (no cooking required)"
+  ],
+  "ingredients": {
+    "protein": [
+      "150g halloumi (cubed)",
+      "285g chickpeas (drained, approx half a 570g tin)"
+    ],
+    "grains_and_carbs": [
+      "flatbread or hummus (to serve, optional)"
+    ],
+    "vegetables": [
+      "0.25 cucumber (finely chopped)",
+      "1.5 beef tomatoes (finely chopped)",
+      "0.25 red onion (finely chopped)",
+      "0.5 yellow pepper (finely chopped)",
+      "large handful coriander (finely chopped)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp extra virgin olive oil (for dressing)",
+      "oil (for cooking)"
+    ],
+    "aromatics": [
+      "juice of 0.5 lemon"
+    ],
+    "pantry": [
+      "1 tbsp hot honey",
+      "0.5 tsp chilli flakes",
+      "0.5 tsp paprika",
+      "1 tbsp honey (for dressing)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "Drain and rinse chickpeas. Pat dry. Toss with oil, salt and paprika on a lined baking tray. Roast for 30 minutes until crispy.",
+    "Make dressing: mix lemon juice, honey and olive oil. Season with salt and pepper.",
+    "Heat a little oil in a pan over medium heat. Add halloumi cubes, hot honey and chilli flakes. Cook for about 5 minutes until golden brown.",
+    "Chop all salad vegetables and coriander and add to a large bowl.",
+    "Add halloumi and roasted chickpeas.",
+    "Pour over dressing and mix well. Serve with flatbread or alongside hummus if desired."
+  ],
+  "bulk_up": "Use full 570g tin of chickpeas and 225g halloumi for 4 portions.",
+  "bulk_down": null,
+  "storage": "Keep chickpeas and halloumi separate from dressed salad — add just before eating. Dressed salad keeps 1 day.",
+  "notes": "Creator calls this the best salad they have ever made. The hot honey halloumi is the star — the chilli and honey combination caramelises into a stunning glaze. Roasting the chickpeas adds crunch and depth. Goes very well with flatbread or alongside hummus for a more substantial meal.",
+  "twin": {
+    "twin_id": "nourish-bowl-chickpeas-cauliflower-tabouli",
+    "twin_reason": "Both are fresh herb-heavy salads with crispy roasted chickpeas as a key element. Hot honey halloumi vs roast cauliflower — same satisfying crunch and freshness."
+  }
+}

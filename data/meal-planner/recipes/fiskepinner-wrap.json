@@ -1,0 +1,67 @@
+{
+  "id": "fiskepinner-wrap",
+  "name": "Fish Finger Wraps",
+  "original_title": "Fiskepinner i wrap",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/familien/fiskepinner-i-wrap/",
+  "image": "images/recipes/fiskepinner-wrap.jpg",
+  "servings": "2",
+  "time": "15 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "quick",
+    "girl-dinner",
+    "budget",
+    "comfort",
+    "ten-minute-baddies"
+  ],
+  "alternative_proteins": [
+    "battered fish fillets",
+    "frozen battered fish (oven-cook and use the same way)"
+  ],
+  "ingredients": {
+    "protein": [
+      "8-10 fish fingers (frozen, oven-cooked per packet instructions)"
+    ],
+    "grains_and_carbs": [
+      "2-3 flour tortilla wraps"
+    ],
+    "vegetables": [
+      "iceberg or little gem lettuce (shredded)",
+      "tomato (sliced)"
+    ],
+    "dairy_and_fats": [
+      "3 tbsp mayo",
+      "lemon juice"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "salt & pepper",
+      "hot sauce (optional)",
+      "tartare sauce (optional)"
+    ]
+  },
+  "steps": [
+    "Cook fish fingers in the oven as per packet instructions.",
+    "Mix mayo with a squeeze of lemon juice and a little hot sauce if using.",
+    "Warm wraps.",
+    "Layer lettuce, tomato and fish fingers onto the wrap. Drizzle with mayo and roll up tightly."
+  ],
+  "bulk_up": "More fish fingers and more wraps — very easy.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh — fish fingers go soggy quickly.",
+  "notes": "A deeply underrated weeknight dinner. Frozen fish fingers make this genuinely a 15-minute meal. Tartare sauce instead of lemon mayo takes it up a notch. Very good with a squeeze of lemon and some pickles inside.",
+  "twin": {
+    "twin_id": "norwegian-tuna-tortilla-wrap",
+    "twin_reason": "Both are quick fish-based wraps — fish fingers for comfort and ease, tuna wrap for a no-cook option. Great to alternate for easy fish nights."
+  }
+}

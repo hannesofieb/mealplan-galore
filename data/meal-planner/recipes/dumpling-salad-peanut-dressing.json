@@ -1,0 +1,78 @@
+{
+  "id": "dumpling-salad-peanut-dressing",
+  "name": "Dumpling Salad with Creamy Peanut Dressing",
+  "source_account": "@waruneebolstad",
+  "source_url": "https://www.instagram.com/p/DT8IdkSiKm9/",
+  "image": "images/recipes/dumpling-salad-peanut-dressing.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "asian-inspired",
+    "quick",
+    "girl-dinner",
+    "hosting",
+    "budget"
+  ],
+  "scaling_note": "Original serves 4 — scaled to 2 portions (about 14 dumplings). Double for hosting.",
+  "original_title": "Dumplingsalat med syrlig peanøttdressing",
+  "original_language": "Norwegian",
+  "alternative_proteins": [
+    "gyoza (pork or chicken)",
+    "any frozen dumplings"
+  ],
+  "ingredients": {
+    "protein": [
+      "14-15 frozen dumplings (any filling)"
+    ],
+    "grains_and_carbs": [],
+    "vegetables": [
+      "50g rocket",
+      "0.5 red bell pepper (sliced into strips)",
+      "1 carrot (julienned or grated)",
+      "0.25 cucumber (in half-moons or sticks)",
+      "75g red cabbage (finely shredded)",
+      "0.5 large shallot (thinly sliced)"
+    ],
+    "dairy_and_fats": [
+      "1 tsp neutral oil (for frying dumplings)"
+    ],
+    "aromatics": [
+      "1 garlic clove (finely chopped)",
+      "0.75 tbsp fresh ginger (grated)"
+    ],
+    "pantry": [
+      "3 tbsp peanut butter",
+      "1-1.5 tbsp soy sauce",
+      "0.75 tbsp sriracha",
+      "1.5 tbsp rice vinegar",
+      "1 tbsp brown sugar",
+      "1.5 tbsp coconut milk",
+      "water (to thin dressing)",
+      "1 tbsp toasted sesame seeds"
+    ]
+  },
+  "steps": [
+    "Make the dressing: combine peanut butter, soy sauce, sriracha, rice vinegar, brown sugar, garlic and ginger in a bowl. Stir together. Add coconut milk and a little water, whisking to a smooth sauce. Add more water to reach desired consistency.",
+    "Prepare all vegetables and add to a large salad bowl.",
+    "Pan-fry dumplings: heat oil in a large frying pan over medium-high heat. Place dumplings with space between each. Fry for 2–3 minutes until golden on the bottom. Add 50–100ml water, put lid on and steam for 8–9 minutes. Remove lid, let water evaporate, then fry for 1–2 more minutes until base is crispy again.",
+    "Place hot dumplings over the salad vegetables. Pour peanut dressing over the top. Scatter sesame seeds.",
+    "Toss gently, or serve dressing on the side so everyone can dress their own."
+  ],
+  "bulk_up": "Double to full original — 28-30 dumplings for 4 people. Great for hosting.",
+  "bulk_down": null,
+  "storage": "Keep dressing and salad separate. Dumplings are best fresh — re-crisp in pan.",
+  "notes": "The crispy-bottom dumpling technique (pan-fry, steam, pan-fry again) is the key — don't rush it. The peanut dressing is tangy, spicy and nutty — adjust sriracha and soy to taste. Works with any frozen dumplings — gyoza, potstickers or dim sum all work.",
+  "twin": {
+    "twin_id": "crispy-rice-salad-peanut-dressing",
+    "twin_reason": "Both are Asian-inspired salad bowls with a creamy peanut dressing. Crispy dumplings vs crispy rice as the main element — same dressing style, different hero ingredient."
+  }
+}

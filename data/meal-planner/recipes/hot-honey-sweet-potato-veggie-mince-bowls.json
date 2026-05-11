@@ -1,0 +1,85 @@
+{
+  "id": "hot-honey-sweet-potato-veggie-mince-bowls",
+  "name": "Hot Honey Sweet Potato & Mince Bowls",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DU8E5YNimqC/",
+  "image": "images/recipes/hot-honey-sweet-potato-veggie-mince-bowls.jpg",
+  "servings": "1",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "gluten-free",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "spicy"
+  ],
+  "ingredients": {
+    "protein": [
+      "80g mince"
+    ],
+    "grains_and_carbs": [
+      "1 small-medium sweet potato (diced)"
+    ],
+    "vegetables": [
+      "handful baby plum tomatoes (diced)",
+      "handful red onion (diced)",
+      "0.5 avocado (sliced)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp cottage cheese",
+      "olive oil"
+    ],
+    "aromatics": [
+      "0.5 tsp minced garlic (for sweet potato)",
+      "0.5 tsp minced garlic (for mince)",
+      "chilli flakes (optional, for tomato salsa)"
+    ],
+    "pantry": [
+      "1 tbsp tomato paste",
+      "1 tsp BBQ sauce",
+      "1 tbsp hot honey",
+      "1 tsp smoked paprika (for sweet potato)",
+      "0.5 tsp cumin (for sweet potato)",
+      "0.5 tsp cayenne pepper (for sweet potato)",
+      "1 tsp dried parsley (for sweet potato)",
+      "1 tsp smoked paprika (for mince)",
+      "0.5 tsp cumin (for mince)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Dice sweet potato, drizzle with olive oil and season with smoked paprika, cumin, minced garlic, cayenne pepper, dried parsley, salt and pepper. Roast or air fry for 25 minutes.",
+    "Dice baby plum tomatoes and red onion. Drizzle with a little olive oil, season with salt, pepper and optional chilli flakes. Set aside as a fresh salsa.",
+    "Fry veggie mince in a pan. Season with smoked paprika, cumin, minced garlic, salt and pepper.",
+    "Add tomato paste, a splash of water and BBQ sauce. Cook until combined and heated through. Remove from heat.",
+    "Layer sweet potato and mince into a bowl.",
+    "Top with cottage cheese, tomato and onion salsa and sliced avocado.",
+    "Drizzle with hot honey and serve."
+  ],
+  "bulk_up": "Double all quantities — easily scales to 2 portions.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh — avocado and cottage cheese don't store well once assembled.",
+  "notes": "Cottage cheese melts slightly over the warm ingredients and adds a creamy, high-protein element. Creator describes this as a convert moment for cottage cheese. The hot honey drizzle at the end is essential — don't skip it.",
+  "twin": {
+    "twin_id": "harissa-paneer-sweet-potato-tray-bake",
+    "twin_reason": "Both are sweet potato-led bowls with a spiced protein, a creamy topping and a sweet-heat finishing sauce. Different protein and sauce, same satisfying bowl format."
+  },
+  "alternative_proteins": [
+    "beef mince",
+    "lamb mince",
+    "chicken mince",
+    "pork mince",
+    "turkey mince"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "hummus-plates-roasted-potatoes-tofu-crumb",
+  "name": "Hummus Plates with Roasted Potatoes & Spicy Tofu Crumb",
+  "source_account": "@emsbalance",
+  "source_url": "https://emsbalance.substack.com/p/week-8-babe-on-a-budget",
+  "image": "images/recipes/hummus-plates-roasted-potatoes-tofu-crumb.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "gluten-free",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "summer"
+  ],
+  "alternative_proteins": [
+    "chicken thigh (diced)",
+    "prawns",
+    "lamb mince",
+    "beef mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "150g extra firm tofu (sliced thin)",
+      "200g hummus"
+    ],
+    "grains_and_carbs": [
+      "500g baby potatoes (diced)"
+    ],
+    "vegetables": [
+      "0.5 cucumber (sliced)",
+      "handful baby plum tomatoes",
+      "pickled red onions (see method)"
+    ],
+    "dairy_and_fats": [
+      "handful feta (crumbled)",
+      "1 tbsp olive oil",
+      "yoghurt (optional topping)"
+    ],
+    "aromatics": [
+      "1 tsp garlic",
+      "juice of 0.5 lemon"
+    ],
+    "pantry": [
+      "0.5 tsp chilli flakes",
+      "1-2 tsp smoked paprika",
+      "1 tsp dried parsley",
+      "1 tsp cumin",
+      "1 tbsp soy sauce",
+      "cornflour (for coating tofu)",
+      "salt & pepper",
+      "240ml boiling water (for pickling)",
+      "0.5 cup white wine vinegar (for pickling)",
+      "1 tbsp sugar (for pickling)",
+      "1.5 tsp salt (for pickling)"
+    ]
+  },
+  "steps": [
+    "Quick pickle red onions: mix boiling water, white wine vinegar, salt and sugar. Add finely sliced red onion and leave for at least 30 minutes.",
+    "Preheat oven to 200°C.",
+    "Dice baby potatoes, drizzle with olive oil and season with garlic, chilli flakes, smoked paprika, dried parsley, salt and pepper. Roast for 35 minutes, shaking halfway.",
+    "Press moisture from tofu and slice thinly. Coat in cornflour.",
+    "Pan fry tofu until starting to crisp. Season with smoked paprika, garlic, dried parsley, cumin and salt and pepper.",
+    "Once crispy, add soy sauce and continue cooking until sticky and caramelised.",
+    "Prep cucumber and baby tomatoes.",
+    "Layer hummus onto plates. Top with roast potatoes, cucumber, tomatoes, tofu crumb, feta, pickled red onion, black pepper, a drizzle of olive oil and a squeeze of lemon juice."
+  ],
+  "bulk_up": "Double all quantities — everything in the weekly shop to serve 4.",
+  "bulk_down": null,
+  "storage": "Store potatoes and tofu crumb separately. Eat leftovers cold or reheat potatoes and tofu before reassembling.",
+  "notes": "The tofu crumb is the star — the soy sauce at the end creates a sticky, crispy coating. Creator notes this was originally planned as a tofu kebab but losing its shape made it better. Pickled red onions carry over to meal 4.",
+  "twin": {
+    "twin_id": "crispy-baked-rice-chicken-salad",
+    "twin_reason": "Both are fresh, assembled bowl-style dishes with crispy tofu, bold seasoning and vibrant toppings — one hummus-based, one rice-based. Same summer energy."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "mediterranean-halloumi-potato-bake",
+  "name": "Mediterranean Halloumi & Potato Bake",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DGOTnc8inxG/",
+  "image": "images/recipes/mediterranean-halloumi-potato-bake.jpg",
+  "servings": "3-4",
+  "time": "50 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "tray-bake",
+    "comfort",
+    "meal-prep",
+    "budget",
+    "girl-dinner",
+    "one-pot"
+  ],
+  "alternative_proteins": [
+    "chicken thigh",
+    "chorizo",
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 block halloumi (sliced)"
+    ],
+    "grains_and_carbs": [
+      "1kg baby potatoes (chopped into small chunks)",
+      "crusty bread (to serve)"
+    ],
+    "vegetables": [
+      "1 large red onion (sliced)",
+      "handful tenderstem broccoli"
+    ],
+    "dairy_and_fats": [
+      "greek yoghurt (to serve)",
+      "oil"
+    ],
+    "aromatics": [
+      "minced garlic",
+      "handful fresh basil leaves"
+    ],
+    "pantry": [
+      "400g chopped tomatoes",
+      "1 tbsp sun-dried tomato paste",
+      "1 tbsp ketchup",
+      "chilli flakes",
+      "smoked paprika",
+      "mixed herbs",
+      "dried parsley",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "Chop potatoes into small chunks, lightly oil and season with minced garlic, chilli flakes, smoked paprika, mixed herbs, salt and pepper. Roast for 20 minutes.",
+    "Remove from oven. Add sliced red onion and tenderstem broccoli. Mix well and return to oven for another 20 minutes.",
+    "Meanwhile make the tomato sauce: heat sun-dried tomato paste and minced garlic in a saucepan. Add chopped tomatoes, mixed herbs, salt, pepper and ketchup. Tear in basil leaves. Simmer until slightly thickened.",
+    "Remove potatoes from oven (check they're soft) and switch oven to grill.",
+    "Top potatoes with spoonfuls of the tomato sauce and sliced halloumi. Brush halloumi with a little olive oil and herb mix.",
+    "Grill for 5–10 minutes until halloumi is golden and bubbling.",
+    "Serve topped with greek yoghurt mixed with herbs and black pepper, and with crusty bread on the side."
+  ],
+  "bulk_up": "Recipe already serves 3–4 — add more potatoes and another block of halloumi to serve 6.",
+  "bulk_down": "Halve all quantities for 2 portions.",
+  "storage": "Fridge in airtight container. Reheat in oven or microwave.",
+  "notes": "Minimal washing up — everything in one tray. Highly customisable with whatever veg you have. Creator serves 2 from this but recipe is written for 3–4 as it makes more sense. Yoghurt topping with herbs and black pepper is essential — don't skip it.",
+  "twin": {
+    "twin_id": "sausage-pesto-mozzarella-potato-bake",
+    "twin_reason": "Both are potato and cheese tray bakes with a tomato element — one with pesto and sausage, one with a Mediterranean halloumi and tomato sauce. Same one-tray method, great to alternate."
+  }
+}

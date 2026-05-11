@@ -1,0 +1,78 @@
+{
+  "id": "smoky-bbq-bean-halloumi-burritos",
+  "name": "Smoky BBQ Bean & Halloumi Burritos",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DRz67naCtro/",
+  "image": "images/recipes/smoky-bbq-bean-halloumi-burritos.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": "dinner",
+  "leftover_lunch": true,
+  "season": [
+    "summer",
+    "spring"
+  ],
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "meal-prep",
+    "freezer-friendly",
+    "budget"
+  ],
+  "ingredients": {
+    "protein": [
+      "400g mixed beans in chilli sauce",
+      "0.5 block halloumi (diced)"
+    ],
+    "grains_and_carbs": [
+      "1 bag microwave spicy rice",
+      "tortilla wraps"
+    ],
+    "vegetables": [
+      "3-4 small shallots",
+      "1 red chilli",
+      "0.5 green bell pepper",
+      "1 avocado",
+      "baby gem lettuce"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp crème fraîche",
+      "handful mature cheddar (grated)",
+      "1 tbsp oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic"
+    ],
+    "pantry": [
+      "200g chopped tomatoes",
+      "1 tsp BBQ seasoning",
+      "1 tsp smoked paprika",
+      "1 tsp cinnamon",
+      "1 tbsp BBQ sauce",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Fry shallots, red chilli and green pepper in olive oil until soft.",
+    "Add diced halloumi and cook until beginning to brown.",
+    "Add mixed beans with all the chilli sauce, chopped tomatoes, BBQ seasoning, smoked paprika, cinnamon, BBQ sauce. Season well with salt and pepper.",
+    "Bring to a simmer and cook for around 10 minutes until thickened. Stir through crème fraîche.",
+    "Microwave the rice. Warm wraps for 10 seconds to make them more pliable.",
+    "Assemble burritos: spread crème fraîche (or mayo), then rice, bean and halloumi mix, grated cheddar, lettuce and avocado.",
+    "Wrap tightly in tin foil — makes it easier to cut and eat."
+  ],
+  "bulk_up": "Double the portion with extra halloumi and veggies. Freezes well.",
+  "bulk_down": null,
+  "storage": "Bean mix keeps in fridge for 3 days. Freeze the second portion of bean mix. Freeze wraps separately — they defrost in minutes.",
+  "notes": "Sweetcorn, jalapeños or salsa make great additions. Creator recommends always freezing spare wraps to avoid waste. Wrap in tin foil before cutting for a cleaner eat.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "alternative_proteins": [
+    "pulled pork",
+    "beef mince",
+    "chicken thigh (shredded)",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

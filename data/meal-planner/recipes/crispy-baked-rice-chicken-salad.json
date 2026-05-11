@@ -1,0 +1,81 @@
+{
+  "id": "crispy-baked-rice-chicken-salad",
+  "name": "Fully Loaded Crispy Baked Rice & Chicken Salad",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DW09NFCKMyT/",
+  "image": "images/recipes/crispy-baked-rice-chicken-salad.jpg",
+  "servings": "2-3",
+  "time": "60 min (30 min with microwave rice)",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "salad",
+    "meal-prep",
+    "budget",
+    "girl-dinner",
+    "spicy"
+  ],
+  "ingredients": {
+    "protein": [
+      "2 crispy chicken fillets"
+    ],
+    "grains_and_carbs": [
+      "120-130g basmati rice (dry weight)"
+    ],
+    "vegetables": [
+      "120g tenderstem broccoli",
+      "240ml frozen peas",
+      "1 avocado (diced)",
+      "0.5 cucumber (diced)",
+      "1 red onion (pickled, see method)"
+    ],
+    "dairy_and_fats": [
+      "2-3 tbsp spicy mayo",
+      "2 tbsp chilli oil or vegetable oil"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "2 tbsp soy sauce",
+      "1-2 tbsp gochujang paste",
+      "handful crispy fried onions",
+      "salt & pepper",
+      "240ml white wine vinegar (for pickling)",
+      "1 tbsp sugar (for pickling)",
+      "1.5 tsp salt (for pickling)"
+    ]
+  },
+  "steps": [
+    "Cook rice if not using microwave rice. Preheat oven to 200°C.",
+    "Spread cooked rice on a baking tray. Drizzle with soy sauce, chilli oil and gochujang paste. Mix well and bake for 30–40 minutes until crispy, stirring every 10 minutes.",
+    "Cook veggie chicken fillets in the oven as per packet instructions.",
+    "Boil tenderstem broccoli and frozen peas until done. Drain.",
+    "For quick pickled onions: finely slice red onion. Mix hot water, white wine vinegar, sugar and salt. Pour over onions in a jar and leave for at least 1 hour.",
+    "Add broccoli and peas to a large salad bowl. Add a splash of soy sauce, chilli oil and salt and pepper. Toss well.",
+    "Dice cooked chicken fillets and add to the bowl along with crispy rice. Mix well.",
+    "Dress with spicy mayo, crispy fried onions and pickled red onions."
+  ],
+  "bulk_up": "More rice — easy to scale up.",
+  "bulk_down": null,
+  "storage": "Leftovers taste great cold. Store separately for best texture.",
+  "notes": "Creator's favourite of the week. The gochujang-baked rice is the star — don't rush the oven time. Quick pickled onions keep in the fridge for up to a week and carry over into other meals. Use microwave rice to cut time to 30 minutes.",
+  "alternative_proteins": [
+    "real chicken breast",
+    "prawns",
+    "salmon (flaked)",
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

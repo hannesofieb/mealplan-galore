@@ -1,0 +1,78 @@
+{
+  "id": "meatball-sub",
+  "name": "Meatball Sub",
+  "source_account": "@faithsfresh",
+  "source_url": "https://www.instagram.com/p/DUwFJQgkvk_/",
+  "image": "images/recipes/meatball-sub.jpg",
+  "servings": "2",
+  "time": "35 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "hosting",
+    "girl-dinner",
+    "budget"
+  ],
+  "scaling_note": "Original uses 450g beef mince — scaled to 2 generous subs. Freeze leftover meatballs.",
+  "alternative_proteins": [
+    "shop-bought meatballs (frozen — skip steps 1-3)",
+    "pork mince",
+    "lamb mince",
+    "pork and beef mince mixed",
+    "chicken mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "225g beef mince"
+    ],
+    "grains_and_carbs": [
+      "120g Italian breadcrumbs (regular or gluten-free)",
+      "2 sub rolls or a baguette"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "75ml milk",
+      "25g parmesan (grated, for meatballs)",
+      "parmesan (extra, to top)",
+      "mozzarella (to top subs)"
+    ],
+    "aromatics": [
+      "0.5 tsp garlic powder",
+      "1 tbsp fresh parsley (finely chopped, for meatballs)",
+      "fresh parsley (to top)"
+    ],
+    "pantry": [
+      "1 egg",
+      "0.5 tsp salt",
+      "0.5 tsp black pepper",
+      "marinara sauce or passata (several spoonfuls)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "Combine breadcrumbs and milk in a large bowl. Leave to sit for 5 minutes until the breadcrumbs have absorbed the milk.",
+    "Add beef mince, garlic powder, salt, pepper, grated parmesan, egg and chopped parsley. Mix with your hands until combined.",
+    "Roll into golf-ball-sized meatballs and place on a lined baking sheet.",
+    "Bake for 20 minutes, then grill/broil on high for 3 minutes to crisp and brown the tops.",
+    "Slice sub rolls in half. Spread a few spoonfuls of marinara sauce on one side. Add mozzarella slices and 3-4 meatballs.",
+    "Top with another spoonful of marinara, grated parmesan and a sprinkle of parsley.",
+    "Bake at 175°C for 5 minutes until cheese is melted.",
+    "Top with the other half of the roll, slice and serve."
+  ],
+  "bulk_up": "Use full 450g beef mince — makes 8+ meatballs. Freeze extras for another meal.",
+  "bulk_down": null,
+  "storage": "Meatballs keep in fridge 3 days or freeze well. Assembled subs best eaten fresh.",
+  "notes": "The breadcrumb and milk step (panade) is the secret to tender meatballs — don't skip it. Shop-bought or frozen meatballs are a completely valid shortcut for a quick weeknight version. Make the meatballs in bulk and freeze in portions — then subs take 10 minutes.",
+  "twin": {
+    "twin_id": "arrabbiata-spaghetti-meatball-bake",
+    "twin_reason": "Both are Italian-style meatball dishes with marinara and melted cheese — one is in a toasted sub, the other is a pasta bake. Make both from the same batch of meatballs."
+  }
+}

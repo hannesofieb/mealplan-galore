@@ -1,0 +1,76 @@
+{
+  "id": "creamy-tomato-tortellini",
+  "name": "Creamy Tomato Tortellini",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DUalj2nisMj/",
+  "image": "images/recipes/creamy-tomato-tortellini.jpg",
+  "servings": "2",
+  "time": "10 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "quick",
+    "pasta",
+    "comfort",
+    "budget",
+    "girl-dinner",
+    "ten-minute-baddies"
+  ],
+  "ingredients": {
+    "protein": [
+      "300g tomato & mozzarella tortellini (or any filled pasta)"
+    ],
+    "grains_and_carbs": [
+      "1 garlic baguette"
+    ],
+    "vegetables": [
+      "handful baby leaf spinach"
+    ],
+    "dairy_and_fats": [
+      "1-2 tbsp crème fraîche",
+      "handful mature cheddar (grated)"
+    ],
+    "aromatics": [
+      "2 tsp minced garlic",
+      "handful fresh basil",
+      "1 tsp dried parsley"
+    ],
+    "pantry": [
+      "1 tbsp tomato purée",
+      "1 tsp chilli flakes",
+      "oil",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Par boil tortellini for 2–3 minutes. Drain and set aside, reserving 240ml of pasta water.",
+    "In a frying pan, fry minced garlic and chilli flakes in a little oil.",
+    "Add tomato purée and cook for 2 more minutes.",
+    "Add crème fraîche and the tortellini. Mix well.",
+    "Add fresh basil and pasta water until you reach your desired consistency.",
+    "Stir through spinach.",
+    "Top with grated cheddar and dried parsley.",
+    "Serve with garlic bread."
+  ],
+  "bulk_up": "Make with regular pasta instead for a bigger portion without buying more tortellini.",
+  "bulk_down": null,
+  "storage": "Fridge in an airtight container. Reheat until piping hot.",
+  "notes": "One of the fastest dinners in the dataset — genuinely 10 minutes. Any filled pasta works. The tortellini carries the protein so no additional protein source needed.",
+  "twin": {
+    "twin_id": "creamy-red-pesto-sausage-pasta",
+    "twin_reason": "Both are quick creamy pasta dishes ready in under 30 minutes with a similar sauce method — pasta water to loosen, cheese on top, garlic bread on the side."
+  },
+  "alternative_proteins": [
+    "chicken breast (shredded)",
+    "bacon lardons",
+    "chorizo"
+  ]
+}

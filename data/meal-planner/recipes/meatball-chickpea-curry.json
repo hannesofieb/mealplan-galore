@@ -1,0 +1,88 @@
+{
+  "id": "meatball-chickpea-curry",
+  "name": "Meatball & Chickpea Curry",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DUiU4O0CvXp/",
+  "image": "images/recipes/meatball-chickpea-curry.jpg",
+  "servings": "4",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "high-fibre",
+    "curry",
+    "meal-prep",
+    "freezer-friendly",
+    "budget",
+    "girl-dinner"
+  ],
+  "series": "Babe on a Budget — Bonus EP (Busy Girl Meal Prep)",
+  "nutrition_per_portion": {
+    "protein": "25g",
+    "fibre": "13g",
+    "cost_per_portion": "£1.50 approx"
+  },
+  "ingredients": {
+    "protein": [
+      "300g meatballs (frozen, cooked from frozen)",
+      "400g chickpeas (drained)"
+    ],
+    "grains_and_carbs": [
+      "basmati rice (to serve)"
+    ],
+    "vegetables": [
+      "1 red onion (sliced)",
+      "1 green pepper (sliced)",
+      "1 red chilli (sliced, optional)"
+    ],
+    "dairy_and_fats": [
+      "400ml coconut milk",
+      "1 tbsp vegetable oil"
+    ],
+    "aromatics": [
+      "1 tsp minced ginger",
+      "1 tsp minced garlic",
+      "fresh coriander (to serve)"
+    ],
+    "pantry": [
+      "200g chopped tomatoes",
+      "1 tsp ground coriander",
+      "1 tsp ground turmeric",
+      "1 tsp ground cumin",
+      "1 tsp garam masala",
+      "1 tbsp tomato paste (optional)",
+      "1 tbsp mango chutney (optional)"
+    ]
+  },
+  "steps": [
+    "Slice veggies and sweat in vegetable oil for 5 minutes.",
+    "Add minced ginger, garlic and tomato paste. Cook for 2 minutes.",
+    "Add ground coriander, turmeric, cumin and garam masala with a splash of water. Cook for 1 minute.",
+    "Add meatballs and chickpeas. Mix well.",
+    "Add chopped tomatoes and around 350ml of coconut milk. Mix well and bring to a simmer.",
+    "Cover and cook for around 20 minutes, stirring occasionally.",
+    "Serve with rice, a drizzle of remaining coconut milk, fresh coriander and optional mango chutney."
+  ],
+  "bulk_up": null,
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Freezer-friendly. Great for batch cooking.",
+  "notes": "Meatballs can be cooked straight from frozen — no thawing needed. If you don't have individual spices, 1 tbsp curry powder works just as well. Leave out the red chilli if you prefer less heat.",
+  "twin": {
+    "twin_id": "tofu-potato-chickpea-curry-naan",
+    "twin_reason": "Both are coconut milk-based curries with chickpeas and a warming spice blend. Meatball vs tofu as the protein — same comfort food energy, easy to alternate."
+  },
+  "alternative_proteins": [
+    "lamb meatballs",
+    "beef meatballs",
+    "chicken thigh (diced)"
+  ]
+}

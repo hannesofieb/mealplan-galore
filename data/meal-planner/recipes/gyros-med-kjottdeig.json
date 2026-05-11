@@ -1,0 +1,79 @@
+{
+  "id": "gyros-med-kjottdeig",
+  "name": "Gyros with Mince",
+  "original_title": "Gyros med kjøttdeig",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/rask/gyros-med-kjottdeig/",
+  "image": "images/recipes/gyros-med-kjottdeig.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "quick",
+    "girl-dinner",
+    "budget",
+    "comfort",
+    "hosting"
+  ],
+  "alternative_proteins": [
+    "chicken mince",
+    "pork mince",
+    "lamb mince",
+    "beef strips"
+  ],
+  "ingredients": {
+    "protein": [
+      "300g beef mince (or any mince)"
+    ],
+    "grains_and_carbs": [
+      "4 pita breads or flatbreads"
+    ],
+    "vegetables": [
+      "tomato (diced)",
+      "cucumber (diced)",
+      "red onion (sliced)",
+      "lettuce (shredded)"
+    ],
+    "dairy_and_fats": [
+      "3 tbsp greek yoghurt",
+      "1 tbsp olive oil",
+      "1 tbsp crème fraîche or sour cream (optional)"
+    ],
+    "aromatics": [
+      "1 garlic clove (minced)",
+      "dried mint",
+      "lemon juice"
+    ],
+    "pantry": [
+      "1.5 tsp cumin",
+      "1 tsp smoked paprika",
+      "1 tsp dried oregano",
+      "0.5 tsp cinnamon",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Mix mince with cumin, smoked paprika, oregano, cinnamon, salt and pepper.",
+    "Fry in olive oil over high heat until well-browned and cooked through.",
+    "Make a quick tzatziki: mix greek yoghurt with minced garlic, dried mint, lemon juice and salt.",
+    "Warm the pitas.",
+    "Load pitas with mince, tomato, cucumber, red onion and lettuce. Drizzle with tzatziki."
+  ],
+  "bulk_up": "More mince and more pitas — scales easily for a crowd.",
+  "bulk_down": null,
+  "storage": "Store mince separately. Reheat and assemble fresh pitas.",
+  "notes": "A quick weeknight spin on Greek gyros using mince instead of rotisserie-style meat. The cinnamon in the spice mix is key to the authentic gyros flavour — don't skip it. Works with any mince.",
+  "twin": {
+    "twin_id": "crispy-greek-smash-wraps",
+    "twin_reason": "Both are Greek-spiced minced meat dishes in flatbread with tzatziki-style yoghurt. Smash wraps are pan-crisped; gyros are in warm pitas — same flavour world."
+  }
+}

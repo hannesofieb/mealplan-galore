@@ -1,0 +1,63 @@
+{
+  "id": "toast-med-stekt-egg",
+  "name": "Toast with Fried Egg",
+  "original_title": "Toast med stekt egg",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/rask/toast-med-stekt-egg/",
+  "image": "images/recipes/toast-med-stekt-egg.jpg",
+  "servings": "1",
+  "time": "10 min",
+  "meal_type": [
+    "breakfast",
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "quick",
+    "girl-dinner",
+    "budget",
+    "comfort",
+    "ten-minute-baddies"
+  ],
+  "method_note": "Recipe reconstructed from Matprat.no — URL fetch was blocked. Based on recipe name and standard Norwegian home cooking technique.",
+  "alternative_proteins": [
+    "poached egg",
+    "scrambled egg",
+    "smoked salmon + egg"
+  ],
+  "ingredients": {
+    "protein": [
+      "1-2 eggs"
+    ],
+    "grains_and_carbs": [
+      "2 slices bread (white or sourdough)"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "butter (for frying and buttering toast)"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Toast the bread until golden. Butter generously.",
+    "Fry egg(s) in butter over medium heat. Season with salt and pepper.",
+    "Serve fried egg on buttered toast."
+  ],
+  "bulk_up": "More eggs and more toast — very easy to scale.",
+  "bulk_down": null,
+  "storage": "Best eaten immediately.",
+  "notes": "Norwegian home cooking staple. Serve with whatever you have — cheese, jam, pickles, hot sauce. A perfect late-night girl dinner. Optional toppings: grated cheese melted on toast before adding egg, sliced tomato, hot sauce.",
+  "twin": {
+    "twin_id": "big-veggie-brekkie-boab6-leftovers",
+    "twin_reason": "Both are quick egg-on-toast comfort meals — the big brekkie adds sausages and mushrooms; this is the stripped-back, 5-minute version."
+  }
+}

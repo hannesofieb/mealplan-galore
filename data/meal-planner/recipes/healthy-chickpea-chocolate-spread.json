@@ -1,0 +1,63 @@
+{
+  "id": "healthy-chickpea-chocolate-spread",
+  "name": "Healthy Chickpea Chocolate Spread",
+  "source_account": "@sandrast0rm",
+  "source_url": "https://www.instagram.com/p/DQwto2DDOKR/",
+  "image": "images/recipes/healthy-chickpea-chocolate-spread.jpg",
+  "servings": "makes a jar",
+  "time": "5 min",
+  "meal_type": [
+    "breakfast",
+    "snack"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "no-cook",
+    "high-protein",
+    "quick",
+    "budget",
+    "girl-dinner",
+    "ten-minute-baddies"
+  ],
+  "original_language": "Norwegian",
+  "original_title": "Sunt sjokoladepålegg",
+  "ingredients": {
+    "protein": [
+      "400g tin chickpeas (drained, rinsed well)"
+    ],
+    "grains_and_carbs": [],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "1-2 tbsp hazelnut butter"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "100ml cocoa powder",
+      "100ml maple syrup",
+      "2 tsp aquafaba (chickpea liquid) or milk (to adjust consistency)",
+      "pinch of salt"
+    ]
+  },
+  "steps": [
+    "Rinse chickpeas thoroughly.",
+    "Add all ingredients to a blender: chickpeas, cocoa powder, maple syrup and hazelnut butter.",
+    "Blend until completely smooth and creamy.",
+    "Add aquafaba or milk a little at a time if the spread is too thick.",
+    "Taste and adjust — more maple syrup for sweetness, more cocoa for intensity.",
+    "Season with a pinch of salt."
+  ],
+  "bulk_up": null,
+  "bulk_down": null,
+  "storage": "Fridge in an airtight container for up to 5 days. Can be frozen in small portions for up to 3 months — thaw in fridge before use.",
+  "notes": "Essentially a high-protein, high-fibre Nutella alternative. The hazelnut butter is what gives it the closest Nutella flavour — don't skip it if possible. Rinse the chickpeas very well to remove any tinned flavour. Works spread on toast, as a dip for fruit, or stirred into yoghurt.",
+  "twin": {
+    "twin_id": "emsbalance-budget-week-5-breakfast",
+    "twin_reason": "Both are chocolate-forward, no-cook breakfast/snack preparations that can be made in advance and used across the week. Chocolate chia pudding vs chocolate chickpea spread."
+  }
+}

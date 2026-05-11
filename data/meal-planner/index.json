@@ -1,0 +1,7743 @@
+{
+  "last_updated": "2026-05-09",
+  "recipes": [
+    {
+      "id": "chipotle-chickpeas-baked-sweet-potato",
+      "name": "Chipotle Chickpeas on Baked Sweet Potato",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/chipotle-chickpeas-baked-sweet-potato.jpg",
+      "time": "30 min",
+      "servings": "2-3",
+      "meal_type": "dinner",
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "meal-prep",
+        "freezer-friendly",
+        "budget",
+        "gluten-free"
+      ],
+      "protein": [
+        "chickpeas"
+      ],
+      "grains_and_carbs": [
+        "sweet potato"
+      ],
+      "vegetables": [
+        "red onion",
+        "broccoli",
+        "peas",
+        "spinach"
+      ],
+      "leftover_lunch": true,
+      "twin_id": "roasted-sweet-potato-paneer-curry",
+      "alternative_proteins": [
+        "chicken thigh (diced)",
+        "lamb mince",
+        "prawns"
+      ]
+    },
+    {
+      "id": "creamy-red-pesto-sausage-pasta",
+      "name": "Creamy Red Pesto & Sausage Pasta",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/creamy-red-pesto-sausage-pasta.jpg",
+      "time": "30 min",
+      "servings": "2-4",
+      "meal_type": "dinner",
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "pasta",
+        "meal-prep",
+        "freezer-friendly",
+        "budget"
+      ],
+      "protein": [
+        "Sausages"
+      ],
+      "grains_and_carbs": [
+        "pasta"
+      ],
+      "vegetables": [
+        "red onion",
+        "spinach"
+      ],
+      "leftover_lunch": true,
+      "twin_id": "kremet-pasta-rod-pesto-salsiccia",
+      "alternative_proteins": [
+        "chicken thigh (sliced)",
+        "bacon lardons",
+        "chorizo"
+      ]
+    },
+    {
+      "id": "halloumi-black-bean-tray-bake-tacos",
+      "name": "Halloumi & Black Bean Tray Bake Tacos",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/halloumi-black-bean-tray-bake-tacos.jpg",
+      "time": "30 min",
+      "servings": "2-3",
+      "meal_type": "dinner",
+      "season": [
+        "summer",
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "meal-prep",
+        "freezer-friendly",
+        "budget",
+        "tray-bake"
+      ],
+      "protein": [
+        "black beans",
+        "halloumi"
+      ],
+      "grains_and_carbs": [
+        "mini wraps"
+      ],
+      "vegetables": [
+        "red onion",
+        "bell pepper"
+      ],
+      "leftover_lunch": true,
+      "twin_id": "bifftaco",
+      "alternative_proteins": [
+        "chicken thigh",
+        "pulled pork",
+        "lamb mince",
+        "beef mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "tofu-fried-rice",
+      "name": "Tofu Fried Rice",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/tofu-fried-rice.jpg",
+      "time": "30 min",
+      "servings": "3",
+      "meal_type": "dinner",
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "meal-prep",
+        "budget",
+        "asian-inspired"
+      ],
+      "protein": [
+        "tofu",
+        "eggs"
+      ],
+      "grains_and_carbs": [
+        "rice"
+      ],
+      "vegetables": [
+        "spring onions",
+        "bell pepper",
+        "mushrooms",
+        "peas"
+      ],
+      "leftover_lunch": true,
+      "twin_id": "gochujang-chicken-fried-rice",
+      "alternative_proteins": [
+        "chicken breast (diced)",
+        "prawns",
+        "beef strips"
+      ]
+    },
+    {
+      "id": "roasted-sweet-potato-paneer-curry",
+      "name": "Roasted Sweet Potato & Paneer Curry",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/roasted-sweet-potato-paneer-curry.jpg",
+      "time": "30-40 min",
+      "servings": "3-4",
+      "meal_type": "dinner",
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "meal-prep",
+        "freezer-friendly",
+        "budget",
+        "curry",
+        "gluten-free"
+      ],
+      "protein": [
+        "paneer"
+      ],
+      "grains_and_carbs": [
+        "rice",
+        "sweet potato"
+      ],
+      "vegetables": [
+        "peas"
+      ],
+      "leftover_lunch": true,
+      "twin_id": "peanottcurry-sotpotet-blomkal",
+      "alternative_proteins": [
+        "chicken thigh",
+        "lamb",
+        "prawns"
+      ]
+    },
+    {
+      "id": "cheesy-mushroom-sausage-pot-pie",
+      "name": "Cheesy Mushroom & Sausage Pot Pie",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/cheesy-mushroom-sausage-pot-pie.jpg",
+      "time": "30-40 min",
+      "servings": "2-4",
+      "meal_type": "dinner",
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "comfort",
+        "bake",
+        "meal-prep",
+        "budget"
+      ],
+      "protein": [
+        "Sausages"
+      ],
+      "grains_and_carbs": [
+        "tiger bread",
+        "white potato"
+      ],
+      "vegetables": [
+        "white onion",
+        "mushrooms",
+        "tenderstem broccoli"
+      ],
+      "leftover_lunch": true,
+      "twin_id": "polsegryte",
+      "alternative_proteins": [
+        "chicken thigh",
+        "bacon lardons",
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "marry-me-butterbean-potato-bowls",
+      "name": "Marry Me Butterbean Potato Bowls",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/marry-me-butterbean-potato-bowls.jpg",
+      "time": "30 min",
+      "servings": "3",
+      "meal_type": "dinner",
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "gluten-free",
+        "meal-prep",
+        "freezer-friendly",
+        "budget"
+      ],
+      "protein": [
+        "butter beans"
+      ],
+      "grains_and_carbs": [
+        "white potato"
+      ],
+      "vegetables": [
+        "white onion",
+        "spinach",
+        "tenderstem broccoli"
+      ],
+      "leftover_lunch": true,
+      "twin_id": "creamy-asparagus-butterbeans",
+      "alternative_proteins": [
+        "chicken thigh (sliced)",
+        "chorizo",
+        "bacon lardons"
+      ]
+    },
+    {
+      "id": "mixed-bean-chilli-halloumi-garlic-bread",
+      "name": "Mixed Bean Chilli & Halloumi Stuffed Garlic Bread",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/mixed-bean-chilli-halloumi-garlic-bread.jpg",
+      "time": "30 min",
+      "servings": "4",
+      "meal_type": "dinner",
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "comfort",
+        "meal-prep",
+        "freezer-friendly",
+        "budget"
+      ],
+      "protein": [
+        "mixed beans",
+        "kidney beans",
+        "halloumi"
+      ],
+      "grains_and_carbs": [
+        "garlic baguette"
+      ],
+      "vegetables": [
+        "white onion",
+        "red pepper",
+        "mushrooms"
+      ],
+      "leftover_lunch": true,
+      "alternative_proteins": [
+        "beef mince",
+        "pulled pork",
+        "chicken thigh"
+      ],
+      "twin_id": "chili-sin-carne-sotpotet"
+    },
+    {
+      "id": "spinach-ricotta-spaghetti-bake",
+      "name": "Spinach & Ricotta Spaghetti Bake",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/spinach-ricotta-spaghetti-bake.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": "dinner",
+      "season": [
+        "spring",
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "pasta",
+        "bake",
+        "meal-prep",
+        "budget"
+      ],
+      "protein": [
+        "ricotta"
+      ],
+      "grains_and_carbs": [
+        "spaghetti"
+      ],
+      "vegetables": [
+        "spinach"
+      ],
+      "leftover_lunch": true,
+      "twin_id": "creamy-roasted-tomato-basil-orzo",
+      "alternative_proteins": [
+        "chicken breast (shredded)",
+        "bacon lardons",
+        "salmon (flaked)",
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "gnocchi-bolognese-bake",
+      "name": "Gnocchi Bolognese Bake",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/gnocchi-bolognese-bake.jpg",
+      "time": "30-40 min",
+      "servings": "4",
+      "meal_type": "dinner",
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "comfort",
+        "bake",
+        "meal-prep",
+        "freezer-friendly",
+        "budget"
+      ],
+      "protein": [
+        "Mince"
+      ],
+      "grains_and_carbs": [
+        "gnocchi"
+      ],
+      "vegetables": [
+        "white onion",
+        "carrot",
+        "red pepper",
+        "mushrooms"
+      ],
+      "leftover_lunch": true,
+      "twin_id": "cheesy-chilli-macaroni",
+      "alternative_proteins": [
+        "beef mince",
+        "pork mince",
+        "lamb mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "emsbalance-budget-week-1-breakfasts",
+      "name": "Brekkie Options — Budget Week 1",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/emsbalance-budget-week-1-breakfasts.jpg",
+      "time": "5-10 min",
+      "servings": "1",
+      "meal_type": "breakfast",
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "budget",
+        "uses-week-ingredients"
+      ]
+    },
+    {
+      "id": "emsbalance-budget-week-2-breakfast",
+      "name": "Lemon Weetabix Cheesecake",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/emsbalance-budget-week-2-breakfast.jpg",
+      "time": "5 min + fridge time",
+      "servings": "1",
+      "meal_type": "breakfast",
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "no-cook",
+        "high-protein",
+        "budget",
+        "meal-prep"
+      ],
+      "twin_id": "emsbalance-budget-week-7-breakfast"
+    },
+    {
+      "id": "festive-veggie-sausage-rolls",
+      "name": "Festive Veggie Sausage Rolls",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/festive-veggie-sausage-rolls.jpg",
+      "time": "30 min",
+      "servings": "10-12 rolls",
+      "meal_type": "snack",
+      "season": [
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "bake",
+        "festive",
+        "entertaining",
+        "snack",
+        "freezer-friendly"
+      ],
+      "protein": [
+        "Sausages"
+      ],
+      "grains_and_carbs": [
+        "puff pastry",
+        "stuffing mix"
+      ],
+      "vegetables": [],
+      "alternative_proteins": [
+        "pork sausage meat",
+        "pork & apple sausage meat"
+      ],
+      "twin_id": "spinat-feta-ruller-couscoussalat"
+    },
+    {
+      "id": "veggie-festive-sarnies",
+      "name": "Veggie Festive Sarnies",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/veggie-festive-sarnies.jpg",
+      "time": "30 min",
+      "servings": "2-4",
+      "meal_type": "dinner",
+      "season": [
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "festive",
+        "comfort",
+        "budget"
+      ],
+      "protein": [
+        "halloumi"
+      ],
+      "grains_and_carbs": [
+        "baby potatoes",
+        "stuffing",
+        "baguette"
+      ],
+      "vegetables": [
+        "shallots",
+        "rocket"
+      ],
+      "leftover_lunch": true,
+      "alternative_proteins": [
+        "turkey breast",
+        "pulled pork",
+        "smoked salmon",
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "one-pot-mushroom-lentil-lasagne",
+      "name": "One Pot Mushroom & Lentil Lasagne",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/one-pot-mushroom-lentil-lasagne.jpg",
+      "time": "30-40 min",
+      "servings": "2-3",
+      "meal_type": "dinner",
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "comfort",
+        "one-pot",
+        "meal-prep",
+        "freezer-friendly",
+        "budget"
+      ],
+      "protein": [
+        "lentils"
+      ],
+      "grains_and_carbs": [
+        "lasagne sheets"
+      ],
+      "vegetables": [
+        "shallots",
+        "mushrooms"
+      ],
+      "leftover_lunch": true,
+      "alternative_proteins": [
+        "beef mince",
+        "lamb mince",
+        "chicken mince",
+        "pork mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "smoky-bbq-bean-halloumi-burritos",
+      "name": "Smoky BBQ Bean & Halloumi Burritos",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/smoky-bbq-bean-halloumi-burritos.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": "dinner",
+      "season": [
+        "summer",
+        "spring"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "meal-prep",
+        "freezer-friendly",
+        "budget"
+      ],
+      "protein": [
+        "mixed beans",
+        "halloumi"
+      ],
+      "grains_and_carbs": [
+        "rice",
+        "tortilla wraps"
+      ],
+      "vegetables": [
+        "shallots",
+        "red chilli",
+        "green pepper",
+        "avocado",
+        "lettuce"
+      ],
+      "leftover_lunch": true,
+      "twin_id": "pulled-pork-coleslaw",
+      "alternative_proteins": [
+        "pulled pork",
+        "beef mince",
+        "chicken thigh (shredded)",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "creamy-boursin-sausage-sprout-pasta",
+      "name": "Creamy Boursin, Sausage & Sprout Pasta",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/creamy-boursin-sausage-sprout-pasta.jpg",
+      "time": "20 min",
+      "servings": "3",
+      "meal_type": "dinner",
+      "season": [
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "pasta",
+        "comfort",
+        "festive",
+        "budget",
+        "quick"
+      ],
+      "protein": [
+        "Sausages"
+      ],
+      "grains_and_carbs": [
+        "pasta"
+      ],
+      "vegetables": [
+        "shallots",
+        "brussels sprouts"
+      ],
+      "leftover_lunch": true,
+      "twin_id": "creamy-pasta-fennel-mushrooms-spinach-ham",
+      "alternative_proteins": [
+        "bacon lardons",
+        "pancetta",
+        "chicken thigh (sliced)"
+      ]
+    },
+    {
+      "id": "tofu-potato-chickpea-curry-naan",
+      "name": "Tofu, Potato & Chickpea Curry with Mini Naan Bites",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/tofu-potato-chickpea-curry-naan.jpg",
+      "time": "30-40 min",
+      "servings": "3",
+      "meal_type": "dinner",
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "curry",
+        "meal-prep",
+        "freezer-friendly",
+        "budget"
+      ],
+      "protein": [
+        "tofu",
+        "chickpeas"
+      ],
+      "grains_and_carbs": [
+        "baby potatoes",
+        "naan"
+      ],
+      "vegetables": [
+        "shallots",
+        "red chilli",
+        "green pepper"
+      ],
+      "leftover_lunch": true,
+      "twin_id": "tandoori-paneer-loaded-naans",
+      "alternative_proteins": [
+        "chicken thigh",
+        "lamb",
+        "prawns"
+      ]
+    },
+    {
+      "id": "emsbalance-budget-week-3-breakfast",
+      "name": "Hazelnut Crème Pastries",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/emsbalance-budget-week-3-breakfast.jpg",
+      "time": "20 min",
+      "servings": "makes a tray",
+      "meal_type": "breakfast",
+      "season": [
+        "winter",
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "bake",
+        "sweet",
+        "budget",
+        "entertaining"
+      ],
+      "twin_id": "emsbalance-budget-week-8-breakfast"
+    },
+    {
+      "id": "baked-feta-sausage-chickpea-pasta",
+      "name": "Baked Feta, Sausage & Chickpea Pasta",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/baked-feta-sausage-chickpea-pasta.jpg",
+      "time": "30 min",
+      "servings": "5",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "summer",
+        "spring"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "high-fibre",
+        "bake",
+        "meal-prep",
+        "pasta",
+        "budget",
+        "girl-dinner"
+      ],
+      "protein": [
+        "Sausages",
+        "chickpeas",
+        "feta"
+      ],
+      "grains_and_carbs": [
+        "pasta"
+      ],
+      "vegetables": [
+        "baby plum tomatoes",
+        "red onion",
+        "red pepper"
+      ],
+      "twin_id": "creamy-sausage-broccoli-pasta",
+      "alternative_proteins": [
+        "chorizo",
+        "bacon lardons",
+        "chicken thigh (diced)"
+      ]
+    },
+    {
+      "id": "harissa-paneer-sweet-potato-tray-bake",
+      "name": "Harissa Paneer & Sweet Potato Tray Bake",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/harissa-paneer-sweet-potato-tray-bake.jpg",
+      "time": "35 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "gluten-free",
+        "tray-bake",
+        "meal-prep",
+        "budget",
+        "girl-dinner",
+        "spicy"
+      ],
+      "protein": [
+        "paneer",
+        "chickpeas"
+      ],
+      "grains_and_carbs": [
+        "sweet potato"
+      ],
+      "vegetables": [
+        "bell pepper",
+        "red onion",
+        "baby plum tomatoes"
+      ],
+      "twin_id": "sweet-potato-taco-bowls-avocado-crema",
+      "alternative_proteins": [
+        "chicken thigh",
+        "lamb chops",
+        "prawns",
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "creamy-sausage-broccoli-pasta",
+      "name": "Creamy Sausage & Broccoli Pasta",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/creamy-sausage-broccoli-pasta.jpg",
+      "time": "25 min",
+      "servings": "2-3",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "pasta",
+        "comfort",
+        "quick",
+        "meal-prep",
+        "budget",
+        "girl-dinner"
+      ],
+      "protein": [
+        "Sausages"
+      ],
+      "grains_and_carbs": [
+        "pasta"
+      ],
+      "vegetables": [
+        "broccoli",
+        "red onion"
+      ],
+      "twin_id": "baked-feta-sausage-chickpea-pasta",
+      "alternative_proteins": [
+        "bacon lardons",
+        "chicken thigh (sliced)",
+        "chorizo"
+      ]
+    },
+    {
+      "id": "teriyaki-tofu-noodle-bowls",
+      "name": "Teriyaki Tofu Noodle Bowls",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/teriyaki-tofu-noodle-bowls.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "asian-inspired",
+        "meal-prep",
+        "budget",
+        "girl-dinner"
+      ],
+      "protein": [
+        "tofu",
+        "eggs"
+      ],
+      "grains_and_carbs": [
+        "noodles"
+      ],
+      "vegetables": [
+        "pak choi",
+        "tenderstem broccoli"
+      ],
+      "twin_id": "honey-cashew-chicken",
+      "alternative_proteins": [
+        "chicken breast",
+        "beef strips",
+        "prawns"
+      ]
+    },
+    {
+      "id": "piri-piri-nandos-flatbreads",
+      "name": "Piri Piri Nando's Style Flatbreads",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/piri-piri-nandos-flatbreads.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "summer",
+        "spring"
+      ],
+      "tags": [
+        "vegetarian",
+        "spicy",
+        "quick",
+        "budget",
+        "girl-dinner",
+        "flatbread"
+      ],
+      "protein": [
+        "halloumi"
+      ],
+      "grains_and_carbs": [
+        "sweet potato",
+        "flatbread"
+      ],
+      "vegetables": [
+        "tenderstem broccoli",
+        "peas",
+        "baby gem lettuce"
+      ],
+      "twin_id": "smashed-potato-halloumi-bowls",
+      "alternative_proteins": [
+        "chicken thigh",
+        "pork tenderloin",
+        "prawns",
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "hot-honey-harissa-pasta",
+      "name": "Hot Honey & Harissa Pasta",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/hot-honey-harissa-pasta.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "pasta",
+        "spicy",
+        "quick",
+        "meal-prep",
+        "budget",
+        "girl-dinner"
+      ],
+      "protein": [
+        "halloumi"
+      ],
+      "grains_and_carbs": [
+        "pasta"
+      ],
+      "vegetables": [
+        "baby plum tomatoes",
+        "bell pepper",
+        "red onion"
+      ],
+      "twin_id": "penne-alla-vodka",
+      "alternative_proteins": [
+        "chicken thigh (diced)",
+        "chorizo",
+        "lamb mince"
+      ]
+    },
+    {
+      "id": "emsbalance-budget-week-4-breakfast",
+      "name": "Mini Baked Egg Cups",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/emsbalance-budget-week-4-breakfast.jpg",
+      "time": "30 min",
+      "servings": "1240mls",
+      "meal_type": [
+        "breakfast",
+        "lunch",
+        "snack"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "meal-prep",
+        "gluten-free",
+        "budget",
+        "girl-dinner"
+      ],
+      "twin_id": "carrot-cake-pancakes"
+    },
+    {
+      "id": "red-thai-noodle-soup",
+      "name": "Red Thai Noodle Soup",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/red-thai-noodle-soup.jpg",
+      "time": "10 min",
+      "servings": "1",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "series": "Ten Minute Baddies — EP 1",
+      "tags": [
+        "vegetarian",
+        "quick",
+        "girl-dinner",
+        "asian-inspired",
+        "budget",
+        "flexible",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "eggs",
+        "gyozas (optional)"
+      ],
+      "grains_and_carbs": [
+        "noodles"
+      ],
+      "vegetables": [
+        "tenderstem broccoli",
+        "kimchi (optional)"
+      ],
+      "twin_id": "quick-spicy-coconut-noodles",
+      "alternative_proteins": [
+        "chicken breast (poached)",
+        "prawns",
+        "beef strips"
+      ]
+    },
+    {
+      "id": "sticky-cauliflower-wings",
+      "name": "Sticky Cauliflower Wings",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/sticky-cauliflower-wings.jpg",
+      "time": "25 min",
+      "servings": "1-2",
+      "meal_type": [
+        "snack",
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "girl-dinner",
+        "budget",
+        "flexible",
+        "air-fryer",
+        "hosting"
+      ],
+      "protein": [],
+      "grains_and_carbs": [
+        "plain flour"
+      ],
+      "vegetables": [
+        "cauliflower"
+      ],
+      "alternative_proteins": [
+        "chicken wings",
+        "chicken drumsticks"
+      ],
+      "twin_id": "blomkaltaco-kikerter-mangosalat"
+    },
+    {
+      "id": "cheesy-smashed-black-bean-quesadillas",
+      "name": "Cheesy Smashed Black Bean Quesadillas",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/cheesy-smashed-black-bean-quesadillas.jpg",
+      "time": "10 min",
+      "servings": "1-2",
+      "meal_type": [
+        "dinner",
+        "lunch",
+        "snack"
+      ],
+      "season": [
+        "all"
+      ],
+      "series": "Ten Minute Baddies — EP 2",
+      "tags": [
+        "vegetarian",
+        "vegan-adaptable",
+        "quick",
+        "girl-dinner",
+        "hosting",
+        "budget",
+        "flexible",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "black beans"
+      ],
+      "grains_and_carbs": [
+        "mini tortillas"
+      ],
+      "vegetables": [
+        "lettuce",
+        "tomatoes",
+        "red onion",
+        "sweetcorn"
+      ],
+      "twin_id": "smoky-bbq-bean-halloumi-burritos",
+      "alternative_proteins": [
+        "pulled chicken",
+        "beef mince",
+        "chorizo",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "chorizo-halloumi-hot-honey-crunch-wraps",
+      "name": "Chorizo, Halloumi & Hot Honey Crunch Wraps with Cheesy Herby Fries",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/chorizo-halloumi-hot-honey-crunch-wraps.jpg",
+      "time": "30 min",
+      "servings": "1",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "girl-dinner",
+        "hosting",
+        "comfort",
+        "budget",
+        "spicy",
+        "air-fryer"
+      ],
+      "protein": [
+        "Chorizo",
+        "halloumi"
+      ],
+      "grains_and_carbs": [
+        "potatoes",
+        "wrap"
+      ],
+      "vegetables": [
+        "red bell pepper"
+      ],
+      "twin_id": "chickpea-chicken-caesar-crunch-wraps",
+      "alternative_proteins": [
+        "real chorizo",
+        "bacon",
+        "pulled pork",
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "paneer-chickpea-cauliflower-tikka-tray-bake",
+      "name": "Paneer, Chickpea & Cauliflower Tikka Tray Bake",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/paneer-chickpea-cauliflower-tikka-tray-bake.jpg",
+      "time": "35 min",
+      "servings": "3",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "gluten-free",
+        "tray-bake",
+        "curry",
+        "meal-prep",
+        "freezer-friendly",
+        "budget",
+        "girl-dinner"
+      ],
+      "protein": [
+        "paneer",
+        "chickpeas"
+      ],
+      "grains_and_carbs": [
+        "rice"
+      ],
+      "vegetables": [
+        "cauliflower",
+        "red onion"
+      ],
+      "twin_id": "harissa-paneer-sweet-potato-tray-bake",
+      "alternative_proteins": [
+        "chicken thigh",
+        "lamb",
+        "prawns",
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "shredded-tofu-shawarma-kebabs",
+      "name": "Shredded Tofu Shawarma Kebabs",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/shredded-tofu-shawarma-kebabs.jpg",
+      "time": "45 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "meal-prep",
+        "budget",
+        "girl-dinner",
+        "air-fryer",
+        "spicy"
+      ],
+      "protein": [
+        "tofu"
+      ],
+      "grains_and_carbs": [
+        "potatoes",
+        "wraps"
+      ],
+      "vegetables": [
+        "lettuce",
+        "cucumber",
+        "red onion"
+      ],
+      "twin_id": "one-pan-chicken-shawarma-roasted-garlic",
+      "alternative_proteins": [
+        "chicken thigh (shredded)",
+        "lamb mince",
+        "beef mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "marry-me-butterbean-lasagne",
+      "name": "Marry Me Butterbean Lasagne",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/marry-me-butterbean-lasagne.jpg",
+      "time": "35 min",
+      "servings": "3",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "comfort",
+        "one-pot",
+        "meal-prep",
+        "freezer-friendly",
+        "budget",
+        "girl-dinner"
+      ],
+      "protein": [
+        "butter beans"
+      ],
+      "grains_and_carbs": [
+        "lasagne sheets",
+        "garlic baguette"
+      ],
+      "vegetables": [
+        "spinach"
+      ],
+      "twin_id": "vegetarisk-moussaka",
+      "alternative_proteins": [
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "spicy-fajita-tray-bake",
+      "name": "Spicy Fajita Tray Bake",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/spicy-fajita-tray-bake.jpg",
+      "time": "35 min",
+      "servings": "3",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "summer",
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "gluten-free",
+        "tray-bake",
+        "spicy",
+        "meal-prep",
+        "budget",
+        "girl-dinner"
+      ],
+      "protein": [
+        "chickpeas"
+      ],
+      "grains_and_carbs": [
+        "white potatoes"
+      ],
+      "vegetables": [
+        "red onion",
+        "bell peppers",
+        "mushrooms",
+        "avocado"
+      ],
+      "twin_id": "fajitas-biff-mangosalsa",
+      "alternative_proteins": [
+        "chicken thigh",
+        "beef mince",
+        "pulled pork",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "creamy-tomato-tortellini",
+      "name": "Creamy Tomato Tortellini",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/creamy-tomato-tortellini.jpg",
+      "time": "10 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "quick",
+        "pasta",
+        "comfort",
+        "budget",
+        "girl-dinner"
+      ],
+      "protein": [
+        "tortellini"
+      ],
+      "grains_and_carbs": [
+        "tortellini",
+        "garlic baguette"
+      ],
+      "vegetables": [
+        "spinach"
+      ],
+      "twin_id": "creamy-red-pesto-sausage-pasta",
+      "alternative_proteins": [
+        "chicken breast (shredded)",
+        "bacon lardons",
+        "chorizo"
+      ]
+    },
+    {
+      "id": "emsbalance-budget-week-5-breakfast",
+      "name": "Dark Chocolate & Raspberry Chia Pudding",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/emsbalance-budget-week-5-breakfast.jpg",
+      "time": "5 min + overnight",
+      "servings": "1",
+      "meal_type": [
+        "breakfast"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "no-cook",
+        "high-protein",
+        "meal-prep",
+        "budget"
+      ],
+      "twin_id": "lemon-curd-white-chocolate-chia-pudding"
+    },
+    {
+      "id": "meatball-chickpea-curry",
+      "name": "Meatball & Chickpea Curry",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/meatball-chickpea-curry.jpg",
+      "time": "30 min",
+      "servings": "4",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "series": "Babe on a Budget — Bonus EP",
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "high-fibre",
+        "curry",
+        "meal-prep",
+        "freezer-friendly",
+        "budget",
+        "girl-dinner"
+      ],
+      "protein": [
+        "Meatballs",
+        "chickpeas"
+      ],
+      "grains_and_carbs": [
+        "rice"
+      ],
+      "vegetables": [
+        "red onion",
+        "green pepper",
+        "red chilli"
+      ],
+      "twin_id": "one-pot-dal",
+      "alternative_proteins": [
+        "lamb meatballs",
+        "beef meatballs",
+        "chicken thigh (diced)"
+      ]
+    },
+    {
+      "id": "hot-honey-sweet-potato-veggie-mince-bowls",
+      "name": "Hot Honey Sweet Potato & Veggie Mince Bowls",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/hot-honey-sweet-potato-veggie-mince-bowls.jpg",
+      "time": "30 min",
+      "servings": "1",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "gluten-free",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "spicy"
+      ],
+      "protein": [
+        "Mince"
+      ],
+      "grains_and_carbs": [
+        "sweet potato"
+      ],
+      "vegetables": [
+        "baby plum tomatoes",
+        "red onion",
+        "avocado"
+      ],
+      "twin_id": "baked-sweet-potato-mince-cottage-cheese",
+      "alternative_proteins": [
+        "beef mince",
+        "lamb mince",
+        "chicken mince",
+        "pork mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "lemon-curd-white-chocolate-chia-pudding",
+      "name": "Lemon Curd & White Chocolate Chia Pudding",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/lemon-curd-white-chocolate-chia-pudding.jpg",
+      "time": "5 min + overnight",
+      "servings": "1",
+      "meal_type": [
+        "breakfast"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "no-cook",
+        "high-protein",
+        "meal-prep",
+        "budget"
+      ],
+      "twin_id": "lemon-white-choc-raspberry-weetabix"
+    },
+    {
+      "id": "sausage-pesto-mozzarella-potato-bake",
+      "name": "Sausage, Pesto & Mozzarella Potato Bake",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/sausage-pesto-mozzarella-potato-bake.jpg",
+      "time": "40 min",
+      "servings": "3",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "tray-bake",
+        "comfort",
+        "meal-prep",
+        "budget",
+        "girl-dinner"
+      ],
+      "protein": [
+        "Sausages"
+      ],
+      "grains_and_carbs": [
+        "white potatoes"
+      ],
+      "vegetables": [
+        "red onion",
+        "tenderstem broccoli",
+        "baby plum tomatoes"
+      ],
+      "twin_id": "mediterranean-halloumi-potato-bake",
+      "alternative_proteins": [
+        "chicken thigh",
+        "chorizo",
+        "bacon lardons",
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "tofu-cornflake-crunch-ciabattas",
+      "name": "Tofu Cornflake Crunch Ciabattas",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/tofu-cornflake-crunch-ciabattas.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "comfort",
+        "budget",
+        "girl-dinner",
+        "air-fryer"
+      ],
+      "protein": [
+        "tofu"
+      ],
+      "grains_and_carbs": [
+        "white potatoes",
+        "ciabatta"
+      ],
+      "vegetables": [
+        "baby gem lettuce",
+        "pickled red onion"
+      ],
+      "twin_id": "sticky-cauliflower-wings",
+      "alternative_proteins": [
+        "chicken breast (flattened)",
+        "fish fillet (white fish)",
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "cheesy-chilli-macaroni",
+      "name": "Cheesy Chilli Macaroni",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/cheesy-chilli-macaroni.jpg",
+      "time": "30-60 min",
+      "servings": "4",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "comfort",
+        "pasta",
+        "meal-prep",
+        "freezer-friendly",
+        "budget",
+        "girl-dinner",
+        "spicy"
+      ],
+      "protein": [
+        "Mince",
+        "kidney beans"
+      ],
+      "grains_and_carbs": [
+        "macaroni"
+      ],
+      "vegetables": [
+        "red onion",
+        "red pepper"
+      ],
+      "twin_id": "makaronigrateng-med-polse",
+      "alternative_proteins": [
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "hot-honey-halloumi-tacos-charred-corn",
+      "name": "Hot Honey Halloumi Tacos with Charred Corn",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/hot-honey-halloumi-tacos-charred-corn.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "summer",
+        "spring"
+      ],
+      "tags": [
+        "vegetarian",
+        "quick",
+        "spicy",
+        "comfort",
+        "budget",
+        "girl-dinner",
+        "hosting"
+      ],
+      "protein": [
+        "halloumi"
+      ],
+      "grains_and_carbs": [
+        "taco wraps"
+      ],
+      "vegetables": [
+        "sweetcorn",
+        "avocado",
+        "pickled red onion"
+      ],
+      "twin_id": "shrimp-tacos-pineapple-salsa",
+      "alternative_proteins": [
+        "chicken thigh",
+        "pulled pork",
+        "prawns",
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "mini-cheesy-cottage-pies",
+      "name": "Mini Cheesy Cottage Pies",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/mini-cheesy-cottage-pies.jpg",
+      "time": "45 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "comfort",
+        "meal-prep",
+        "budget",
+        "girl-dinner",
+        "bake"
+      ],
+      "protein": [
+        "Mince"
+      ],
+      "grains_and_carbs": [
+        "white potatoes"
+      ],
+      "vegetables": [
+        "white onion",
+        "carrot",
+        "mushrooms",
+        "tenderstem broccoli"
+      ],
+      "twin_id": "cheesy-mushroom-sausage-pot-pie",
+      "alternative_proteins": [
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "emsbalance-budget-week-6-breakfast",
+      "name": "Jammy Boiled Eggs & Hot Honey on Sourdough",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/emsbalance-budget-week-6-breakfast.jpg",
+      "time": "10 min",
+      "servings": "1",
+      "meal_type": [
+        "breakfast"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "quick",
+        "budget",
+        "girl-dinner",
+        "ten-minute-baddies"
+      ],
+      "twin_id": "red-pesto-chickpeas-jammy-eggs-feta"
+    },
+    {
+      "id": "creamy-sausage-pea-gnocchi",
+      "name": "Creamy Sausage & Pea Gnocchi",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/creamy-sausage-pea-gnocchi.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "comfort",
+        "quick",
+        "meal-prep",
+        "budget",
+        "girl-dinner"
+      ],
+      "protein": [
+        "Sausages"
+      ],
+      "grains_and_carbs": [
+        "gnocchi"
+      ],
+      "vegetables": [
+        "red onion",
+        "peas"
+      ],
+      "twin_id": "creamy-sausage-gnocchi-faithsfresh",
+      "alternative_proteins": [
+        "bacon lardons",
+        "chicken thigh (sliced)",
+        "chorizo"
+      ]
+    },
+    {
+      "id": "crispy-baked-rice-chicken-salad",
+      "name": "Fully Loaded Crispy Baked Rice & Chicken Salad",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/crispy-baked-rice-chicken-salad.jpg",
+      "time": "60 min",
+      "servings": "2-3",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "salad",
+        "meal-prep",
+        "budget",
+        "girl-dinner",
+        "spicy"
+      ],
+      "protein": [
+        "Chicken fillets"
+      ],
+      "grains_and_carbs": [
+        "rice"
+      ],
+      "vegetables": [
+        "tenderstem broccoli",
+        "peas",
+        "avocado",
+        "cucumber",
+        "red onion"
+      ],
+      "alternative_proteins": [
+        "real chicken breast",
+        "prawns",
+        "salmon (flaked)",
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ],
+      "twin_id": "greek-crispy-rice-salad-chicken"
+    },
+    {
+      "id": "sausage-gochujang-pasta",
+      "name": "Sausage & Gochujang Pasta",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/sausage-gochujang-pasta.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "pasta",
+        "quick",
+        "spicy",
+        "comfort",
+        "budget",
+        "girl-dinner",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "Sausages"
+      ],
+      "grains_and_carbs": [
+        "pasta"
+      ],
+      "vegetables": [
+        "red onion"
+      ],
+      "twin_id": "gochujang-sticky-rice-bowls",
+      "alternative_proteins": [
+        "bacon lardons",
+        "chicken thigh",
+        "chorizo"
+      ]
+    },
+    {
+      "id": "peri-peri-tofu-rice-bake",
+      "name": "Peri Peri Tofu Rice Bake",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/peri-peri-tofu-rice-bake.jpg",
+      "time": "60 min",
+      "servings": "2-3",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "gluten-free",
+        "spicy",
+        "meal-prep",
+        "freezer-friendly",
+        "budget",
+        "girl-dinner",
+        "one-pot"
+      ],
+      "protein": [
+        "tofu"
+      ],
+      "grains_and_carbs": [
+        "rice"
+      ],
+      "vegetables": [
+        "red onion",
+        "bell pepper",
+        "peas",
+        "sweetcorn"
+      ],
+      "twin_id": "tofu-fried-rice",
+      "alternative_proteins": [
+        "chicken thigh (marinated)",
+        "prawns",
+        "pork belly"
+      ]
+    },
+    {
+      "id": "smashed-potato-halloumi-bowls",
+      "name": "Smashed Potato & Halloumi Bowls",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/smashed-potato-halloumi-bowls.jpg",
+      "time": "35-40 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "gluten-free",
+        "comfort",
+        "budget",
+        "girl-dinner",
+        "air-fryer",
+        "spicy"
+      ],
+      "protein": [
+        "halloumi"
+      ],
+      "grains_and_carbs": [
+        "potatoes"
+      ],
+      "vegetables": [
+        "baby gem lettuce",
+        "cucumber",
+        "pickled red onion"
+      ],
+      "twin_id": "baked-potato-gratin-herb-butter",
+      "alternative_proteins": [
+        "chicken thigh",
+        "lamb cutlets",
+        "pulled pork",
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ]
+    },
+    {
+      "id": "emsbalance-budget-week-7-breakfast",
+      "name": "Tiramisu Style Weetabix Cheesecake",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/emsbalance-budget-week-7-breakfast.jpg",
+      "time": "5 min + overnight",
+      "servings": "1",
+      "meal_type": [
+        "breakfast"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "no-cook",
+        "high-protein",
+        "meal-prep",
+        "budget"
+      ],
+      "twin_id": "emsbalance-budget-week-2-breakfast"
+    },
+    {
+      "id": "hummus-plates-roasted-potatoes-tofu-crumb",
+      "name": "Hummus Plates with Roasted Potatoes & Spicy Tofu Crumb",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/hummus-plates-roasted-potatoes-tofu-crumb.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "gluten-free",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "summer"
+      ],
+      "protein": [
+        "tofu",
+        "hummus"
+      ],
+      "grains_and_carbs": [
+        "baby potatoes"
+      ],
+      "vegetables": [
+        "cucumber",
+        "baby plum tomatoes",
+        "pickled red onion"
+      ],
+      "alternative_proteins": [
+        "chicken thigh (diced)",
+        "prawns",
+        "lamb mince",
+        "beef mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ],
+      "twin_id": "crispy-lentil-salad-bowl"
+    },
+    {
+      "id": "arrabbiata-spaghetti-meatball-bake",
+      "name": "Arrabbiata Spaghetti & Meatball Bake",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/arrabbiata-spaghetti-meatball-bake.jpg",
+      "time": "35 min",
+      "servings": "3-4",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "pasta",
+        "comfort",
+        "bake",
+        "spicy",
+        "meal-prep",
+        "budget",
+        "girl-dinner"
+      ],
+      "protein": [
+        "meatballs"
+      ],
+      "grains_and_carbs": [
+        "spaghetti"
+      ],
+      "vegetables": [
+        "red onion",
+        "red chilli"
+      ],
+      "alternative_proteins": [
+        "beef meatballs",
+        "pork meatballs",
+        "lamb meatballs",
+        "chicken meatballs",
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ],
+      "twin_id": "one-pot-pasta-kjottboller"
+    },
+    {
+      "id": "tandoori-paneer-loaded-naans",
+      "name": "Tandoori Paneer Loaded Naans",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/tandoori-paneer-loaded-naans.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "spicy",
+        "quick",
+        "budget",
+        "girl-dinner",
+        "air-fryer"
+      ],
+      "protein": [
+        "paneer"
+      ],
+      "grains_and_carbs": [
+        "peshwari naans"
+      ],
+      "vegetables": [
+        "red onion",
+        "bell pepper",
+        "cucumber",
+        "baby plum tomatoes"
+      ],
+      "alternative_proteins": [
+        "chicken thigh (marinated)",
+        "lamb (diced)",
+        "prawns",
+        "beef mince",
+        "lamb mince",
+        "chicken mince"
+      ],
+      "twin_id": "tofu-potato-chickpea-curry-naan"
+    },
+    {
+      "id": "smoky-sweet-potato-halloumi-black-bean-traybake",
+      "name": "Smoky Sweet Potato, Halloumi & Black Bean Traybake with Creamy Corn",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/smoky-sweet-potato-halloumi-black-bean-traybake.jpg",
+      "time": "35 min",
+      "servings": "3",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "summer",
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "gluten-free",
+        "tray-bake",
+        "spicy",
+        "meal-prep",
+        "budget",
+        "girl-dinner"
+      ],
+      "protein": [
+        "halloumi",
+        "black beans"
+      ],
+      "grains_and_carbs": [
+        "sweet potato"
+      ],
+      "vegetables": [
+        "bell pepper",
+        "sweetcorn",
+        "avocado"
+      ],
+      "alternative_proteins": [
+        "chicken thigh",
+        "pulled pork",
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ],
+      "twin_id": "halloumi-black-bean-tray-bake-tacos"
+    },
+    {
+      "id": "creamy-asparagus-butterbeans",
+      "name": "Creamy Asparagus Butterbeans",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/creamy-asparagus-butterbeans.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "gluten-free",
+        "quick",
+        "comfort",
+        "budget",
+        "girl-dinner"
+      ],
+      "protein": [
+        "butter beans"
+      ],
+      "grains_and_carbs": [
+        "baguette"
+      ],
+      "vegetables": [
+        "asparagus",
+        "baby plum tomatoes",
+        "peas"
+      ],
+      "alternative_proteins": [
+        "chicken thigh (sliced)",
+        "bacon lardons",
+        "pancetta",
+        "prawns",
+        "beef mince",
+        "lamb mince",
+        "chicken mince"
+      ],
+      "twin_id": "cherry-tomato-basil-butter-beans"
+    },
+    {
+      "id": "emsbalance-budget-week-8-breakfast",
+      "name": "Lemon Curd Knots",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/emsbalance-budget-week-8-breakfast.jpg",
+      "time": "20 min",
+      "servings": "batch",
+      "meal_type": [
+        "breakfast",
+        "snack"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "bake",
+        "sweet",
+        "budget",
+        "hosting",
+        "quick"
+      ],
+      "twin_id": "emsbalance-budget-week-3-breakfast"
+    },
+    {
+      "id": "halloumi-black-bean-enchiladas",
+      "name": "Halloumi & Black Bean Enchiladas",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/halloumi-black-bean-enchiladas.jpg",
+      "time": "40 min",
+      "servings": "4",
+      "series": "Babe on a Budget Hosts — EP 1",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "comfort",
+        "hosting",
+        "meal-prep",
+        "budget",
+        "spicy",
+        "bake"
+      ],
+      "protein": [
+        "halloumi",
+        "black beans"
+      ],
+      "grains_and_carbs": [
+        "tortilla wraps"
+      ],
+      "vegetables": [
+        "red onion",
+        "red bell pepper"
+      ],
+      "alternative_proteins": [
+        "chicken thigh (shredded)",
+        "pulled pork",
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ],
+      "twin_id": "smoky-bbq-bean-halloumi-burritos"
+    },
+    {
+      "id": "creamy-charred-corn",
+      "name": "Creamy Charred Corn",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/creamy-charred-corn.jpg",
+      "time": "15 min",
+      "servings": "4 as side",
+      "series": "Babe on a Budget Hosts — EP 1",
+      "meal_type": [
+        "snack",
+        "lunch"
+      ],
+      "season": [
+        "summer",
+        "spring"
+      ],
+      "tags": [
+        "vegetarian",
+        "gluten-free",
+        "quick",
+        "hosting",
+        "budget",
+        "girl-dinner",
+        "side"
+      ],
+      "protein": [],
+      "grains_and_carbs": [],
+      "vegetables": [
+        "sweetcorn"
+      ],
+      "twin_id": "smoky-sweet-potato-halloumi-black-bean-traybake"
+    },
+    {
+      "id": "guacamole-and-chips",
+      "name": "Guacamole & Chips",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/guacamole-and-chips.jpg",
+      "time": "5 min",
+      "servings": "4 as starter/side",
+      "series": "Babe on a Budget Hosts — EP 1",
+      "meal_type": [
+        "snack",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "quick",
+        "hosting",
+        "budget",
+        "girl-dinner",
+        "ten-minute-baddies",
+        "side"
+      ],
+      "protein": [],
+      "grains_and_carbs": [
+        "tortilla chips"
+      ],
+      "vegetables": [
+        "avocado",
+        "red onion"
+      ],
+      "twin_id": "fresh-shrimp-ceviche"
+    },
+    {
+      "id": "big-veggie-brekkie-boab6-leftovers",
+      "name": "Big Veggie Brekkie",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/big-veggie-brekkie-boab6-leftovers.jpg",
+      "time": "20 min",
+      "servings": "1",
+      "meal_type": [
+        "breakfast",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "sausages",
+        "eggs"
+      ],
+      "grains_and_carbs": [
+        "bread"
+      ],
+      "vegetables": [
+        "baby plum tomatoes",
+        "mushrooms"
+      ],
+      "twin_id": "toast-med-stekt-egg"
+    },
+    {
+      "id": "chickpea-chicken-caesar-crunch-wraps",
+      "name": "Chickpea & Chicken Caesar-ish Crunch Wraps",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/chickpea-chicken-caesar-crunch-wraps.jpg",
+      "time": "15 min",
+      "servings": "1",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "chicken goujons",
+        "chickpeas"
+      ],
+      "grains_and_carbs": [
+        "wrap"
+      ],
+      "vegetables": [
+        "lettuce"
+      ],
+      "alternative_proteins": [
+        "real chicken goujons",
+        "grilled chicken breast",
+        "prawns",
+        "beef mince",
+        "chicken mince"
+      ],
+      "twin_id": "crispy-greek-smash-wraps"
+    },
+    {
+      "id": "creamy-roasted-tomato-basil-orzo",
+      "name": "Creamy Roasted Tomato & Fresh Basil Orzo",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/creamy-roasted-tomato-basil-orzo.jpg",
+      "time": "45 min",
+      "servings": "2-3",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "pasta",
+        "comfort",
+        "girl-dinner",
+        "budget",
+        "spring",
+        "summer"
+      ],
+      "protein": [],
+      "grains_and_carbs": [
+        "orzo"
+      ],
+      "vegetables": [
+        "baby plum tomatoes"
+      ],
+      "alternative_proteins": [
+        "chicken breast (shredded)",
+        "bacon lardons",
+        "prawns",
+        "beef mince",
+        "chicken mince"
+      ],
+      "twin_id": "caramelised-onion-sundried-tomato-pasta"
+    },
+    {
+      "id": "red-pesto-baked-eggs-sourdough",
+      "name": "Red Pesto Baked Eggs on Sourdough",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/red-pesto-baked-eggs-sourdough.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "breakfast",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "hosting",
+        "spring",
+        "summer",
+        "bake"
+      ],
+      "protein": [
+        "eggs"
+      ],
+      "grains_and_carbs": [
+        "sourdough"
+      ],
+      "vegetables": [
+        "cherry tomatoes",
+        "spinach"
+      ],
+      "twin_id": "crispy-potato-omelette-pesto"
+    },
+    {
+      "id": "crispy-gnocchi-bites",
+      "name": "Crispy Gnocchi Bites",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/crispy-gnocchi-bites.jpg",
+      "time": "15 min",
+      "servings": "1-2",
+      "meal_type": [
+        "snack",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "quick",
+        "girl-dinner",
+        "hosting",
+        "budget",
+        "air-fryer",
+        "ten-minute-baddies",
+        "side"
+      ],
+      "protein": [],
+      "grains_and_carbs": [
+        "gnocchi"
+      ],
+      "vegetables": [],
+      "twin_id": "creamy-sausage-pea-gnocchi"
+    },
+    {
+      "id": "red-pesto-chickpeas-jammy-eggs-feta",
+      "name": "Creamy Red Pesto Chickpeas, Jammy Eggs & Feta on Sourdough",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/red-pesto-chickpeas-jammy-eggs-feta.jpg",
+      "time": "10 min",
+      "servings": "1",
+      "meal_type": [
+        "breakfast",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "eggs",
+        "chickpeas"
+      ],
+      "grains_and_carbs": [
+        "sourdough"
+      ],
+      "vegetables": [],
+      "alternative_proteins": [
+        "white beans",
+        "butter beans",
+        "lentils"
+      ],
+      "twin_id": "one-bowl-tuna-chilli-crunch-salad"
+    },
+    {
+      "id": "gochujang-sticky-rice-bowls",
+      "name": "Gochujang Sticky Rice Bowls",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/gochujang-sticky-rice-bowls.jpg",
+      "time": "10 min",
+      "servings": "1",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "asian-inspired",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "mince"
+      ],
+      "grains_and_carbs": [
+        "sticky rice"
+      ],
+      "vegetables": [
+        "cucumber",
+        "avocado",
+        "kimchi"
+      ],
+      "alternative_proteins": [
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince",
+        "tofu (crumbled)",
+        "chicken breast (diced)"
+      ],
+      "twin_id": "korean-chicken-mince-bowl"
+    },
+    {
+      "id": "ravioli-butterbean-pasta-salad",
+      "name": "Ravioli & Butterbean Pasta Salad",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/ravioli-butterbean-pasta-salad.jpg",
+      "time": "15 min",
+      "servings": "3",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "quick",
+        "hosting",
+        "girl-dinner",
+        "budget",
+        "summer",
+        "pasta"
+      ],
+      "protein": [
+        "butter beans",
+        "mozzarella"
+      ],
+      "grains_and_carbs": [
+        "ravioli"
+      ],
+      "vegetables": [
+        "cherry tomatoes",
+        "tenderstem broccoli",
+        "peas",
+        "rocket"
+      ],
+      "alternative_proteins": [
+        "chicken breast (shredded)",
+        "prawns",
+        "tuna",
+        "salmon (flaked)"
+      ],
+      "twin_id": "creamy-roasted-tomato-basil-orzo"
+    },
+    {
+      "id": "lemon-white-choc-raspberry-weetabix",
+      "name": "Lemon, White Chocolate & Raspberry Weetabix Cheesecake",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/lemon-white-choc-raspberry-weetabix.jpg",
+      "time": "5 min + overnight",
+      "servings": "1",
+      "meal_type": [
+        "breakfast",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "no-cook",
+        "high-protein",
+        "meal-prep",
+        "budget",
+        "girl-dinner",
+        "summer"
+      ],
+      "twin_id": "lemon-curd-white-chocolate-chia-pudding"
+    },
+    {
+      "id": "mediterranean-halloumi-potato-bake",
+      "name": "Mediterranean Halloumi & Potato Bake",
+      "source_account": "@emsbalance",
+      "image": "images/recipes/mediterranean-halloumi-potato-bake.jpg",
+      "time": "50 min",
+      "servings": "3-4",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "tray-bake",
+        "comfort",
+        "meal-prep",
+        "budget",
+        "girl-dinner",
+        "one-pot"
+      ],
+      "protein": [
+        "halloumi"
+      ],
+      "grains_and_carbs": [
+        "baby potatoes"
+      ],
+      "vegetables": [
+        "red onion",
+        "tenderstem broccoli"
+      ],
+      "alternative_proteins": [
+        "chicken thigh",
+        "chorizo",
+        "beef mince",
+        "lamb mince",
+        "pork mince",
+        "chicken mince",
+        "turkey mince"
+      ],
+      "twin_id": "sausage-pesto-mozzarella-potato-bake"
+    },
+    {
+      "id": "crispy-rice-salad-peanut-dressing",
+      "name": "Crispy Rice Salad with Peanut Dressing",
+      "source_account": "@mydarr",
+      "image": "images/recipes/crispy-rice-salad-peanut-dressing.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "quick",
+        "girl-dinner",
+        "hosting",
+        "asian-inspired",
+        "summer",
+        "salad"
+      ],
+      "protein": [
+        "shrimp"
+      ],
+      "grains_and_carbs": [
+        "rice"
+      ],
+      "vegetables": [
+        "cucumber",
+        "avocado",
+        "edamame",
+        "green onions"
+      ],
+      "alternative_proteins": [
+        "chicken breast",
+        "tofu (pressed and cubed)",
+        "salmon (flaked)",
+        "tuna",
+        "edamame only (vegan)"
+      ],
+      "twin_id": "salmon-crispy-rice-bites"
+    },
+    {
+      "id": "fresh-shrimp-ceviche",
+      "name": "Fresh Shrimp Ceviche",
+      "source_account": "@madelinemehria",
+      "image": "images/recipes/fresh-shrimp-ceviche.jpg",
+      "time": "30 min + 30 min marinating",
+      "servings": "4 starter / 2 main",
+      "meal_type": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "gluten-free",
+        "high-protein",
+        "hosting",
+        "girl-dinner",
+        "summer",
+        "no-cook"
+      ],
+      "protein": [
+        "shrimp"
+      ],
+      "grains_and_carbs": [
+        "tortilla chips"
+      ],
+      "vegetables": [
+        "roma tomatoes",
+        "red onion",
+        "green onion",
+        "cucumber",
+        "serrano pepper",
+        "coriander"
+      ],
+      "alternative_proteins": [
+        "white fish (sea bass, tilapia)",
+        "scallops",
+        "mixed seafood"
+      ],
+      "twin_id": "salmon-ceviche"
+    },
+    {
+      "id": "crispy-greek-smash-wraps",
+      "name": "Crispy Greek-ish Smash Wraps",
+      "source_account": "@sah.paige",
+      "image": "images/recipes/crispy-greek-smash-wraps.jpg",
+      "time": "35 min",
+      "servings": "3",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer",
+        "all"
+      ],
+      "tags": [
+        "comfort",
+        "hosting",
+        "girl-dinner",
+        "quick",
+        "spring",
+        "summer"
+      ],
+      "protein": [
+        "pork mince"
+      ],
+      "grains_and_carbs": [
+        "flour tortillas"
+      ],
+      "vegetables": [
+        "cucumber",
+        "tomatoes",
+        "marinated red onion"
+      ],
+      "alternative_proteins": [
+        "lamb mince",
+        "beef mince",
+        "chicken mince",
+        "turkey mince"
+      ],
+      "twin_id": "gyros-med-kjottdeig"
+    },
+    {
+      "id": "crispy-lentil-salad-bowl",
+      "name": "Crispy Lentil Salad Bowl",
+      "source_account": "@tessbegg",
+      "image": "images/recipes/crispy-lentil-salad-bowl.jpg",
+      "time": "40 min",
+      "servings": "2",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "high-protein",
+        "hosting",
+        "girl-dinner",
+        "summer",
+        "salad",
+        "budget"
+      ],
+      "protein": [
+        "lentils",
+        "chickpeas (hummus)"
+      ],
+      "grains_and_carbs": [
+        "flatbread"
+      ],
+      "vegetables": [
+        "red onion",
+        "parsley",
+        "mint",
+        "cucumber",
+        "tomato",
+        "pomegranate"
+      ],
+      "alternative_proteins": [
+        "crispy chickpeas",
+        "grilled halloumi",
+        "chicken breast (grilled, sliced)"
+      ],
+      "twin_id": "nourish-bowl-chickpeas-cauliflower-tabouli"
+    },
+    {
+      "id": "honey-cashew-chicken",
+      "name": "Honey Cashew Chicken",
+      "source_account": "@emmapetersen",
+      "image": "images/recipes/honey-cashew-chicken.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "asian-inspired",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "hosting"
+      ],
+      "protein": [
+        "chicken breast",
+        "cashews"
+      ],
+      "grains_and_carbs": [
+        "rice"
+      ],
+      "vegetables": [
+        "onion",
+        "red bell pepper",
+        "green bell pepper"
+      ],
+      "alternative_proteins": [
+        "tofu (pressed, sliced thin)",
+        "pork strips",
+        "beef strips",
+        "prawns"
+      ],
+      "twin_id": "danish-sticky-sesame-chicken"
+    },
+    {
+      "id": "creamy-pasta-fennel-mushrooms-spinach-ham",
+      "name": "Creamy Pasta with Fennel, Mushrooms, Spinach & Fennel Ham",
+      "source_account": "@randine.tommesine",
+      "image": "images/recipes/creamy-pasta-fennel-mushrooms-spinach-ham.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "comfort",
+        "pasta",
+        "quick",
+        "girl-dinner",
+        "hosting"
+      ],
+      "protein": [
+        "fennel ham"
+      ],
+      "grains_and_carbs": [
+        "pasta"
+      ],
+      "vegetables": [
+        "fennel",
+        "mushrooms",
+        "spinach"
+      ],
+      "alternative_proteins": [
+        "regular ham",
+        "pancetta",
+        "bacon lardons",
+        "prosciutto",
+        "chicken breast (sliced)",
+        "beef mince",
+        "pork mince"
+      ],
+      "twin_id": "pasta-med-entrecote-gorgonzola"
+    },
+    {
+      "id": "winter-caesar-slaw-cannellini-beans",
+      "name": "Winter Caesar Slaw with Cannellini Beans & Croutons",
+      "source_account": "@natsnourishments",
+      "image": "images/recipes/winter-caesar-slaw-cannellini-beans.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "salad",
+        "hosting",
+        "girl-dinner",
+        "budget"
+      ],
+      "protein": [
+        "cannellini beans"
+      ],
+      "grains_and_carbs": [
+        "bread (croutons)"
+      ],
+      "vegetables": [
+        "cavolo nero",
+        "kale",
+        "hispi cabbage"
+      ],
+      "alternative_proteins": [
+        "grilled chicken breast (sliced)",
+        "grilled halloumi",
+        "soft-boiled egg on top"
+      ],
+      "twin_id": "wild-rice-kale-chicken-salad"
+    },
+    {
+      "id": "lemon-passionfruit-yoghurt-loaf",
+      "name": "Lemon Passionfruit Yoghurt Loaf",
+      "source_account": "@by_manuela",
+      "image": "images/recipes/lemon-passionfruit-yoghurt-loaf.jpg",
+      "time": "60 min",
+      "servings": "8-10 slices",
+      "meal_type": [
+        "breakfast",
+        "snack"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "bake",
+        "sweet",
+        "hosting",
+        "breakfast"
+      ],
+      "protein": [],
+      "grains_and_carbs": [
+        "plain flour"
+      ],
+      "vegetables": [],
+      "twin_id": "orange-poppyseed-drizzle-loaf"
+    },
+    {
+      "id": "orange-poppyseed-drizzle-loaf",
+      "name": "Orange Poppyseed Drizzle Loaf",
+      "source_account": "@helenhtaylor",
+      "image": "images/recipes/orange-poppyseed-drizzle-loaf.jpg",
+      "time": "70 min",
+      "servings": "8-10 slices",
+      "meal_type": [
+        "breakfast",
+        "snack"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "bake",
+        "sweet",
+        "hosting",
+        "breakfast"
+      ],
+      "protein": [],
+      "grains_and_carbs": [
+        "self-raising flour"
+      ],
+      "vegetables": [],
+      "twin_id": "lemon-passionfruit-yoghurt-loaf"
+    },
+    {
+      "id": "sweet-potato-taco-bowls-avocado-crema",
+      "name": "Sweet Potato Taco Bowls with Avocado Crema",
+      "source_account": "@kalifornia_kravings",
+      "image": "images/recipes/sweet-potato-taco-bowls-avocado-crema.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "hosting"
+      ],
+      "protein": [],
+      "grains_and_carbs": [
+        "sweet potato"
+      ],
+      "vegetables": [
+        "grape tomatoes",
+        "red onion",
+        "coriander"
+      ],
+      "alternative_proteins": [
+        "beef mince",
+        "chicken thigh",
+        "black beans",
+        "pork mince",
+        "lamb mince"
+      ],
+      "twin_id": "harissa-paneer-sweet-potato-tray-bake"
+    },
+    {
+      "id": "nourish-bowl-chickpeas-cauliflower-tabouli",
+      "name": "Nourish Bowl — Crunchy Chickpeas, Roast Cauliflower & Tabouli on Hummus",
+      "source_account": "@tessbegg",
+      "image": "images/recipes/nourish-bowl-chickpeas-cauliflower-tabouli.jpg",
+      "time": "40 min",
+      "servings": "2",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "high-protein",
+        "hosting",
+        "girl-dinner",
+        "budget",
+        "salad",
+        "meal-prep"
+      ],
+      "protein": [
+        "chickpeas"
+      ],
+      "grains_and_carbs": [],
+      "vegetables": [
+        "cauliflower",
+        "parsley",
+        "red onion",
+        "tomato",
+        "cucumber"
+      ],
+      "twin_id": "crispy-lentil-salad-bowl"
+    },
+    {
+      "id": "honey-garlic-chicken-rice-bowl",
+      "name": "Honey Garlic Chicken Rice Bowl",
+      "source_account": "@zachs.foods",
+      "image": "images/recipes/honey-garlic-chicken-rice-bowl.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "asian-inspired",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "hosting"
+      ],
+      "protein": [
+        "chicken thighs"
+      ],
+      "grains_and_carbs": [
+        "rice"
+      ],
+      "vegetables": [
+        "green onion"
+      ],
+      "alternative_proteins": [
+        "tofu",
+        "pork strips",
+        "beef strips",
+        "prawns"
+      ],
+      "twin_id": "norwegian-honey-sesame-airfryer-chicken"
+    },
+    {
+      "id": "crispy-potato-omelette-pesto",
+      "name": "Crispy Potato Omelette with Pesto",
+      "source_account": "@coconutandbliss",
+      "image": "images/recipes/crispy-potato-omelette-pesto.jpg",
+      "time": "15 min",
+      "servings": "1",
+      "meal_type": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "eggs"
+      ],
+      "grains_and_carbs": [
+        "potato"
+      ],
+      "vegetables": [
+        "chives"
+      ],
+      "twin_id": "red-pesto-baked-eggs-sourdough"
+    },
+    {
+      "id": "dumpling-salad-peanut-dressing",
+      "name": "Dumpling Salad with Creamy Peanut Dressing",
+      "source_account": "@waruneebolstad",
+      "image": "images/recipes/dumpling-salad-peanut-dressing.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "asian-inspired",
+        "quick",
+        "girl-dinner",
+        "hosting",
+        "budget"
+      ],
+      "protein": [
+        "dumplings"
+      ],
+      "grains_and_carbs": [],
+      "vegetables": [
+        "rocket",
+        "red pepper",
+        "carrot",
+        "cucumber",
+        "red cabbage",
+        "shallot"
+      ],
+      "twin_id": "crispy-rice-salad-peanut-dressing"
+    },
+    {
+      "id": "baked-sweet-potato-mince-cottage-cheese",
+      "name": "Baked Sweet Potato with Taco Mince, Cottage Cheese & Avocado",
+      "source_account": "@sandrast0rm",
+      "image": "images/recipes/baked-sweet-potato-mince-cottage-cheese.jpg",
+      "time": "45 min",
+      "servings": "1",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "quick",
+        "girl-dinner",
+        "budget"
+      ],
+      "protein": [
+        "mince"
+      ],
+      "grains_and_carbs": [
+        "sweet potato"
+      ],
+      "vegetables": [
+        "avocado",
+        "sweetcorn"
+      ],
+      "alternative_proteins": [
+        "chicken mince",
+        "turkey mince",
+        "beef mince",
+        "lamb mince",
+        "pork mince"
+      ],
+      "twin_id": "chipotle-tofu-loaded-sweet-potatoes"
+    },
+    {
+      "id": "sweet-chili-chicken-bao-buns",
+      "name": "Sweet Chili Chicken Bao Buns",
+      "source_account": "@emmaganzarain",
+      "image": "images/recipes/sweet-chili-chicken-bao-buns.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "asian-inspired",
+        "quick",
+        "girl-dinner",
+        "hosting",
+        "budget"
+      ],
+      "protein": [
+        "chicken breast"
+      ],
+      "grains_and_carbs": [
+        "bao buns"
+      ],
+      "vegetables": [
+        "carrot",
+        "cucumber",
+        "red onion"
+      ],
+      "alternative_proteins": [
+        "pork (sliced)",
+        "tofu",
+        "prawns",
+        "beef strips"
+      ],
+      "twin_id": "hoisin-tofu-baguettes"
+    },
+    {
+      "id": "korean-chicken-mince-bowl",
+      "name": "Korean Chicken Mince Bowl",
+      "source_account": "@saralange11",
+      "image": "images/recipes/korean-chicken-mince-bowl.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "asian-inspired",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "hosting"
+      ],
+      "protein": [
+        "chicken mince"
+      ],
+      "grains_and_carbs": [
+        "rice"
+      ],
+      "vegetables": [
+        "cucumber",
+        "spring onion"
+      ],
+      "alternative_proteins": [
+        "beef mince",
+        "pork mince",
+        "lamb mince",
+        "turkey mince",
+        "tofu (crumbled)"
+      ],
+      "twin_id": "gryterett-svinekjott-hoisin-chili"
+    },
+    {
+      "id": "carrot-cake-pancakes",
+      "name": "Carrot Cake Pancakes",
+      "source_account": "@helenhtaylor",
+      "image": "images/recipes/carrot-cake-pancakes.jpg",
+      "time": "15 min",
+      "servings": "1",
+      "meal_type": [
+        "breakfast",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "breakfast",
+        "hosting",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "egg"
+      ],
+      "grains_and_carbs": [
+        "plain flour"
+      ],
+      "vegetables": [
+        "carrot"
+      ],
+      "twin_id": "emsbalance-budget-week-4-breakfast"
+    },
+    {
+      "id": "hot-honey-halloumi-chickpea-salad",
+      "name": "Hot Honey Halloumi & Chickpea Salad",
+      "source_account": "@doctorbowl",
+      "image": "images/recipes/hot-honey-halloumi-chickpea-salad.jpg",
+      "time": "40 min",
+      "servings": "2",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "gluten-free",
+        "salad",
+        "quick",
+        "girl-dinner",
+        "hosting",
+        "budget",
+        "summer"
+      ],
+      "protein": [
+        "halloumi",
+        "chickpeas"
+      ],
+      "grains_and_carbs": [],
+      "vegetables": [
+        "cucumber",
+        "beef tomatoes",
+        "red onion",
+        "yellow pepper",
+        "coriander"
+      ],
+      "twin_id": "marinated-chickpeas-broccoli-tzatziki"
+    },
+    {
+      "id": "healthy-chickpea-chocolate-spread",
+      "name": "Healthy Chickpea Chocolate Spread",
+      "source_account": "@sandrast0rm",
+      "image": "images/recipes/healthy-chickpea-chocolate-spread.jpg",
+      "time": "5 min",
+      "servings": "makes a jar",
+      "meal_type": [
+        "breakfast",
+        "snack"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "no-cook",
+        "high-protein",
+        "quick",
+        "budget",
+        "girl-dinner",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "chickpeas"
+      ],
+      "grains_and_carbs": [],
+      "vegetables": [],
+      "twin_id": "triple-choc-salty-slice"
+    },
+    {
+      "id": "spicy-crispy-rice-salad-chili-crisp",
+      "name": "Spicy Crispy Rice Salad with Creamy Chili Crisp Dressing",
+      "source_account": "@emily.eats.things",
+      "image": "images/recipes/spicy-crispy-rice-salad-chili-crisp.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan-adaptable",
+        "high-protein",
+        "quick",
+        "girl-dinner",
+        "hosting",
+        "asian-inspired",
+        "salad"
+      ],
+      "protein": [
+        "edamame"
+      ],
+      "grains_and_carbs": [
+        "jasmine rice"
+      ],
+      "vegetables": [
+        "kale",
+        "cucumber",
+        "avocado",
+        "green onion"
+      ],
+      "twin_id": "crispy-rice-salad-peanut-dressing"
+    },
+    {
+      "id": "baked-potato-gratin-herb-butter",
+      "name": "Baked Potato Gratin with Herb Butter, Cheese & Toppings",
+      "source_account": "@baregodt",
+      "image": "images/recipes/baked-potato-gratin-herb-butter.jpg",
+      "time": "50 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "comfort",
+        "hosting",
+        "girl-dinner",
+        "budget"
+      ],
+      "protein": [
+        "bacon"
+      ],
+      "grains_and_carbs": [
+        "potatoes"
+      ],
+      "vegetables": [
+        "cherry tomatoes",
+        "red onion"
+      ],
+      "twin_id": "smashed-potato-halloumi-bowls"
+    },
+    {
+      "id": "salmon-ceviche",
+      "name": "Salmon Ceviche with Mango, Avocado & Sriracha Dressing",
+      "source_account": "@baregodt",
+      "image": "images/recipes/salmon-ceviche.jpg",
+      "time": "20 min + marinating",
+      "servings": "2-3",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "gluten-free",
+        "high-protein",
+        "hosting",
+        "girl-dinner",
+        "summer",
+        "no-cook"
+      ],
+      "protein": [
+        "salmon"
+      ],
+      "grains_and_carbs": [
+        "nachochips"
+      ],
+      "vegetables": [
+        "avocado",
+        "red onion",
+        "cherry tomatoes",
+        "mango",
+        "pomegranate"
+      ],
+      "twin_id": "fresh-shrimp-ceviche"
+    },
+    {
+      "id": "michelin-mushroom-orzo-risotto",
+      "name": "Michelin-Style Mushroom Orzo Risotto",
+      "source_account": "@reidstestkitchen",
+      "image": "images/recipes/michelin-mushroom-orzo-risotto.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "comfort",
+        "quick",
+        "girl-dinner",
+        "hosting",
+        "budget"
+      ],
+      "protein": [
+        "parmesan"
+      ],
+      "grains_and_carbs": [
+        "orecchiette/small pasta"
+      ],
+      "vegetables": [
+        "mushrooms",
+        "carrot",
+        "celery",
+        "red onion"
+      ],
+      "alternative_proteins": [
+        "chicken breast",
+        "rotisserie chicken",
+        "crispy pancetta",
+        "poached egg",
+        "beef mince",
+        "pork mince"
+      ],
+      "twin_id": "creamy-roasted-tomato-basil-orzo"
+    },
+    {
+      "id": "miso-orzo-pasta",
+      "name": "Miso Orzo Pasta",
+      "source_account": "@joe-oxly",
+      "image": "images/recipes/miso-orzo-pasta.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "comfort",
+        "quick",
+        "girl-dinner",
+        "hosting",
+        "budget"
+      ],
+      "protein": [
+        "parmesan"
+      ],
+      "grains_and_carbs": [
+        "orzo"
+      ],
+      "vegetables": [
+        "shiitake mushrooms"
+      ],
+      "alternative_proteins": [
+        "chicken breast (shredded)",
+        "crispy tofu",
+        "soft-boiled egg on top",
+        "beef mince"
+      ],
+      "twin_id": "michelin-mushroom-orzo-risotto"
+    },
+    {
+      "id": "crunchy-thai-noodle-salad",
+      "name": "Crunchy Creamy Thai Noodle Salad",
+      "source_account": "@eatsmoreplants.no",
+      "image": "images/recipes/crunchy-thai-noodle-salad.jpg",
+      "time": "40 min",
+      "servings": "2",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "high-protein",
+        "gluten-free",
+        "salad",
+        "girl-dinner",
+        "hosting",
+        "budget"
+      ],
+      "protein": [
+        "tofu"
+      ],
+      "grains_and_carbs": [
+        "rice noodles"
+      ],
+      "vegetables": [
+        "kale",
+        "red cabbage",
+        "carrot",
+        "bell pepper",
+        "green onion",
+        "coriander"
+      ],
+      "twin_id": "asiatisk-kyllingsalat-mango-peanott"
+    },
+    {
+      "id": "one-bowl-tuna-chilli-crunch-salad",
+      "name": "One Bowl Tuna Chilli Crunch Salad",
+      "source_account": "@emthenutritionist",
+      "image": "images/recipes/one-bowl-tuna-chilli-crunch-salad.jpg",
+      "time": "5 min",
+      "servings": "1",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "no-cook",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "tuna",
+        "chickpeas"
+      ],
+      "grains_and_carbs": [],
+      "vegetables": [
+        "cucumber",
+        "radishes",
+        "spring onion",
+        "avocado",
+        "coriander"
+      ],
+      "alternative_proteins": [
+        "salmon (tinned)",
+        "chicken breast (shredded)",
+        "edamame (vegan)",
+        "hard-boiled egg"
+      ],
+      "twin_id": "norwegian-tuna-tortilla-wrap"
+    },
+    {
+      "id": "tzatziki",
+      "name": "Tzatziki",
+      "source_account": "@aliki.carter",
+      "image": "images/recipes/tzatziki.jpg",
+      "time": "15 min + rest",
+      "servings": "6-8 as dip",
+      "meal_type": [
+        "snack",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "gluten-free",
+        "hosting",
+        "girl-dinner",
+        "budget",
+        "no-cook",
+        "quick"
+      ],
+      "protein": [],
+      "grains_and_carbs": [
+        "flatbread/pita"
+      ],
+      "vegetables": [
+        "cucumber"
+      ],
+      "twin_id": "crispy-greek-smash-wraps"
+    },
+    {
+      "id": "chicken-caesar-pasta-salad",
+      "name": "Chicken Caesar Pasta Salad",
+      "source_account": "@beatthebudget",
+      "image": "images/recipes/chicken-caesar-pasta-salad.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "meal-prep",
+        "quick",
+        "girl-dinner",
+        "budget"
+      ],
+      "protein": [
+        "chicken mince"
+      ],
+      "grains_and_carbs": [
+        "pasta"
+      ],
+      "vegetables": [
+        "kale",
+        "cherry tomatoes",
+        "red onion"
+      ],
+      "alternative_proteins": [
+        "beef mince",
+        "pork mince",
+        "lamb mince",
+        "tofu (crumbled)"
+      ],
+      "twin_id": "blt-pastasalat"
+    },
+    {
+      "id": "rainbow-noodle-bowl",
+      "name": "Rainbow Noodle Bowl",
+      "source_account": "@beatthebudget",
+      "image": "images/recipes/rainbow-noodle-bowl.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "meal-prep",
+        "summer"
+      ],
+      "protein": [
+        "chicken mince"
+      ],
+      "grains_and_carbs": [
+        "rice noodles"
+      ],
+      "vegetables": [
+        "carrots",
+        "red cabbage",
+        "coriander"
+      ],
+      "alternative_proteins": [
+        "beef mince",
+        "pork mince",
+        "tofu (crumbled)",
+        "prawns"
+      ],
+      "twin_id": "crunchy-thai-noodle-salad"
+    },
+    {
+      "id": "triple-choc-salty-slice",
+      "name": "Triple Choc Salty Slice",
+      "source_account": "@itsmarianova",
+      "image": "images/recipes/triple-choc-salty-slice.jpg",
+      "time": "15 min + fridge",
+      "servings": "8-10 slices",
+      "meal_type": [
+        "snack",
+        "breakfast"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "no-cook",
+        "sweet",
+        "hosting",
+        "budget"
+      ],
+      "protein": [],
+      "grains_and_carbs": [
+        "almond flour"
+      ],
+      "vegetables": [],
+      "twin_id": "healthy-chickpea-chocolate-spread"
+    },
+    {
+      "id": "one-pan-chicken-shawarma-roasted-garlic",
+      "name": "One-Pan Chicken Shawarma with Roasted Garlic Sauce",
+      "source_account": "@recipieincaption",
+      "image": "images/recipes/one-pan-chicken-shawarma-roasted-garlic.jpg",
+      "time": "50 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "hosting",
+        "girl-dinner",
+        "spicy",
+        "budget"
+      ],
+      "protein": [
+        "chicken thighs"
+      ],
+      "grains_and_carbs": [
+        "rice or flatbread"
+      ],
+      "vegetables": [
+        "red onion",
+        "parsley"
+      ],
+      "alternative_proteins": [
+        "lamb thigh",
+        "pork shoulder",
+        "tofu"
+      ],
+      "twin_id": "chicken-kofta-hummus-bowls"
+    },
+    {
+      "id": "hummus-without-tahini",
+      "name": "Hummus Without Tahini",
+      "source_account": "@taneesha.greaves",
+      "image": "images/recipes/hummus-without-tahini.jpg",
+      "time": "5 min",
+      "servings": "4-6 as dip",
+      "meal_type": [
+        "snack",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "no-cook",
+        "quick",
+        "hosting",
+        "budget",
+        "ten-minute-baddies",
+        "allergen-friendly"
+      ],
+      "protein": [
+        "chickpeas"
+      ],
+      "grains_and_carbs": [],
+      "vegetables": [],
+      "twin_id": "crispy-lentil-salad-bowl"
+    },
+    {
+      "id": "norwegian-tuna-tortilla-wrap",
+      "name": "Spicy Tuna & Feta Tortilla Wrap",
+      "source_account": "@kayneelagermat",
+      "image": "images/recipes/norwegian-tuna-tortilla-wrap.jpg",
+      "time": "5 min",
+      "servings": "1",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "quick",
+        "girl-dinner",
+        "budget",
+        "no-cook",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "tuna"
+      ],
+      "grains_and_carbs": [
+        "tortilla wrap"
+      ],
+      "vegetables": [
+        "cucumber",
+        "red onion"
+      ],
+      "alternative_proteins": [
+        "tinned salmon",
+        "grilled chicken",
+        "tinned mackerel"
+      ],
+      "twin_id": "fiskepinner-wrap"
+    },
+    {
+      "id": "greek-sheet-pan-chicken-bowl",
+      "name": "Greek Sheet Pan Chicken Bowl",
+      "source_account": "@nourished_and_whole",
+      "image": "images/recipes/greek-sheet-pan-chicken-bowl.jpg",
+      "time": "45 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "hosting",
+        "girl-dinner",
+        "meal-prep",
+        "tray-bake"
+      ],
+      "protein": [
+        "chicken breast"
+      ],
+      "grains_and_carbs": [
+        "rice or pita"
+      ],
+      "vegetables": [
+        "bell pepper",
+        "courgette",
+        "yellow squash",
+        "sweet onion",
+        "cherry tomatoes"
+      ],
+      "alternative_proteins": [
+        "pork tenderloin",
+        "lamb thigh",
+        "halloumi (vegetarian)"
+      ],
+      "twin_id": "harissa-paneer-sweet-potato-tray-bake"
+    },
+    {
+      "id": "hoisin-tofu-baguettes",
+      "name": "Hoisin Tofu Baguettes",
+      "source_account": "@roxyandben",
+      "image": "images/recipes/hoisin-tofu-baguettes.jpg",
+      "time": "40 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "high-protein",
+        "comfort",
+        "asian-inspired",
+        "girl-dinner",
+        "hosting",
+        "budget"
+      ],
+      "protein": [
+        "tofu"
+      ],
+      "grains_and_carbs": [
+        "baguette"
+      ],
+      "vegetables": [
+        "cucumber",
+        "avocado",
+        "spinach"
+      ],
+      "alternative_proteins": [
+        "chicken breast",
+        "pork tenderloin"
+      ],
+      "twin_id": "sweet-chili-chicken-bao-buns"
+    },
+    {
+      "id": "danish-sticky-sesame-chicken",
+      "name": "Sticky Sesame Chicken with Pointed Cabbage",
+      "source_account": "@mariavestergaard.dk",
+      "image": "images/recipes/danish-sticky-sesame-chicken.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "asian-inspired",
+        "comfort",
+        "girl-dinner",
+        "hosting",
+        "budget"
+      ],
+      "protein": [
+        "chicken breast"
+      ],
+      "grains_and_carbs": [
+        "rice"
+      ],
+      "vegetables": [
+        "pointed cabbage",
+        "spring onion"
+      ],
+      "alternative_proteins": [
+        "pork strips",
+        "beef strips",
+        "tofu"
+      ],
+      "twin_id": "honey-cashew-chicken"
+    },
+    {
+      "id": "quick-spicy-coconut-noodles",
+      "name": "Quick Spicy Coconut Noodles",
+      "source_account": "@dishedbykate",
+      "image": "images/recipes/quick-spicy-coconut-noodles.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan-adaptable",
+        "quick",
+        "comfort",
+        "one-pot",
+        "girl-dinner",
+        "asian-inspired",
+        "budget"
+      ],
+      "protein": [],
+      "grains_and_carbs": [
+        "ramen/rice noodles"
+      ],
+      "vegetables": [
+        "broccoli/spinach/peas (flexible)",
+        "spring onions"
+      ],
+      "alternative_proteins": [
+        "crispy tofu",
+        "shredded chicken",
+        "prawns",
+        "frozen dumplings"
+      ],
+      "twin_id": "thai-coconut-noodle-soup"
+    },
+    {
+      "id": "natures-multivitamin-salad",
+      "name": "Nature's Multivitamin Prepable Salad",
+      "source_account": "@emthenutritionist",
+      "image": "images/recipes/natures-multivitamin-salad.jpg",
+      "time": "15 min",
+      "servings": "2",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "gluten-free",
+        "salad",
+        "meal-prep",
+        "hosting",
+        "girl-dinner",
+        "budget"
+      ],
+      "protein": [
+        "chickpeas",
+        "feta"
+      ],
+      "grains_and_carbs": [
+        "quinoa"
+      ],
+      "vegetables": [
+        "cucumber",
+        "radishes",
+        "red pepper",
+        "cherry tomatoes",
+        "red onion",
+        "pomegranate",
+        "mint",
+        "parsley",
+        "basil"
+      ],
+      "alternative_proteins": [
+        "grilled chicken breast",
+        "grilled halloumi",
+        "salmon (flaked)",
+        "tinned tuna"
+      ],
+      "twin_id": "shirazi-salad"
+    },
+    {
+      "id": "chicken-katsu-bowl",
+      "name": "Chicken Katsu Bowl",
+      "source_account": "@laurastevenss",
+      "image": "images/recipes/chicken-katsu-bowl.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "asian-inspired",
+        "comfort",
+        "girl-dinner",
+        "hosting",
+        "air-fryer"
+      ],
+      "protein": [
+        "chicken breast"
+      ],
+      "grains_and_carbs": [
+        "rice",
+        "panko breadcrumbs"
+      ],
+      "vegetables": [
+        "edamame",
+        "purple cabbage",
+        "cucumber"
+      ],
+      "alternative_proteins": [
+        "tofu",
+        "pork tenderloin",
+        "salmon"
+      ],
+      "twin_id": "tonkatzu-svineschnitzel-kalsalat"
+    },
+    {
+      "id": "one-pot-dal",
+      "name": "One Pot Dal",
+      "source_account": "@fitgreenmind",
+      "image": "images/recipes/one-pot-dal.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "high-protein",
+        "high-fibre",
+        "one-pot",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "meal-prep",
+        "freezer-friendly"
+      ],
+      "protein": [
+        "red lentils"
+      ],
+      "grains_and_carbs": [
+        "naan"
+      ],
+      "vegetables": [],
+      "twin_id": "roasted-tomato-soup"
+    },
+    {
+      "id": "norwegian-honey-sesame-airfryer-chicken",
+      "name": "Honey Sesame Air Fryer Chicken",
+      "source_account": "@jennyhuse1",
+      "image": "images/recipes/norwegian-honey-sesame-airfryer-chicken.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "asian-inspired",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "air-fryer"
+      ],
+      "protein": [
+        "chicken thighs"
+      ],
+      "grains_and_carbs": [
+        "rice"
+      ],
+      "vegetables": [
+        "spring onion"
+      ],
+      "alternative_proteins": [
+        "pork strips",
+        "tofu",
+        "beef strips"
+      ],
+      "twin_id": "honey-garlic-chicken-rice-bowl"
+    },
+    {
+      "id": "cherry-tomato-basil-butter-beans",
+      "name": "One-Pot Cherry Tomato & Basil Butter Beans",
+      "source_account": "@minaelles",
+      "image": "images/recipes/cherry-tomato-basil-butter-beans.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "high-protein",
+        "high-fibre",
+        "one-pot",
+        "quick",
+        "girl-dinner",
+        "budget"
+      ],
+      "protein": [
+        "butter beans",
+        "tofu (in sauce)"
+      ],
+      "grains_and_carbs": [
+        "bread"
+      ],
+      "vegetables": [
+        "cherry tomatoes",
+        "basil"
+      ],
+      "alternative_proteins": [
+        "grilled chicken breast",
+        "crispy halloumi",
+        "chickpeas instead of butter beans"
+      ],
+      "twin_id": "smoky-red-pepper-butterbean-chilli"
+    },
+    {
+      "id": "green-goddess-pistachio-pesto-beans",
+      "name": "Green Goddess Pistachio Pesto Beans",
+      "source_account": "@makeitbrunch",
+      "image": "images/recipes/green-goddess-pistachio-pesto-beans.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "high-protein",
+        "high-fibre",
+        "quick",
+        "one-pot",
+        "girl-dinner",
+        "budget"
+      ],
+      "protein": [
+        "white beans",
+        "silken tofu"
+      ],
+      "grains_and_carbs": [
+        "naan or sourdough"
+      ],
+      "vegetables": [
+        "courgette",
+        "spinach",
+        "kale",
+        "basil"
+      ],
+      "twin_id": "the-greenest-pasta"
+    },
+    {
+      "id": "chicken-kofta-hummus-bowls",
+      "name": "Chicken Kofta Hummus Bowls",
+      "source_account": "@sophiethenutritionist",
+      "image": "images/recipes/chicken-kofta-hummus-bowls.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "hosting",
+        "girl-dinner",
+        "meal-prep",
+        "budget"
+      ],
+      "protein": [
+        "chicken mince",
+        "chickpeas (hummus)"
+      ],
+      "grains_and_carbs": [
+        "mini pittas"
+      ],
+      "vegetables": [
+        "cherry tomatoes",
+        "cucumber",
+        "red onion"
+      ],
+      "alternative_proteins": [
+        "lamb mince",
+        "beef mince",
+        "pork mince",
+        "tofu (crumbled)"
+      ],
+      "twin_id": "one-pan-chicken-shawarma-roasted-garlic"
+    },
+    {
+      "id": "roasted-halloumi-veg-chickpea-couscous-salad",
+      "name": "Roasted Halloumi, Veg & Chickpea Giant Couscous Salad",
+      "source_account": "@sophiethenutritionist",
+      "image": "images/recipes/roasted-halloumi-veg-chickpea-couscous-salad.jpg",
+      "time": "35 min",
+      "servings": "2",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "high-protein",
+        "meal-prep",
+        "girl-dinner",
+        "hosting",
+        "budget"
+      ],
+      "protein": [
+        "halloumi",
+        "chickpeas"
+      ],
+      "grains_and_carbs": [
+        "giant couscous"
+      ],
+      "vegetables": [
+        "pepper",
+        "courgette",
+        "carrot"
+      ],
+      "alternative_proteins": [
+        "chicken breast (cubed)",
+        "tofu (roasted)",
+        "feta"
+      ],
+      "twin_id": "natures-multivitamin-salad"
+    },
+    {
+      "id": "chicken-roasted-squash-chilli",
+      "name": "Chicken & Roasted Squash Chilli",
+      "source_account": "@sophiethenutritionist",
+      "image": "images/recipes/chicken-roasted-squash-chilli.jpg",
+      "time": "45 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "comfort",
+        "meal-prep",
+        "freezer-friendly",
+        "girl-dinner",
+        "budget"
+      ],
+      "protein": [
+        "chicken mince"
+      ],
+      "grains_and_carbs": [
+        "rice or pitta (optional)"
+      ],
+      "vegetables": [
+        "butternut squash",
+        "pepper",
+        "onion",
+        "celery"
+      ],
+      "alternative_proteins": [
+        "beef mince",
+        "turkey mince",
+        "plant-based mince",
+        "lentils"
+      ],
+      "twin_id": "mixed-bean-chilli-halloumi-garlic-bread"
+    },
+    {
+      "id": "harissa-chicken-grain-salad",
+      "name": "Harissa Chicken & Grain Salad with Lemon-Herb Yoghurt",
+      "source_account": "@sophiethenutritionist",
+      "image": "images/recipes/harissa-chicken-grain-salad.jpg",
+      "time": "45 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "meal-prep",
+        "hosting",
+        "girl-dinner",
+        "budget"
+      ],
+      "protein": [
+        "chicken thighs"
+      ],
+      "grains_and_carbs": [
+        "pearled spelt"
+      ],
+      "vegetables": [
+        "red peppers",
+        "spring onions",
+        "cavolo nero"
+      ],
+      "alternative_proteins": [
+        "extra firm tofu",
+        "halloumi",
+        "chickpeas"
+      ],
+      "twin_id": "natures-multivitamin-salad"
+    },
+    {
+      "id": "spicy-chicken-wrap-tahini-yoghurt",
+      "name": "Spicy Chicken Wrap with Tahini Yoghurt",
+      "source_account": "@sophiethenutritionist",
+      "image": "images/recipes/spicy-chicken-wrap-tahini-yoghurt.jpg",
+      "time": "10 min",
+      "servings": "1",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "chicken thigh (leftover)"
+      ],
+      "grains_and_carbs": [
+        "wrap"
+      ],
+      "vegetables": [
+        "tomato",
+        "cucumber",
+        "lettuce",
+        "pickled jalapeños"
+      ],
+      "alternative_proteins": [
+        "harissa tofu",
+        "grilled chicken breast"
+      ],
+      "twin_id": "harissa-chicken-grain-salad"
+    },
+    {
+      "id": "smoky-red-pepper-butterbean-chilli",
+      "name": "Smoky Red Pepper & Butterbean Chilli",
+      "source_account": "@sophiethenutritionist",
+      "image": "images/recipes/smoky-red-pepper-butterbean-chilli.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter",
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "high-protein",
+        "high-fibre",
+        "one-pot",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "meal-prep",
+        "freezer-friendly"
+      ],
+      "protein": [
+        "butter beans"
+      ],
+      "grains_and_carbs": [
+        "spelt or rice"
+      ],
+      "vegetables": [
+        "onion",
+        "roasted red peppers"
+      ],
+      "alternative_proteins": [
+        "add leftover chicken",
+        "add chorizo",
+        "add chickpeas"
+      ],
+      "twin_id": "cherry-tomato-basil-butter-beans"
+    },
+    {
+      "id": "chipotle-tofu-burrito-bowls",
+      "name": "Chipotle Tofu Burrito Bowls",
+      "source_account": "@sophiethenutritionist",
+      "image": "images/recipes/chipotle-tofu-burrito-bowls.jpg",
+      "time": "40 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "high-protein",
+        "gluten-free",
+        "girl-dinner",
+        "meal-prep",
+        "budget",
+        "spicy"
+      ],
+      "protein": [
+        "tofu",
+        "black beans"
+      ],
+      "grains_and_carbs": [
+        "rice"
+      ],
+      "vegetables": [
+        "avocado",
+        "corn",
+        "pickled red onion"
+      ],
+      "alternative_proteins": [
+        "chicken breast",
+        "pork mince",
+        "beef mince"
+      ],
+      "twin_id": "spicy-fajita-tray-bake"
+    },
+    {
+      "id": "chipotle-tofu-loaded-sweet-potatoes",
+      "name": "Chipotle Tofu Loaded Sweet Potatoes",
+      "source_account": "@sophiethenutritionist",
+      "image": "images/recipes/chipotle-tofu-loaded-sweet-potatoes.jpg",
+      "time": "45 min",
+      "servings": "1",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "high-protein",
+        "gluten-free",
+        "girl-dinner",
+        "budget",
+        "spicy"
+      ],
+      "protein": [
+        "chipotle tofu",
+        "black beans"
+      ],
+      "grains_and_carbs": [
+        "sweet potato"
+      ],
+      "vegetables": [
+        "avocado"
+      ],
+      "twin_id": "baked-sweet-potato-mince-cottage-cheese"
+    },
+    {
+      "id": "gochujang-chicken-fried-rice",
+      "name": "Gochujang Chicken Fried Rice",
+      "source_account": "@sophiethenutritionist",
+      "image": "images/recipes/gochujang-chicken-fried-rice.jpg",
+      "time": "15 min",
+      "servings": "1",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "asian-inspired",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "gochujang chicken",
+        "egg"
+      ],
+      "grains_and_carbs": [
+        "jasmine rice"
+      ],
+      "vegetables": [
+        "peas",
+        "edamame",
+        "spring onion"
+      ],
+      "alternative_proteins": [
+        "pork mince",
+        "tofu (crumbled)",
+        "beef mince",
+        "prawns"
+      ],
+      "twin_id": "tofu-fried-rice"
+    },
+    {
+      "id": "miso-salmon-rice-bowls",
+      "name": "Miso Salmon Rice Bowls",
+      "source_account": "@sophiethenutritionist",
+      "image": "images/recipes/miso-salmon-rice-bowls.jpg",
+      "time": "25 min + marinating",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "meal-prep",
+        "girl-dinner",
+        "hosting",
+        "asian-inspired"
+      ],
+      "protein": [
+        "salmon"
+      ],
+      "grains_and_carbs": [
+        "jasmine rice"
+      ],
+      "vegetables": [
+        "white cabbage",
+        "red cabbage",
+        "carrot",
+        "spring onion",
+        "coriander"
+      ],
+      "alternative_proteins": [
+        "cod or sea bass",
+        "chicken thigh",
+        "tofu"
+      ],
+      "twin_id": "poke-bowl-laks-mango-edamame"
+    },
+    {
+      "id": "masala-baked-beans",
+      "name": "Masala Baked Beans on Sourdough",
+      "source_account": "@sophiethenutritionist",
+      "image": "images/recipes/masala-baked-beans.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "breakfast",
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "high-protein",
+        "high-fibre",
+        "quick",
+        "one-pot",
+        "girl-dinner",
+        "budget",
+        "breakfast",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "white beans"
+      ],
+      "grains_and_carbs": [
+        "sourdough"
+      ],
+      "vegetables": [
+        "onion",
+        "green chilli"
+      ],
+      "alternative_proteins": [
+        "add fried egg",
+        "add chorizo",
+        "add crumbled paneer"
+      ],
+      "twin_id": "smoky-red-pepper-butterbean-chilli"
+    },
+    {
+      "id": "toast-med-stekt-egg",
+      "name": "Toast with Fried Egg",
+      "source_account": "@matprat",
+      "image": "images/recipes/toast-med-stekt-egg.jpg",
+      "time": "10 min",
+      "servings": "1",
+      "meal_type": [
+        "breakfast",
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "quick",
+        "girl-dinner",
+        "budget",
+        "comfort",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "eggs"
+      ],
+      "grains_and_carbs": [
+        "bread"
+      ],
+      "vegetables": [],
+      "twin_id": "big-veggie-brekkie-boab6-leftovers"
+    },
+    {
+      "id": "biffsandwich",
+      "name": "Beef Sandwich",
+      "source_account": "@matprat",
+      "image": "images/recipes/biffsandwich.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "comfort",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "hosting"
+      ],
+      "protein": [
+        "beef strips"
+      ],
+      "grains_and_carbs": [
+        "bread"
+      ],
+      "vegetables": [
+        "lettuce",
+        "tomato",
+        "red onion"
+      ],
+      "twin_id": "reuben-sandwich"
+    },
+    {
+      "id": "reuben-sandwich",
+      "name": "Reuben Sandwich",
+      "source_account": "@matprat",
+      "image": "images/recipes/reuben-sandwich.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "comfort",
+        "quick",
+        "girl-dinner",
+        "hosting"
+      ],
+      "protein": [
+        "pastrami"
+      ],
+      "grains_and_carbs": [
+        "rye bread"
+      ],
+      "vegetables": [
+        "sauerkraut"
+      ],
+      "twin_id": "biffsandwich"
+    },
+    {
+      "id": "pasta-med-entrecote-gorgonzola",
+      "name": "Pasta with Entrecôte and Gorgonzola",
+      "source_account": "@matprat",
+      "image": "images/recipes/pasta-med-entrecote-gorgonzola.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "comfort",
+        "pasta",
+        "hosting",
+        "girl-dinner"
+      ],
+      "protein": [
+        "entrecôte steak"
+      ],
+      "grains_and_carbs": [
+        "pasta"
+      ],
+      "vegetables": [],
+      "twin_id": "creamy-pasta-fennel-mushrooms-spinach-ham"
+    },
+    {
+      "id": "bifftaco",
+      "name": "Beef Tacos",
+      "source_account": "@matprat",
+      "image": "images/recipes/bifftaco.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "quick",
+        "girl-dinner",
+        "budget",
+        "comfort",
+        "hosting"
+      ],
+      "protein": [
+        "beef strips"
+      ],
+      "grains_and_carbs": [
+        "taco shells"
+      ],
+      "vegetables": [
+        "lettuce",
+        "tomato",
+        "avocado"
+      ],
+      "alternative_proteins": [
+        "chicken breast",
+        "pork mince",
+        "lamb mince",
+        "turkey mince"
+      ],
+      "twin_id": "halloumi-black-bean-tray-bake-tacos"
+    },
+    {
+      "id": "polsegryte",
+      "name": "Sausage Stew",
+      "source_account": "@matprat",
+      "image": "images/recipes/polsegryte.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "comfort",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "freezer-friendly"
+      ],
+      "protein": [
+        "sausages"
+      ],
+      "grains_and_carbs": [
+        "bread or rice"
+      ],
+      "vegetables": [
+        "onion",
+        "potatoes",
+        "carrots"
+      ],
+      "alternative_proteins": [
+        "chicken sausages",
+        "chorizo",
+        "vegetarian sausages"
+      ],
+      "twin_id": "cheesy-mushroom-sausage-pot-pie"
+    },
+    {
+      "id": "kyllingkjottboller-spinatpasta",
+      "name": "Chicken Meatballs with Spinach Pasta",
+      "source_account": "@matprat",
+      "image": "images/recipes/kyllingkjottboller-spinatpasta.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "pasta"
+      ],
+      "protein": [
+        "chicken mince"
+      ],
+      "grains_and_carbs": [
+        "pasta"
+      ],
+      "vegetables": [
+        "spinach"
+      ],
+      "alternative_proteins": [
+        "pork mince",
+        "beef meatballs",
+        "shop-bought meatballs"
+      ],
+      "twin_id": "arrabbiata-spaghetti-meatball-bake"
+    },
+    {
+      "id": "karbonadesmorbrod",
+      "name": "Karbonade Open Sandwich",
+      "source_account": "@matprat",
+      "image": "images/recipes/karbonadesmorbrod.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "comfort",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "hosting"
+      ],
+      "protein": [
+        "beef mince"
+      ],
+      "grains_and_carbs": [
+        "bread"
+      ],
+      "vegetables": [
+        "fried onions",
+        "pickles"
+      ],
+      "twin_id": "biffsandwich"
+    },
+    {
+      "id": "gyros-med-kjottdeig",
+      "name": "Gyros with Mince",
+      "source_account": "@matprat",
+      "image": "images/recipes/gyros-med-kjottdeig.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "quick",
+        "girl-dinner",
+        "budget",
+        "comfort",
+        "hosting"
+      ],
+      "protein": [
+        "beef mince"
+      ],
+      "grains_and_carbs": [
+        "pita breads"
+      ],
+      "vegetables": [
+        "tomato",
+        "cucumber",
+        "red onion",
+        "lettuce"
+      ],
+      "alternative_proteins": [
+        "chicken mince",
+        "pork mince",
+        "lamb mince"
+      ],
+      "twin_id": "crispy-greek-smash-wraps"
+    },
+    {
+      "id": "myke-pannebrod-med-lammeboller",
+      "name": "Soft Flatbreads with Lamb Meatballs",
+      "source_account": "@matprat",
+      "image": "images/recipes/myke-pannebrod-med-lammeboller.jpg",
+      "time": "35 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "comfort",
+        "girl-dinner",
+        "budget",
+        "hosting"
+      ],
+      "protein": [
+        "lamb mince"
+      ],
+      "grains_and_carbs": [
+        "flatbreads"
+      ],
+      "vegetables": [
+        "tomato",
+        "cucumber",
+        "red onion"
+      ],
+      "alternative_proteins": [
+        "beef mince",
+        "pork mince",
+        "chicken mince"
+      ],
+      "twin_id": "lammekjottboller-couscoussalat-raita"
+    },
+    {
+      "id": "kjottdeiggryte-sopp-squash",
+      "name": "Mince Stew with Mushrooms and Courgette",
+      "source_account": "@matprat",
+      "image": "images/recipes/kjottdeiggryte-sopp-squash.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "quick",
+        "girl-dinner",
+        "budget",
+        "comfort",
+        "freezer-friendly"
+      ],
+      "protein": [
+        "beef mince"
+      ],
+      "grains_and_carbs": [
+        "rice or bread"
+      ],
+      "vegetables": [
+        "mushrooms",
+        "courgette",
+        "onion"
+      ],
+      "alternative_proteins": [
+        "pork mince",
+        "chicken mince",
+        "turkey mince",
+        "plant-based mince"
+      ],
+      "twin_id": "polsegryte"
+    },
+    {
+      "id": "penne-alla-vodka",
+      "name": "Penne alla Vodka",
+      "source_account": "@matprat",
+      "image": "images/recipes/penne-alla-vodka.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "pasta",
+        "comfort",
+        "quick",
+        "girl-dinner",
+        "hosting"
+      ],
+      "protein": [],
+      "grains_and_carbs": [
+        "penne"
+      ],
+      "vegetables": [],
+      "alternative_proteins": [
+        "crispy pancetta",
+        "Italian sausage"
+      ],
+      "twin_id": "hot-honey-harissa-pasta"
+    },
+    {
+      "id": "fiskepinner-wrap",
+      "name": "Fish Finger Wraps",
+      "source_account": "@matprat",
+      "image": "images/recipes/fiskepinner-wrap.jpg",
+      "time": "15 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "quick",
+        "girl-dinner",
+        "budget",
+        "comfort",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "fish fingers"
+      ],
+      "grains_and_carbs": [
+        "wraps"
+      ],
+      "vegetables": [
+        "lettuce",
+        "tomato"
+      ],
+      "twin_id": "norwegian-tuna-tortilla-wrap"
+    },
+    {
+      "id": "pulled-pork-coleslaw",
+      "name": "Pulled Pork with Coleslaw",
+      "source_account": "@matprat",
+      "image": "images/recipes/pulled-pork-coleslaw.jpg",
+      "time": "4-6 hours + 20 min",
+      "servings": "4",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "comfort",
+        "hosting",
+        "meal-prep",
+        "freezer-friendly"
+      ],
+      "protein": [
+        "pork shoulder"
+      ],
+      "grains_and_carbs": [
+        "burger buns"
+      ],
+      "vegetables": [
+        "white cabbage",
+        "carrot"
+      ],
+      "alternative_proteins": [
+        "pulled chicken",
+        "pulled jackfruit (vegan)"
+      ],
+      "twin_id": "spicy-pulled-pork-syltet-rodlok-chipotlemajones"
+    },
+    {
+      "id": "fish-and-chips",
+      "name": "Fish and Chips",
+      "source_account": "@matprat",
+      "image": "images/recipes/fish-and-chips.jpg",
+      "time": "40 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "comfort",
+        "hosting",
+        "girl-dinner"
+      ],
+      "protein": [
+        "white fish fillets"
+      ],
+      "grains_and_carbs": [
+        "potatoes"
+      ],
+      "vegetables": [],
+      "alternative_proteins": [
+        "frozen battered fish (shortcut)",
+        "battered halloumi"
+      ],
+      "twin_id": "fiskepinner-wrap"
+    },
+    {
+      "id": "makaronigrateng-med-polse",
+      "name": "Macaroni Gratin with Sausage",
+      "source_account": "@matprat",
+      "image": "images/recipes/makaronigrateng-med-polse.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "comfort",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "bake"
+      ],
+      "protein": [
+        "sausages"
+      ],
+      "grains_and_carbs": [
+        "macaroni"
+      ],
+      "vegetables": [
+        "onion"
+      ],
+      "alternative_proteins": [
+        "bacon lardons",
+        "chicken sausages",
+        "vegetarian sausages"
+      ]
+    },
+    {
+      "id": "polsegrateng-med-poteter",
+      "name": "Sausage and Potato Gratin",
+      "source_account": "@matprat",
+      "image": "images/recipes/polsegrateng-med-poteter.jpg",
+      "time": "50 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "comfort",
+        "girl-dinner",
+        "budget",
+        "bake"
+      ],
+      "protein": [
+        "sausages"
+      ],
+      "grains_and_carbs": [
+        "potatoes"
+      ],
+      "vegetables": [
+        "onion"
+      ],
+      "alternative_proteins": [
+        "bacon lardons",
+        "chicken sausages",
+        "vegetarian sausages"
+      ]
+    },
+    {
+      "id": "greek-crispy-rice-salad-chicken",
+      "name": "Greek Inspired Crispy Rice Salad with Chicken",
+      "source_account": "@picnicdate",
+      "image": "images/recipes/greek-crispy-rice-salad-chicken.jpg",
+      "time": "90 min",
+      "servings": "2-3",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "salad",
+        "girl-dinner",
+        "hosting",
+        "summer"
+      ],
+      "protein": [
+        "chicken breast"
+      ],
+      "grains_and_carbs": [
+        "rice"
+      ],
+      "vegetables": [
+        "cucumber",
+        "tomatoes",
+        "avocado",
+        "pickled red onion"
+      ],
+      "alternative_proteins": [
+        "prawns",
+        "salmon",
+        "tofu",
+        "chickpeas"
+      ],
+      "twin_id": "crispy-baked-rice-chicken-salad"
+    },
+    {
+      "id": "salmon-crispy-rice-bites",
+      "name": "Salmon Crispy Rice Bites",
+      "source_account": "@picnicdate",
+      "image": "images/recipes/salmon-crispy-rice-bites.jpg",
+      "time": "2.5 hours (mostly freezer)",
+      "servings": "16 bites",
+      "meal_type": [
+        "dinner",
+        "snack"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "hosting",
+        "girl-dinner",
+        "asian-inspired",
+        "spicy"
+      ],
+      "protein": [
+        "salmon"
+      ],
+      "grains_and_carbs": [
+        "sushi rice"
+      ],
+      "vegetables": [
+        "avocado",
+        "jalapeño"
+      ],
+      "alternative_proteins": [
+        "spicy tuna",
+        "crab",
+        "edamame (vegan)"
+      ],
+      "twin_id": "salmon-sushi-crispy-rice-bowl"
+    },
+    {
+      "id": "caramelised-onion-sundried-tomato-pasta",
+      "name": "Caramelised Onion, Sun-Dried Tomato & Brown Butter Pasta",
+      "source_account": "@alfiecooks",
+      "image": "images/recipes/caramelised-onion-sundried-tomato-pasta.jpg",
+      "time": "45 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan-adaptable",
+        "pasta",
+        "comfort",
+        "girl-dinner",
+        "hosting",
+        "budget"
+      ],
+      "protein": [],
+      "grains_and_carbs": [
+        "pasta"
+      ],
+      "vegetables": [
+        "white onions"
+      ],
+      "alternative_proteins": [
+        "crispy pancetta",
+        "Italian sausage",
+        "grilled chicken"
+      ],
+      "twin_id": "creamy-roasted-tomato-basil-orzo"
+    },
+    {
+      "id": "thai-coconut-noodle-soup",
+      "name": "Thai Coconut Noodle Soup",
+      "source_account": "@alfiecooks",
+      "image": "images/recipes/thai-coconut-noodle-soup.jpg",
+      "time": "35 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "high-protein",
+        "comfort",
+        "quick",
+        "girl-dinner",
+        "hosting",
+        "asian-inspired"
+      ],
+      "protein": [
+        "tofu"
+      ],
+      "grains_and_carbs": [
+        "rice noodles"
+      ],
+      "vegetables": [
+        "sweet potato",
+        "tenderstem broccoli"
+      ],
+      "alternative_proteins": [
+        "chicken breast",
+        "prawns",
+        "salmon"
+      ],
+      "twin_id": "thai-coconut-curry-ramen"
+    },
+    {
+      "id": "marinated-chickpeas-broccoli-tzatziki",
+      "name": "Marinated Chickpeas, Tenderstem Broccoli & Tzatziki",
+      "source_account": "@alfiecooks",
+      "image": "images/recipes/marinated-chickpeas-broccoli-tzatziki.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan-adaptable",
+        "high-protein",
+        "gluten-free",
+        "quick",
+        "girl-dinner",
+        "hosting",
+        "budget"
+      ],
+      "protein": [
+        "chickpeas"
+      ],
+      "grains_and_carbs": [
+        "sourdough or flatbread"
+      ],
+      "vegetables": [
+        "tenderstem broccoli",
+        "cucumber",
+        "red onion"
+      ],
+      "alternative_proteins": [
+        "grilled halloumi",
+        "grilled chicken breast",
+        "soft-boiled egg"
+      ],
+      "twin_id": "hot-honey-halloumi-chickpea-salad"
+    },
+    {
+      "id": "shirazi-salad",
+      "name": "Shirazi Salad",
+      "source_account": "@alfiecooks",
+      "image": "images/recipes/shirazi-salad.jpg",
+      "time": "20 min",
+      "servings": "4-6 as side",
+      "meal_type": [
+        "lunch",
+        "snack"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "no-cook",
+        "hosting",
+        "quick",
+        "summer",
+        "side"
+      ],
+      "protein": [],
+      "grains_and_carbs": [],
+      "vegetables": [
+        "cucumber",
+        "tomatoes",
+        "red onion",
+        "parsley",
+        "mint"
+      ],
+      "twin_id": "natures-multivitamin-salad"
+    },
+    {
+      "id": "meatball-sub",
+      "name": "Meatball Sub",
+      "source_account": "@faithsfresh",
+      "image": "images/recipes/meatball-sub.jpg",
+      "time": "35 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "comfort",
+        "hosting",
+        "girl-dinner",
+        "budget"
+      ],
+      "protein": [
+        "beef mince"
+      ],
+      "grains_and_carbs": [
+        "breadcrumbs",
+        "sub rolls"
+      ],
+      "vegetables": [],
+      "alternative_proteins": [
+        "shop-bought frozen meatballs",
+        "pork mince",
+        "lamb mince",
+        "chicken mince"
+      ],
+      "twin_id": "arrabbiata-spaghetti-meatball-bake"
+    },
+    {
+      "id": "salmon-sushi-crispy-rice-bowl",
+      "name": "Salmon Sushi Crispy Rice Bowl",
+      "source_account": "@faithsfresh",
+      "image": "images/recipes/salmon-sushi-crispy-rice-bowl.jpg",
+      "time": "70 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "girl-dinner",
+        "hosting",
+        "asian-inspired",
+        "air-fryer"
+      ],
+      "protein": [
+        "salmon"
+      ],
+      "grains_and_carbs": [
+        "rice"
+      ],
+      "vegetables": [
+        "cucumber",
+        "avocado",
+        "edamame"
+      ],
+      "alternative_proteins": [
+        "sashimi-grade tuna",
+        "prawns",
+        "tofu",
+        "chicken breast"
+      ],
+      "twin_id": "salmon-crispy-rice-bites"
+    },
+    {
+      "id": "smashed-brussels-sprout-salad",
+      "name": "Smashed Brussels Sprout Salad",
+      "source_account": "@faithsfresh",
+      "image": "images/recipes/smashed-brussels-sprout-salad.jpg",
+      "time": "45 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "gluten-free",
+        "hosting",
+        "girl-dinner",
+        "budget",
+        "salad",
+        "side"
+      ],
+      "protein": [],
+      "grains_and_carbs": [],
+      "vegetables": [
+        "brussels sprouts",
+        "red onion"
+      ],
+      "alternative_proteins": [
+        "crispy bacon lardons",
+        "grilled chicken",
+        "soft-boiled egg",
+        "crispy chickpeas"
+      ],
+      "twin_id": "sticky-cauliflower-wings"
+    },
+    {
+      "id": "thai-coconut-curry-ramen",
+      "name": "Thai Coconut Curry Ramen",
+      "source_account": "@faithsfresh",
+      "image": "images/recipes/thai-coconut-curry-ramen.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "quick",
+        "comfort",
+        "one-pot",
+        "girl-dinner",
+        "budget",
+        "asian-inspired",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "tofu"
+      ],
+      "grains_and_carbs": [
+        "ramen noodles"
+      ],
+      "vegetables": [
+        "cucumber",
+        "coriander",
+        "spring onion"
+      ],
+      "alternative_proteins": [
+        "chicken breast",
+        "prawns",
+        "beef strips"
+      ],
+      "twin_id": "thai-coconut-noodle-soup"
+    },
+    {
+      "id": "roasted-tomato-soup",
+      "name": "Roasted Tomato Soup",
+      "source_account": "@faithsfresh",
+      "image": "images/recipes/roasted-tomato-soup.jpg",
+      "time": "60 min",
+      "servings": "3-4",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "comfort",
+        "meal-prep",
+        "girl-dinner",
+        "hosting",
+        "budget",
+        "freezer-friendly"
+      ],
+      "protein": [],
+      "grains_and_carbs": [],
+      "vegetables": [
+        "tomatoes",
+        "red pepper",
+        "onions",
+        "carrots",
+        "celery",
+        "garlic"
+      ],
+      "twin_id": "kremet-kyllingsuppe-makaroni"
+    },
+    {
+      "id": "the-greenest-pasta",
+      "name": "The Greenest Pasta",
+      "source_account": "@faithsfresh",
+      "image": "images/recipes/the-greenest-pasta.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan-adaptable",
+        "high-protein",
+        "pasta",
+        "quick",
+        "girl-dinner",
+        "budget"
+      ],
+      "protein": [
+        "cannellini beans"
+      ],
+      "grains_and_carbs": [
+        "pasta"
+      ],
+      "vegetables": [
+        "kale",
+        "spinach",
+        "basil"
+      ],
+      "alternative_proteins": [
+        "grilled chicken",
+        "crispy tofu",
+        "salmon (flaked)"
+      ],
+      "twin_id": "green-goddess-pistachio-pesto-beans"
+    },
+    {
+      "id": "wild-rice-kale-chicken-salad",
+      "name": "Wild Rice & Kale Salad with Apple, Cranberry & Balsamic Dressing",
+      "source_account": "@faithsfresh",
+      "image": "images/recipes/wild-rice-kale-chicken-salad.jpg",
+      "time": "40 min",
+      "servings": "2",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "salad",
+        "meal-prep",
+        "girl-dinner",
+        "hosting",
+        "budget"
+      ],
+      "protein": [
+        "chicken breast"
+      ],
+      "grains_and_carbs": [
+        "brown rice"
+      ],
+      "vegetables": [
+        "kale",
+        "apple"
+      ],
+      "alternative_proteins": [
+        "grilled halloumi",
+        "salmon fillet",
+        "roasted chickpeas (vegan)",
+        "turkey breast"
+      ],
+      "twin_id": "cobb-salat-kylling-blamuggost"
+    },
+    {
+      "id": "creamy-sausage-gnocchi-faithsfresh",
+      "name": "Creamy Sausage Gnocchi (tomato cream)",
+      "source_account": "@faithsfresh",
+      "image": "images/recipes/creamy-sausage-gnocchi-faithsfresh.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "comfort",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "one-pot"
+      ],
+      "protein": [
+        "sausages"
+      ],
+      "grains_and_carbs": [
+        "gnocchi"
+      ],
+      "vegetables": [
+        "spinach",
+        "basil"
+      ],
+      "alternative_proteins": [
+        "pork sausages",
+        "chicken sausages",
+        "beef mince",
+        "chorizo"
+      ],
+      "twin_id": "creamy-sausage-pea-gnocchi"
+    },
+    {
+      "id": "kale-pesto-pasta",
+      "name": "Kale Pesto Pasta",
+      "source_account": "@faithsfresh",
+      "image": "images/recipes/kale-pesto-pasta.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan-adaptable",
+        "high-protein",
+        "pasta",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "ten-minute-baddies"
+      ],
+      "protein": [],
+      "grains_and_carbs": [
+        "pasta"
+      ],
+      "vegetables": [
+        "kale"
+      ],
+      "alternative_proteins": [
+        "grilled chicken",
+        "crispy tofu",
+        "salmon (flaked)",
+        "cannellini beans"
+      ],
+      "twin_id": "pasta-ovnsbakt-blomkal-chorizo-gronnaalpesto"
+    },
+    {
+      "id": "shrimp-tacos-pineapple-salsa",
+      "name": "Shrimp Tacos with Pineapple Salsa",
+      "source_account": "@faithsfresh",
+      "image": "images/recipes/shrimp-tacos-pineapple-salsa.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "quick",
+        "girl-dinner",
+        "hosting",
+        "summer",
+        "spicy"
+      ],
+      "protein": [
+        "prawns"
+      ],
+      "grains_and_carbs": [
+        "tortillas"
+      ],
+      "vegetables": [
+        "cabbage",
+        "pineapple",
+        "avocado",
+        "coriander"
+      ],
+      "alternative_proteins": [
+        "white fish fillets",
+        "chicken breast strips",
+        "halloumi (vegetarian)"
+      ],
+      "twin_id": "spagetti-reker-tomat-chili"
+    },
+    {
+      "id": "chili-sin-carne-sotpotet",
+      "name": "Chili sin Carne with Sweet Potato",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/chili-sin-carne-sotpotet.jpg",
+      "time": "40 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "high-protein",
+        "high-fibre",
+        "comfort",
+        "budget",
+        "meal-prep",
+        "freezer-friendly",
+        "spicy",
+        "one-pot"
+      ],
+      "protein": [
+        "kidney beans",
+        "black beans"
+      ],
+      "grains_and_carbs": [
+        "bread or tortilla chips"
+      ],
+      "vegetables": [
+        "red onion",
+        "garlic",
+        "chilli",
+        "bell pepper",
+        "sweet potato",
+        "carrot"
+      ],
+      "twin_id": "chili-sin-carne-enkel"
+    },
+    {
+      "id": "vegetarisk-moussaka",
+      "name": "Vegetarian Moussaka with Greek Salad",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/vegetarisk-moussaka.jpg",
+      "time": "90 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "vegetarian",
+        "comfort",
+        "hosting",
+        "bake",
+        "greek"
+      ],
+      "protein": [
+        "lentils"
+      ],
+      "grains_and_carbs": [
+        "bread"
+      ],
+      "vegetables": [
+        "aubergine",
+        "red onion",
+        "courgette",
+        "tinned tomatoes"
+      ],
+      "alternative_proteins": [
+        "lamb mince",
+        "beef mince"
+      ],
+      "twin_id": "marry-me-butterbean-lasagne"
+    },
+    {
+      "id": "blt-pastasalat",
+      "name": "BLT Pasta Salad with Lemon Dressing",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/blt-pastasalat.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "quick",
+        "salad",
+        "pasta",
+        "girl-dinner",
+        "budget",
+        "summer",
+        "meal-prep"
+      ],
+      "protein": [
+        "bacon"
+      ],
+      "grains_and_carbs": [
+        "farfalle pasta"
+      ],
+      "vegetables": [
+        "cherry tomatoes",
+        "lettuce",
+        "spring onion"
+      ],
+      "alternative_proteins": [
+        "grilled chicken",
+        "smoked salmon"
+      ],
+      "twin_id": "chicken-caesar-pasta-salad"
+    },
+    {
+      "id": "asiatisk-kyllingsalat-mango-peanott",
+      "name": "Asian Chicken Salad with Mango and Peanut Dressing",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/asiatisk-kyllingsalat-mango-peanott.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "salad",
+        "asian-inspired",
+        "girl-dinner",
+        "hosting",
+        "summer"
+      ],
+      "protein": [
+        "chicken thigh fillets"
+      ],
+      "grains_and_carbs": [],
+      "vegetables": [
+        "pointed cabbage",
+        "carrots",
+        "cucumber",
+        "radishes",
+        "mango"
+      ],
+      "alternative_proteins": [
+        "prawns",
+        "tofu",
+        "smoked chicken"
+      ],
+      "twin_id": "kylling-satay-peanottsaus-mangosalat"
+    },
+    {
+      "id": "kremet-pasta-rod-pesto-salsiccia",
+      "name": "Creamy Pasta with Red Pesto and Salsiccia",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/kremet-pasta-rod-pesto-salsiccia.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "pasta",
+        "comfort",
+        "quick",
+        "girl-dinner",
+        "hosting",
+        "budget"
+      ],
+      "protein": [
+        "salsiccia"
+      ],
+      "grains_and_carbs": [
+        "pasta"
+      ],
+      "vegetables": [
+        "red pepper",
+        "red onion",
+        "sun-dried tomatoes"
+      ],
+      "alternative_proteins": [
+        "pork sausages",
+        "Italian pork mince",
+        "chicken mince"
+      ],
+      "twin_id": "spagetti-chorizo-paprika-oliven"
+    },
+    {
+      "id": "pasta-ovnsbakt-blomkal-chorizo-gronnaalpesto",
+      "name": "Pasta with Oven-Roasted Cauliflower, Chorizo and Kale Pesto",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/pasta-ovnsbakt-blomkal-chorizo-gronnaalpesto.jpg",
+      "time": "35 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "pasta",
+        "comfort",
+        "quick",
+        "girl-dinner",
+        "budget"
+      ],
+      "protein": [
+        "chorizo"
+      ],
+      "grains_and_carbs": [
+        "pasta"
+      ],
+      "vegetables": [
+        "cauliflower",
+        "kale",
+        "sun-dried tomatoes"
+      ],
+      "alternative_proteins": [
+        "smoked sausage",
+        "bacon lardons",
+        "chicken breast"
+      ],
+      "twin_id": "kale-pesto-pasta"
+    },
+    {
+      "id": "fransk-fiskegryte-sei-blaskjell",
+      "name": "French Fish Stew with Pollock and Mussels",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/fransk-fiskegryte-sei-blaskjell.jpg",
+      "time": "45 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "comfort",
+        "hosting",
+        "french",
+        "gluten-free"
+      ],
+      "protein": [
+        "pollock/cod",
+        "mussels"
+      ],
+      "grains_and_carbs": [
+        "crusty bread",
+        "potatoes (optional)"
+      ],
+      "vegetables": [
+        "onion",
+        "garlic",
+        "fennel",
+        "tomatoes",
+        "carrot",
+        "celery"
+      ],
+      "alternative_proteins": [
+        "cod",
+        "salmon",
+        "prawns"
+      ],
+      "twin_id": "kremet-fiskesuppe-rod-pesto-rotgronnsaker"
+    },
+    {
+      "id": "fajitas-biff-mangosalsa",
+      "name": "Beef Fajitas with Mango and Habanero Salsa",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/fajitas-biff-mangosalsa.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "quick",
+        "comfort",
+        "hosting",
+        "girl-dinner",
+        "spicy"
+      ],
+      "protein": [
+        "entrecôte/sirloin"
+      ],
+      "grains_and_carbs": [
+        "flour tortillas"
+      ],
+      "vegetables": [
+        "mango",
+        "red onion",
+        "peppers"
+      ],
+      "alternative_proteins": [
+        "chicken breast strips",
+        "pork fillet strips",
+        "beef mince"
+      ],
+      "twin_id": "spicy-fajita-tray-bake"
+    },
+    {
+      "id": "spinat-feta-ruller-couscoussalat",
+      "name": "Spinach and Feta Rolls with Couscous Salad and Tomato Dip",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/spinat-feta-ruller-couscoussalat.jpg",
+      "time": "40 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "hosting",
+        "comfort",
+        "bake",
+        "girl-dinner"
+      ],
+      "protein": [
+        "feta cheese"
+      ],
+      "grains_and_carbs": [
+        "couscous",
+        "filo pastry"
+      ],
+      "vegetables": [
+        "spinach",
+        "red onion",
+        "grilled pepper",
+        "cherry tomatoes"
+      ],
+      "twin_id": "festive-veggie-sausage-rolls"
+    },
+    {
+      "id": "one-pot-pasta-kjottboller",
+      "name": "One-Pot Pasta with Italian Meatballs",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/one-pot-pasta-kjottboller.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "comfort",
+        "quick",
+        "one-pot",
+        "girl-dinner",
+        "budget",
+        "freezer-friendly"
+      ],
+      "protein": [
+        "200g meatballs (frozen or homemade)"
+      ],
+      "grains_and_carbs": [
+        "100g fusilli or other pasta (dry weight)"
+      ],
+      "vegetables": [
+        "0.5 red pepper (diced)",
+        "0.5 red onion (diced)",
+        "400g tinned chopped tomatoes"
+      ],
+      "alternative_proteins": [
+        "pork mince meatballs",
+        "chicken mince meatballs",
+        "shop-bought frozen meatballs"
+      ],
+      "twin_id": "arrabbiata-spaghetti-meatball-bake"
+    },
+    {
+      "id": "peanottcurry-sotpotet-blomkal",
+      "name": "Peanut Butter Curry with Sweet Potato and Cauliflower",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/peanottcurry-sotpotet-blomkal.jpg",
+      "time": "40 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "high-protein",
+        "comfort",
+        "budget",
+        "meal-prep",
+        "freezer-friendly"
+      ],
+      "protein": [
+        "400g tin chickpeas (drained) or extra firm tofu"
+      ],
+      "grains_and_carbs": [
+        "rice or naan (to serve)"
+      ],
+      "vegetables": [
+        "0.5 red onion (diced)",
+        "250g sweet potato (cubed)",
+        "0.5 head cauliflower (in florets)",
+        "400g tin chopped tomatoes"
+      ],
+      "alternative_proteins": [
+        "chicken thigh (diced)",
+        "prawns",
+        "tofu (pressed, cubed)"
+      ],
+      "twin_id": "roasted-sweet-potato-paneer-curry"
+    },
+    {
+      "id": "kremet-kyllingsuppe-makaroni",
+      "name": "Creamy Chicken Soup with Macaroni",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/kremet-kyllingsuppe-makaroni.jpg",
+      "time": "45 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "comfort",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "meal-prep",
+        "freezer-friendly"
+      ],
+      "protein": [
+        "250-300g chicken breast or thigh (cut into pieces)"
+      ],
+      "grains_and_carbs": [
+        "125g macaroni (dry weight)"
+      ],
+      "vegetables": [
+        "0.5 red pepper (diced)",
+        "0.5 red onion (diced)",
+        "1 tomato (diced)",
+        "1 celery stalk (sliced)",
+        "1 carrot (sliced)"
+      ],
+      "alternative_proteins": [
+        "leftover rotisserie chicken",
+        "chicken thighs"
+      ],
+      "twin_id": "roasted-tomato-soup"
+    },
+    {
+      "id": "gryterett-svinekjott-hoisin-chili",
+      "name": "Pork Mince Stir-Fry with Hoisin and Chilli Sauce",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/gryterett-svinekjott-hoisin-chili.jpg",
+      "time": "35 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "quick",
+        "asian-inspired",
+        "girl-dinner",
+        "budget",
+        "hosting"
+      ],
+      "protein": [
+        "200g pork mince"
+      ],
+      "grains_and_carbs": [
+        "rice (to serve)",
+        "handful cashew nuts"
+      ],
+      "vegetables": [
+        "0.5 red pepper (sliced)",
+        "0.5 yellow pepper (sliced)",
+        "1 carrot (julienned)",
+        "handful broccoli or sugarsnap peas",
+        "2 spring onions (sliced)"
+      ],
+      "alternative_proteins": [
+        "beef mince",
+        "chicken mince",
+        "turkey mince",
+        "tofu (crumbled)"
+      ],
+      "twin_id": "korean-chicken-mince-bowl"
+    },
+    {
+      "id": "spicy-pulled-pork-syltet-rodlok-chipotlemajones",
+      "name": "Spicy Pulled Pork with Pickled Red Onion and Chipotle Mayo",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/spicy-pulled-pork-syltet-rodlok-chipotlemajones.jpg",
+      "time": "4-5 hours (mostly oven time)",
+      "servings": "4",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "comfort",
+        "hosting",
+        "meal-prep",
+        "freezer-friendly",
+        "spicy"
+      ],
+      "protein": [
+        "550g pork neck/shoulder (boneless, scaled to 2 portions — or use full 1100g for 4+)"
+      ],
+      "grains_and_carbs": [
+        "burger buns, flatbreads or tortillas (to serve)"
+      ],
+      "vegetables": [
+        "1 red onion (for pickling)",
+        "coleslaw or salad (to serve)"
+      ],
+      "alternative_proteins": [
+        "pulled chicken thighs (much faster — 1.5 hrs)",
+        "pulled jackfruit (vegan)"
+      ],
+      "twin_id": "pulled-pork-coleslaw"
+    },
+    {
+      "id": "cobb-salat-kylling-blamuggost",
+      "name": "Cobb Salad with Chicken, Blue Cheese and Vinaigrette",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/cobb-salat-kylling-blamuggost.jpg",
+      "time": "40 min",
+      "servings": "2",
+      "meal_type": [
+        "lunch",
+        "dinner"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "salad",
+        "hosting",
+        "girl-dinner"
+      ],
+      "protein": [
+        "250g cooked or grilled chicken (shredded or sliced)",
+        "3-4 rashers bacon (crisped)",
+        "2 eggs (soft-boiled or hard-boiled)"
+      ],
+      "grains_and_carbs": [],
+      "vegetables": [
+        "2 handfuls mixed salad leaves or romaine",
+        "1 avocado (sliced)",
+        "handful cherry tomatoes (halved)"
+      ],
+      "alternative_proteins": [
+        "grilled chicken breast (if not using pre-cooked)",
+        "smoked chicken"
+      ],
+      "twin_id": "wild-rice-kale-chicken-salad"
+    },
+    {
+      "id": "spagetti-chorizo-paprika-oliven",
+      "name": "Spaghetti with Chorizo, Pepper and Olives",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/spagetti-chorizo-paprika-oliven.jpg",
+      "time": "25 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "pasta",
+        "quick",
+        "comfort",
+        "girl-dinner",
+        "spicy",
+        "budget"
+      ],
+      "protein": [
+        "100-125g chorizo (cured/speket type, diced)"
+      ],
+      "grains_and_carbs": [
+        "180g spaghetti"
+      ],
+      "vegetables": [
+        "1 red or yellow pepper (sliced)",
+        "handful black olives (pitted)",
+        "1 tbsp capers",
+        "400g tinned chopped tomatoes"
+      ],
+      "alternative_proteins": [
+        "regular smoked sausage",
+        "nduja (for extra heat)",
+        "chicken thigh (diced)"
+      ],
+      "twin_id": "kremet-pasta-rod-pesto-salsiccia"
+    },
+    {
+      "id": "blomkaltaco-kikerter-mangosalat",
+      "name": "Cauliflower Tacos with Chickpeas and Mango Salad",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/blomkaltaco-kikerter-mangosalat.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "high-protein",
+        "gluten-free",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "hosting",
+        "spicy"
+      ],
+      "protein": [
+        "200g chickpeas (drained)"
+      ],
+      "grains_and_carbs": [
+        "4-6 small taco shells or tortillas"
+      ],
+      "vegetables": [
+        "0.5 large cauliflower (in florets)",
+        "0.5 mango (diced)",
+        "4-5 cherry tomatoes (halved)",
+        "fresh coriander",
+        "lime (to serve)",
+        "avocado (optional)"
+      ],
+      "alternative_proteins": [
+        "add chicken thigh for a non-vegan version",
+        "halloumi instead of chickpeas"
+      ],
+      "twin_id": "sticky-cauliflower-wings"
+    },
+    {
+      "id": "kremet-fiskesuppe-rod-pesto-rotgronnsaker",
+      "name": "Creamy Fish Soup with Red Pesto and Root Vegetables",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/kremet-fiskesuppe-rod-pesto-rotgronnsaker.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "comfort",
+        "quick",
+        "hosting",
+        "girl-dinner"
+      ],
+      "protein": [
+        "200-250g cod fillet (or salmon, trout, pollock — cut into chunks)"
+      ],
+      "grains_and_carbs": [
+        "crusty bread (to serve)"
+      ],
+      "vegetables": [
+        "1 carrot (diced)",
+        "1 parsnip or celeriac (diced)",
+        "1 red pepper (diced)",
+        "1 potato (diced)"
+      ],
+      "alternative_proteins": [
+        "salmon",
+        "trout",
+        "pollock",
+        "sea bass"
+      ],
+      "twin_id": "fransk-fiskegryte-sei-blaskjell"
+    },
+    {
+      "id": "meksikansk-gryte-med-ris",
+      "name": "Mexican Rice Stew",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/meksikansk-gryte-med-ris.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "quick",
+        "comfort",
+        "one-pot",
+        "girl-dinner",
+        "budget"
+      ],
+      "protein": [
+        "200g lean beef mince (karbonadedeig)"
+      ],
+      "grains_and_carbs": [
+        "100g long grain rice (dry weight)"
+      ],
+      "vegetables": [
+        "0.5 red pepper (diced)",
+        "0.5 tin black beans (drained)",
+        "handful frozen sweetcorn",
+        "400g tinned chopped tomatoes"
+      ],
+      "alternative_proteins": [
+        "chicken mince",
+        "pork mince",
+        "turkey mince",
+        "plant-based mince"
+      ],
+      "twin_id": "chili-sin-carne-sotpotet"
+    },
+    {
+      "id": "koreansk-kjottgryte-wokede-gronnsaker",
+      "name": "Korean Beef Stir-Fry with Wok Vegetables",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/koreansk-kjottgryte-wokede-gronnsaker.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "asian-inspired",
+        "quick",
+        "comfort",
+        "girl-dinner",
+        "budget",
+        "spicy",
+        "freezer-friendly"
+      ],
+      "protein": [
+        "300g beef mince (karbonadedeig)"
+      ],
+      "grains_and_carbs": [
+        "rice (to serve)"
+      ],
+      "vegetables": [
+        "0.5 red pepper (sliced)",
+        "1 carrot (julienned)",
+        "handful broccoli florets",
+        "2 spring onions (sliced, to serve)",
+        "sesame seeds (to serve)"
+      ],
+      "alternative_proteins": [
+        "chicken mince",
+        "pork mince",
+        "lamb mince",
+        "turkey mince"
+      ],
+      "twin_id": "korean-chicken-mince-bowl"
+    },
+    {
+      "id": "tonkatzu-svineschnitzel-kalsalat",
+      "name": "Tonkatsu — Pork Schnitzel with Pickled Cabbage Salad and Chilli Mayo",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/tonkatzu-svineschnitzel-kalsalat.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "asian-inspired",
+        "comfort",
+        "hosting",
+        "girl-dinner"
+      ],
+      "protein": [
+        "350g pork loin fillet (ytrefilet), thinly sliced and lightly pounded"
+      ],
+      "grains_and_carbs": [
+        "panko breadcrumbs (for coating)",
+        "rice (to serve)"
+      ],
+      "vegetables": [
+        "150g white cabbage (finely shredded, for slaw)"
+      ],
+      "alternative_proteins": [
+        "chicken breast (flattened)",
+        "pork loin chops"
+      ],
+      "twin_id": "chicken-katsu-bowl"
+    },
+    {
+      "id": "chili-sin-carne-enkel",
+      "name": "Chili sin Carne (Simple Version with Rice)",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/chili-sin-carne-enkel.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "high-protein",
+        "quick",
+        "comfort",
+        "budget",
+        "freezer-friendly"
+      ],
+      "protein": [
+        "150g tinned kidney beans",
+        "150g tinned black beans"
+      ],
+      "grains_and_carbs": [
+        "rice (to serve)"
+      ],
+      "vegetables": [
+        "0.5 red onion (diced)",
+        "2 garlic cloves (minced)",
+        "1 carrot (sliced)",
+        "handful sweetcorn (tinned or frozen)",
+        "400g tinned chopped tomatoes"
+      ],
+      "alternative_proteins": [
+        "beef mince (makes it chili con carne)",
+        "chicken mince"
+      ],
+      "twin_id": "chili-sin-carne-sotpotet"
+    },
+    {
+      "id": "enkel-bouillabaisse-fiskesuppe-aioli",
+      "name": "Easy Bouillabaisse — French Fish Soup with Aioli",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/enkel-bouillabaisse-fiskesuppe-aioli.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "comfort",
+        "hosting",
+        "french",
+        "gluten-free"
+      ],
+      "protein": [
+        "300g white fish fillet (cod, pollock or similar, cut into chunks)"
+      ],
+      "grains_and_carbs": [
+        "crusty bread (to serve)"
+      ],
+      "vegetables": [
+        "1 yellow or white onion (finely diced)",
+        "2 garlic cloves (minced)",
+        "1 fennel bulb (sliced)",
+        "400g tinned chopped tomatoes",
+        "1 carrot (diced)"
+      ],
+      "alternative_proteins": [
+        "mussels or clams (add with the fish)",
+        "prawns",
+        "mixed seafood"
+      ],
+      "twin_id": "fransk-fiskegryte-sei-blaskjell"
+    },
+    {
+      "id": "kylling-satay-peanottsaus-mangosalat",
+      "name": "Chicken Satay with Peanut Sauce and Mango Salad",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/kylling-satay-peanottsaus-mangosalat.jpg",
+      "time": "30 min + 30 min marinating",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "asian-inspired",
+        "hosting",
+        "girl-dinner",
+        "summer"
+      ],
+      "protein": [
+        "400g chicken breast or thigh fillet (cut into strips or cubes for skewers)"
+      ],
+      "grains_and_carbs": [
+        "rice (to serve, optional)"
+      ],
+      "vegetables": [
+        "0.5-1 mango (diced)",
+        "0.5 cucumber (in strips or sliced)",
+        "2 spring onions (sliced)",
+        "fresh coriander or mint"
+      ],
+      "alternative_proteins": [
+        "pork tenderloin (strips)",
+        "prawns",
+        "tofu (pressed, cubed)"
+      ],
+      "twin_id": "asiatisk-kyllingsalat-mango-peanott"
+    },
+    {
+      "id": "kremet-potetsuppe-kjottboller-bacon",
+      "name": "Creamy Potato Soup with Sausage Meatballs and Bacon",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/kremet-potetsuppe-kjottboller-bacon.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "comfort",
+        "quick",
+        "girl-dinner",
+        "budget",
+        "hosting"
+      ],
+      "protein": [
+        "150g salsiccia or Italian raw sausage (formed into small balls)",
+        "75g bacon (cut into pieces)"
+      ],
+      "grains_and_carbs": [
+        "crusty bread (to serve)"
+      ],
+      "vegetables": [
+        "2 medium potatoes (diced)",
+        "1 handful fresh spinach",
+        "2 spring onions (sliced, to serve)"
+      ],
+      "alternative_proteins": [
+        "regular pork sausages (sliced)",
+        "chicken meatballs"
+      ],
+      "twin_id": "kremet-kyllingsuppe-makaroni"
+    },
+    {
+      "id": "pulled-chicken-tomatsalat-mais-paprikasalat",
+      "name": "Pulled Chicken with Tomato Salad and Corn and Pepper Salad",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/pulled-chicken-tomatsalat-mais-paprikasalat.jpg",
+      "time": "2 hours",
+      "servings": "4",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "comfort",
+        "hosting",
+        "meal-prep",
+        "freezer-friendly",
+        "spicy"
+      ],
+      "protein": [
+        "1 whole chicken (approx. 1.5kg)"
+      ],
+      "grains_and_carbs": [
+        "tortillas or flatbreads (to serve)"
+      ],
+      "vegetables": [
+        "200g cherry tomatoes (halved, for tomato salad)",
+        "handful fresh coriander (for tomato salad)",
+        "sweetcorn (tinned or fresh, for corn salad)",
+        "0.5 red pepper (diced, for corn salad)"
+      ],
+      "alternative_proteins": [
+        "chicken thighs only (faster — 1 hr)",
+        "pork shoulder (pulled pork method)"
+      ],
+      "twin_id": "spicy-pulled-pork-syltet-rodlok-chipotlemajones"
+    },
+    {
+      "id": "poke-bowl-laks-mango-edamame",
+      "name": "Colourful Poke Bowl with Salmon, Mango and Edamame",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/poke-bowl-laks-mango-edamame.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "quick",
+        "girl-dinner",
+        "hosting",
+        "summer",
+        "asian-inspired"
+      ],
+      "protein": [
+        "250-300g salmon fillet (diced into small cubes)"
+      ],
+      "grains_and_carbs": [
+        "200g sushi rice or other rice"
+      ],
+      "vegetables": [
+        "0.5 mango (diced or sliced)",
+        "0.5 cup edamame (cooked, shelled)",
+        "0.25 small red cabbage (finely shredded)",
+        "handful radishes (thinly sliced)",
+        "avocado (optional)",
+        "sesame seeds (to serve)"
+      ],
+      "alternative_proteins": [
+        "tuna (sashimi-grade)",
+        "cooked prawns",
+        "chicken breast (grilled)"
+      ],
+      "twin_id": "miso-salmon-rice-bowls"
+    },
+    {
+      "id": "kremet-tortellinisuppe-kjottboller",
+      "name": "Creamy Tortellini Soup with Sausage Meatballs",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/kremet-tortellinisuppe-kjottboller.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "autumn",
+        "winter"
+      ],
+      "tags": [
+        "comfort",
+        "quick",
+        "one-pot",
+        "girl-dinner",
+        "budget",
+        "hosting"
+      ],
+      "protein": [
+        "150g salsiccia (Italian pork sausage, formed into small balls)"
+      ],
+      "grains_and_carbs": [
+        "200g fresh tortellini (any filling)"
+      ],
+      "vegetables": [
+        "0.5 red onion (diced)",
+        "1 carrot (diced)",
+        "1 celery stalk (sliced)",
+        "handful fresh spinach"
+      ],
+      "alternative_proteins": [
+        "regular Italian meatballs",
+        "chicken sausage meatballs"
+      ],
+      "twin_id": "one-pot-pasta-kjottboller"
+    },
+    {
+      "id": "vegetargryte-sotpotet-blomkal",
+      "name": "Vegetable Stew with Sweet Potato, Cauliflower and Lentils",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/vegetargryte-sotpotet-blomkal.jpg",
+      "time": "45 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "high-protein",
+        "high-fibre",
+        "comfort",
+        "budget",
+        "meal-prep",
+        "freezer-friendly"
+      ],
+      "protein": [
+        "80g red lentils"
+      ],
+      "grains_and_carbs": [
+        "basmati rice or naan (to serve)"
+      ],
+      "vegetables": [
+        "0.5 onion (diced)",
+        "2 garlic cloves (minced)",
+        "250g sweet potato (cubed)",
+        "1 carrot (sliced)",
+        "0.5 head cauliflower (in florets)",
+        "400g tinned chopped tomatoes"
+      ],
+      "alternative_proteins": [
+        "add chicken thigh (diced)",
+        "add tinned chickpeas",
+        "add coconut yoghurt on top (vegan)"
+      ],
+      "twin_id": "peanottcurry-sotpotet-blomkal"
+    },
+    {
+      "id": "jambalaya-kylling-chorizo-reker",
+      "name": "Jambalaya with Chicken, Chorizo and Prawns",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/jambalaya-kylling-chorizo-reker.jpg",
+      "time": "45 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "comfort",
+        "hosting",
+        "one-pot",
+        "spicy",
+        "girl-dinner"
+      ],
+      "protein": [
+        "125-150g chicken thigh fillet (in pieces)",
+        "115-150g chorizo (sliced)",
+        "100g raw prawns (peeled)"
+      ],
+      "grains_and_carbs": [
+        "100g long grain rice (dry weight)"
+      ],
+      "vegetables": [
+        "0.5 red pepper (diced)",
+        "0.5 green pepper (diced)",
+        "0.5 celery stalk (sliced)",
+        "0.5 onion (diced)",
+        "400g tinned chopped tomatoes"
+      ],
+      "alternative_proteins": [
+        "andouille sausage instead of chorizo",
+        "crayfish instead of prawns",
+        "chicken thighs only"
+      ],
+      "twin_id": "meksikansk-gryte-med-ris"
+    },
+    {
+      "id": "lammekjottboller-couscoussalat-raita",
+      "name": "Lamb Meatballs with Couscous Salad and Raita",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/lammekjottboller-couscoussalat-raita.jpg",
+      "time": "30 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "hosting",
+        "comfort",
+        "quick",
+        "girl-dinner",
+        "moroccan-inspired"
+      ],
+      "protein": [
+        "200g lamb mince"
+      ],
+      "grains_and_carbs": [
+        "150g couscous (dry weight)",
+        "pitta bread (to serve)"
+      ],
+      "vegetables": [
+        "fresh salad leaves or vegetables of choice (e.g. cucumber, tomato, red onion)",
+        "fresh mint or coriander (for raita and to serve)"
+      ],
+      "alternative_proteins": [
+        "beef mince",
+        "pork mince",
+        "chicken mince"
+      ],
+      "twin_id": "myke-pannebrod-med-lammeboller"
+    },
+    {
+      "id": "spagetti-reker-tomat-chili",
+      "name": "Spaghetti with Prawns, Tomato and Chilli",
+      "source_account": "@trinesmatblogg",
+      "image": "images/recipes/spagetti-reker-tomat-chili.jpg",
+      "time": "20 min",
+      "servings": "2",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "season": [
+        "all"
+      ],
+      "tags": [
+        "quick",
+        "pasta",
+        "girl-dinner",
+        "budget",
+        "spicy",
+        "hosting",
+        "ten-minute-baddies"
+      ],
+      "protein": [
+        "200g prawns (peeled and cooked or raw)"
+      ],
+      "grains_and_carbs": [
+        "180g spaghetti"
+      ],
+      "vegetables": [
+        "400g tinned chopped tomatoes",
+        "2 spring onions or 1 shallot (finely sliced)"
+      ],
+      "alternative_proteins": [
+        "scallops",
+        "fish fillet (flaked through sauce)",
+        "crab meat"
+      ],
+      "twin_id": "shrimp-tacos-pineapple-salsa"
+    }
+  ],
+  "meal_plans": [
+    {
+      "id": "emsbalance-veggie-budget-week-1",
+      "name": "5 Veggie Dinners: Chickpeas, Halloumi, Paneer, Tofu & Sausage",
+      "source_account": "@emsbalance",
+      "source_url": "https://www.instagram.com/p/DPwdGESiqID/?img_index=1",
+      "image": "images/meal-plans/emsbalance-veggie-budget-week-1.jpg",
+      "season": "all",
+      "series": "Babe on a Budget — Episode 1",
+      "tags": [
+        "vegetarian",
+        "budget",
+        "meal-prep",
+        "leftovers-for-lunch",
+        "freezer-friendly"
+      ],
+      "total_shop_cost": "£35.79",
+      "recipe_ids": [
+        "creamy-red-pesto-sausage-pasta",
+        "chipotle-chickpeas-baked-sweet-potato",
+        "halloumi-black-bean-tray-bake-tacos",
+        "tofu-fried-rice",
+        "roasted-sweet-potato-paneer-curry"
+      ]
+    },
+    {
+      "id": "emsbalance-hearty-beans-bakes-week-2",
+      "name": "5 Hearty Veggie Dinners: Beans, Bakes & Comfort Food",
+      "source_account": "@emsbalance",
+      "source_url": "https://www.instagram.com/p/DQgX0L6CjZe/",
+      "image": "images/meal-plans/emsbalance-hearty-beans-bakes-week-2.jpg",
+      "season": "all",
+      "series": "Babe on a Budget — Episode 2",
+      "tags": [
+        "vegetarian",
+        "budget",
+        "comfort",
+        "meal-prep",
+        "leftovers-for-lunch",
+        "freezer-friendly"
+      ],
+      "total_shop_cost": "£35.96",
+      "recipe_ids": [
+        "cheesy-mushroom-sausage-pot-pie",
+        "marry-me-butterbean-potato-bowls",
+        "mixed-bean-chilli-halloumi-garlic-bread",
+        "spinach-ricotta-spaghetti-bake",
+        "gnocchi-bolognese-bake"
+      ]
+    },
+    {
+      "id": "emsbalance-festive-comfort-week-3",
+      "name": "5 Festive-Leaning Veggie Dinners: Sprouts, Stuffing, Halloumi & Tofu",
+      "source_account": "@emsbalance",
+      "source_url": "https://www.instagram.com/p/DRuFUB1ijaX/",
+      "image": "images/meal-plans/emsbalance-festive-comfort-week-3.jpg",
+      "season": "autumn-winter",
+      "series": "Babe on a Budget — Episode 3",
+      "tags": [
+        "vegetarian",
+        "budget",
+        "comfort",
+        "festive",
+        "meal-prep",
+        "leftovers-for-lunch",
+        "freezer-friendly"
+      ],
+      "total_shop_cost": "£35.80",
+      "recipe_ids": [
+        "veggie-festive-sarnies",
+        "one-pot-mushroom-lentil-lasagne",
+        "smoky-bbq-bean-halloumi-burritos",
+        "creamy-boursin-sausage-sprout-pasta",
+        "tofu-potato-chickpea-curry-naan"
+      ]
+    },
+    {
+      "id": "emsbalance-spicy-global-flavours-week-4",
+      "name": "5 Veggie Dinners: Harissa, Piri Piri, Teriyaki & Hot Honey",
+      "source_account": "@emsbalance",
+      "source_url": "https://www.instagram.com/p/DTIMZW3iuUr/",
+      "image": "images/meal-plans/emsbalance-spicy-global-flavours-week-4.jpg",
+      "season": [
+        "all"
+      ],
+      "series": "Babe on a Budget — Episode 4",
+      "tags": [
+        "vegetarian",
+        "budget",
+        "spicy",
+        "global-flavours",
+        "meal-prep",
+        "leftovers-for-lunch",
+        "girl-dinner"
+      ],
+      "total_shop_cost": "£35.80",
+      "recipe_ids": [
+        "creamy-sausage-broccoli-pasta",
+        "teriyaki-tofu-noodle-bowls",
+        "piri-piri-nandos-flatbreads",
+        "hot-honey-harissa-pasta",
+        "harissa-paneer-sweet-potato-tray-bake"
+      ]
+    },
+    {
+      "id": "emsbalance-tikka-shawarma-fajita-week-5",
+      "name": "5 Veggie Dinners: Tikka, Shawarma, Lasagne, Fajita & Tortellini",
+      "source_account": "@emsbalance",
+      "source_url": "https://www.instagram.com/p/DUQS6WsCvla/",
+      "image": "images/meal-plans/emsbalance-tikka-shawarma-fajita-week-5.jpg",
+      "season": [
+        "all"
+      ],
+      "series": "Babe on a Budget — Episode 5",
+      "tags": [
+        "vegetarian",
+        "budget",
+        "spicy",
+        "meal-prep",
+        "leftovers-for-lunch",
+        "girl-dinner",
+        "freezer-friendly"
+      ],
+      "total_shop_cost": "£33.97",
+      "recipe_ids": [
+        "paneer-chickpea-cauliflower-tikka-tray-bake",
+        "shredded-tofu-shawarma-kebabs",
+        "marry-me-butterbean-lasagne",
+        "spicy-fajita-tray-bake",
+        "creamy-tomato-tortellini"
+      ]
+    },
+    {
+      "id": "emsbalance-pesto-tacos-cottage-pie-week-6",
+      "name": "5 Veggie Dinners: Pesto Bake, Cornflake Tofu, Tacos, Chilli Mac & Cottage Pies",
+      "source_account": "@emsbalance",
+      "source_url": "https://www.instagram.com/p/DVQm4W8CntI/",
+      "substack_url": "https://emsbalance.substack.com/p/week-6-babe-on-a-budget",
+      "image": "images/meal-plans/emsbalance-pesto-tacos-cottage-pie-week-6.jpg",
+      "season": [
+        "all"
+      ],
+      "series": "Babe on a Budget — Episode 6",
+      "tags": [
+        "vegetarian",
+        "budget",
+        "comfort",
+        "meal-prep",
+        "leftovers-for-lunch",
+        "girl-dinner",
+        "freezer-friendly"
+      ],
+      "total_shop_cost": "£36.46",
+      "recipe_ids": [
+        "sausage-pesto-mozzarella-potato-bake",
+        "tofu-cornflake-crunch-ciabattas",
+        "cheesy-chilli-macaroni",
+        "hot-honey-halloumi-tacos-charred-corn",
+        "mini-cheesy-cottage-pies"
+      ]
+    },
+    {
+      "id": "emsbalance-spring-transition-week-7",
+      "name": "5 Veggie Dinners: Gnocchi, Crispy Rice Salad, Gochujang Pasta, Peri Peri Rice & Smashed Potato Bowls",
+      "source_account": "@emsbalance",
+      "source_url": "https://www.instagram.com/p/DWyZeTyKqPt/",
+      "substack_url": "https://emsbalance.substack.com/p/week-7-babe-on-a-budget",
+      "image": "images/meal-plans/emsbalance-spring-transition-week-7.jpg",
+      "season": [
+        "spring",
+        "all"
+      ],
+      "series": "Babe on a Budget — Episode 7",
+      "tags": [
+        "vegetarian",
+        "budget",
+        "spicy",
+        "meal-prep",
+        "leftovers-for-lunch",
+        "girl-dinner",
+        "freezer-friendly"
+      ],
+      "total_shop_cost": "£35.14",
+      "recipe_ids": [
+        "creamy-sausage-pea-gnocchi",
+        "crispy-baked-rice-chicken-salad",
+        "sausage-gochujang-pasta",
+        "peri-peri-tofu-rice-bake",
+        "smashed-potato-halloumi-bowls"
+      ]
+    },
+    {
+      "id": "emsbalance-summer-loaded-bowls-week-8",
+      "name": "5 Veggie Dinners: Hummus Plates, Meatball Bake, Tandoori Naans, Traybake & Asparagus Beans",
+      "source_account": "@emsbalance",
+      "substack_url": "https://emsbalance.substack.com/p/week-8-babe-on-a-budget",
+      "image": "images/meal-plans/emsbalance-summer-loaded-bowls-week-8.jpg",
+      "season": [
+        "spring",
+        "summer"
+      ],
+      "series": "Babe on a Budget — Episode 8",
+      "tags": [
+        "vegetarian",
+        "budget",
+        "meal-prep",
+        "leftovers-for-lunch",
+        "girl-dinner",
+        "spicy",
+        "summer"
+      ],
+      "total_shop_cost": "£33.59",
+      "recipe_ids": [
+        "hummus-plates-roasted-potatoes-tofu-crumb",
+        "arrabbiata-spaghetti-meatball-bake",
+        "tandoori-paneer-loaded-naans",
+        "smoky-sweet-potato-halloumi-black-bean-traybake",
+        "creamy-asparagus-butterbeans"
+      ]
+    }
+  ],
+  "hosting_menus": [
+    {
+      "id": "girls-night-mexican-feast",
+      "name": "Girls Night Mexican Feast",
+      "source_account": "@emsbalance",
+      "substack_url": "https://emsbalance.substack.com/p/ep-1-babe-on-a-budget-hosts",
+      "image": "images/hosting-menus/girls-night-mexican-feast.jpg",
+      "serves": "4",
+      "total_cost": "£25.96",
+      "occasion": "Girls night, casual dinner party, family style sharing",
+      "season": [
+        "all"
+      ],
+      "series": "Babe on a Budget Hosts — EP 1",
+      "tags": [
+        "vegetarian",
+        "hosting",
+        "mexican",
+        "sharing",
+        "budget",
+        "girl-dinner"
+      ],
+      "recipe_ids": [
+        "halloumi-black-bean-enchiladas",
+        "creamy-charred-corn",
+        "guacamole-and-chips"
+      ]
+    }
+  ]
+}

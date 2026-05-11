@@ -1,0 +1,71 @@
+{
+  "id": "tofu-fried-rice",
+  "name": "Tofu Fried Rice",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DPwdGESiqID/?img_index=1",
+  "image": "images/recipes/tofu-fried-rice.jpg",
+  "servings": "3",
+  "time": "30 min",
+  "meal_type": "dinner",
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "meal-prep",
+    "budget",
+    "asian-inspired"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 block super firm tofu (cubed)",
+      "2 eggs"
+    ],
+    "grains_and_carbs": [
+      "100g basmati rice (dry weight)"
+    ],
+    "vegetables": [
+      "5-6 spring onions",
+      "1 red bell pepper",
+      "150g mushrooms",
+      "120ml frozen peas"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp oil",
+      "2-3 tbsp sesame oil"
+    ],
+    "aromatics": [
+      "1 tsp minced chilli",
+      "1 tsp minced garlic"
+    ],
+    "pantry": [
+      "4 tbsp soy sauce",
+      "sesame seeds (to serve, optional)"
+    ]
+  },
+  "steps": [
+    "Cook rice as per packet instructions.",
+    "Dice all veggies. Pat tofu dry and cube.",
+    "Oil a hot pan, crack in eggs and scramble.",
+    "Add the white parts of spring onions, tofu, minced chilli and garlic. Cook for a few minutes, adding more oil if needed.",
+    "Add peppers and mushrooms and cook on high heat. Add peas.",
+    "Once all veg is cooked down, add cooked rice and a large glug of soy sauce and sesame oil.",
+    "Garnish with sesame seeds and the green tops of the spring onions."
+  ],
+  "bulk_up": "Extra veggies, extra eggs and extra rice — easy to make 4 portions.",
+  "bulk_down": "Slightly less rice and veggies.",
+  "storage": "Fridge up to 3 days. Reheat in microwave until piping hot.",
+  "notes": "Measure soy sauce and sesame oil generously — creator says 'measure with heart'.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "twin": {
+    "twin_id": "teriyaki-tofu-noodle-bowls",
+    "twin_reason": "Both are tofu-based Asian-inspired dishes using similar aromatics and sauces. If you have tofu to use up, either works — rice vs noodles is the main swap."
+  },
+  "alternative_proteins": [
+    "chicken breast (diced)",
+    "prawns",
+    "beef strips"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "emsbalance-spring-transition-week-7",
+  "name": "5 Veggie Dinners: Gnocchi, Crispy Rice Salad, Gochujang Pasta, Peri Peri Rice & Smashed Potato Bowls",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DWyZeTyKqPt/",
+  "substack_url": "https://emsbalance.substack.com/p/week-7-babe-on-a-budget",
+  "image": "images/meal-plans/emsbalance-spring-transition-week-7.jpg",
+  "season": ["spring", "all"],
+  "tags": ["vegetarian", "budget", "spicy", "meal-prep", "leftovers-for-lunch", "girl-dinner", "freezer-friendly"],
+  "total_shop_cost": "£35.14 (Sainsbury's, prices vary)",
+  "series": "Babe on a Budget — Episode 7",
+  "notes": "Creator describes this as a transitional week — comfort food meets fresher spring ingredients. Pickled red onions made in meal 2 carry over to meal 5 (smashed potato bowls). Leftover gnocchi from meal 1 can be air-fried crispy and used in meal 4. Gochujang paste features in both meals 2 and 3.",
+  "days": {
+    "monday": {
+      "dinner": "creamy-sausage-pea-gnocchi",
+      "lunch": "leftovers",
+      "note": "Save any leftover gnocchi — air fry crispy for meal 4"
+    },
+    "tuesday": {
+      "dinner": "crispy-baked-rice-chicken-salad",
+      "lunch": "leftovers",
+      "note": "Make pickled red onions here — they carry over to meal 5"
+    },
+    "wednesday": {
+      "dinner": "sausage-gochujang-pasta",
+      "lunch": "leftovers"
+    },
+    "thursday": {
+      "dinner": "peri-peri-tofu-rice-bake",
+      "lunch": "leftovers",
+      "note": "Crispy air-fried gnocchi from meal 1 works great as a topping or side"
+    },
+    "friday": {
+      "dinner": "smashed-potato-halloumi-bowls",
+      "lunch": "leftovers",
+      "note": "Uses pickled red onions from meal 2"
+    }
+  },
+  "breakfast_options": "emsbalance-budget-week-7-breakfast",
+  "store_cupboard_staples": [
+    "oil",
+    "chilli oil",
+    "minced garlic",
+    "garlic granules",
+    "chilli flakes",
+    "dried parsley",
+    "smoked paprika",
+    "salt & pepper",
+    "mixed herbs",
+    "veggie stock",
+    "honey",
+    "cocoa powder",
+    "dried mint",
+    "white wine vinegar (for pickling)",
+    "sugar (for pickling)"
+  ],
+  "shopping_list": {
+    "protein": [
+      "8 veggie sausages",
+      "2 crispy veggie chicken fillets",
+      "200g extra firm tofu",
+      "225g halloumi"
+    ],
+    "grains_and_carbs": [
+      "potato gnocchi",
+      "basmati rice",
+      "pasta"
+    ],
+    "vegetables": [
+      "3 red onions",
+      "1 red bell pepper",
+      "2 large potatoes",
+      "tenderstem broccoli",
+      "frozen peas",
+      "1 avocado",
+      "large cucumber",
+      "baby gem lettuce",
+      "fresh parsley",
+      "frozen sweetcorn (optional)"
+    ],
+    "dairy_and_fats": [
+      "crème fraîche",
+      "cheddar cheese",
+      "greek style yoghurt",
+      "milk of choice",
+      "spicy mayo or spicy ranch"
+    ],
+    "pantry": [
+      "gochujang paste",
+      "peri peri sauce",
+      "peri peri seasoning",
+      "soy sauce",
+      "dijon mustard",
+      "crispy fried onions",
+      "instant coffee",
+      "wheat biscuits (weetabix)",
+      "chilli jam (optional)"
+    ]
+  }
+}

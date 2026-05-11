@@ -1,0 +1,76 @@
+{
+  "id": "kremet-potetsuppe-kjottboller-bacon",
+  "name": "Creamy Potato Soup with Sausage Meatballs and Bacon",
+  "original_title": "Kremet potetsuppe med kjøttboller og bacon",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/kremet-potetsuppe-med-kjottboller-og-bacon/",
+  "image": "images/recipes/kremet-potetsuppe-kjottboller-bacon.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "hosting"
+  ],
+  "alternative_proteins": [
+    "regular pork sausages (sliced)",
+    "chicken meatballs"
+  ],
+  "ingredients": {
+    "protein": [
+      "150g salsiccia or Italian raw sausage (formed into small balls)",
+      "75g bacon (cut into pieces)"
+    ],
+    "grains_and_carbs": [
+      "crusty bread (to serve)"
+    ],
+    "vegetables": [
+      "2 medium potatoes (diced)",
+      "1 handful fresh spinach",
+      "2 spring onions (sliced, to serve)"
+    ],
+    "dairy_and_fats": [
+      "100ml cream",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "2 garlic cloves (minced)"
+    ],
+    "pantry": [
+      "500ml chicken stock",
+      "1 tsp dried oregano",
+      "0.5 tsp chilli flakes",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Fry bacon pieces until crispy. Remove and set aside.",
+    "Form salsiccia into small meatballs. Fry in the same pan until browned all over. Remove and set aside.",
+    "Add garlic, oregano and chilli flakes to the pan. Cook for 1 minute.",
+    "Add diced potatoes and chicken stock. Bring to a boil and simmer for 15 minutes until potatoes are tender.",
+    "Use a fork or potato masher to partially mash some of the potatoes to thicken the broth.",
+    "Stir in cream and add spinach — let it wilt.",
+    "Return meatballs to the soup. Season and serve topped with crispy bacon and sliced spring onion. Serve with crusty bread."
+  ],
+  "bulk_up": "Double all quantities for 4 portions.",
+  "bulk_down": null,
+  "storage": "Fridge 3 days. Add stock when reheating as potatoes absorb liquid.",
+  "notes": "Partially mashing some of the potatoes thickens the broth beautifully without needing flour or extra cream. Inspired by Italian wedding soup but heartier.",
+  "twin": {
+    "twin_id": "kremet-kyllingsuppe-makaroni",
+    "twin_reason": "Both are Trine's creamy, comforting Italian-style soups with a protein and starchy element — chicken and macaroni vs sausage meatballs and potatoes."
+  }
+}

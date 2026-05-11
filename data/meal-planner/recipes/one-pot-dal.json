@@ -1,0 +1,84 @@
+{
+  "id": "one-pot-dal",
+  "name": "One Pot Dal",
+  "source_account": "@fitgreenmind",
+  "source_url": "https://www.instagram.com/p/DFOIm9cCMmk/",
+  "image": "images/recipes/one-pot-dal.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "high-protein",
+    "high-fibre",
+    "one-pot",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "meal-prep",
+    "freezer-friendly"
+  ],
+  "scaling_note": "Original serves 3-4. Scaled to 2. Double easily for meal prep.",
+  "alternative_proteins": [
+    "add chicken thigh (diced, sauté before aromatics)",
+    "add tinned chickpeas",
+    "add coconut yoghurt on top (vegan protein boost)"
+  ],
+  "ingredients": {
+    "protein": [
+      "100g red lentils"
+    ],
+    "grains_and_carbs": [
+      "naan (to serve)"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "oil (for sautéing)",
+      "200ml coconut milk"
+    ],
+    "aromatics": [
+      "1 garlic clove (minced)",
+      "0.5 thumb-sized piece ginger (minced)",
+      "juice of 0.25 lime",
+      "fresh coriander (to serve)",
+      "lime wedge (to serve)"
+    ],
+    "pantry": [
+      "0.5 tsp cumin",
+      "0.5 tsp ground coriander",
+      "0.5 tsp curry powder",
+      "0.25 tsp paprika",
+      "chilli to taste",
+      "1 tbsp tomato paste",
+      "150ml water",
+      "salt to taste"
+    ]
+  },
+  "steps": [
+    "Sauté garlic and ginger in a little oil until fragrant.",
+    "Add cumin, ground coriander, curry powder, paprika and chilli. Stir and cook for 30 seconds.",
+    "Add tomato paste and red lentils. Stir briefly to coat.",
+    "Pour in coconut milk and water. Add salt to taste.",
+    "Mix well, cover and simmer over medium heat for 15–20 minutes until lentils are soft and the dal has thickened.",
+    "Stir through lime juice.",
+    "Serve with naan, fresh coriander and a lime wedge."
+  ],
+  "bulk_up": "Double to 200g lentils — freezes brilliantly. Make a big batch.",
+  "bulk_down": null,
+  "storage": "Fridge up to 4 days. Freezes very well. Reheat in microwave or pan with a splash of water.",
+  "notes": "One of the simplest high-protein vegan recipes in the dataset. Red lentils cook very quickly and don't need soaking. The dal will continue to thicken as it sits — add water when reheating. Serve with naan for scooping.",
+  "twin": {
+    "twin_id": "meatball-chickpea-curry",
+    "twin_reason": "Both are quick coconut-based one-pot dishes with warming spices. The dal is fully vegan and uses lentils; the curry uses meatballs and chickpeas. Great to alternate for variety."
+  }
+}

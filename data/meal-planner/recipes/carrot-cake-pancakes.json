@@ -1,0 +1,70 @@
+{
+  "id": "carrot-cake-pancakes",
+  "name": "Carrot Cake Pancakes",
+  "source_account": "@helenhtaylor",
+  "source_url": "https://www.instagram.com/p/DQycvc9iCO0/",
+  "image": "images/recipes/carrot-cake-pancakes.jpg",
+  "servings": "1",
+  "time": "15 min",
+  "meal_type": [
+    "breakfast",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "breakfast",
+    "hosting",
+    "ten-minute-baddies"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 egg"
+    ],
+    "grains_and_carbs": [
+      "3 heaped tbsp plain flour"
+    ],
+    "vegetables": [
+      "1 medium carrot (peeled and grated)"
+    ],
+    "dairy_and_fats": [
+      "2 heaped tbsp cottage cheese or whipped soft cheese",
+      "knob of butter (for frying)",
+      "greek yoghurt (to serve)"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "1 tbsp honey",
+      "0.5 tsp cinnamon",
+      "1 tsp baking powder",
+      "handful sultanas (optional)",
+      "chopped walnuts (to serve)",
+      "honey or maple syrup (to serve)"
+    ]
+  },
+  "steps": [
+    "Combine grated carrot, cottage cheese, honey, cinnamon, egg, flour and baking powder in a bowl. Mix thoroughly.",
+    "Melt butter in a frying pan over medium heat.",
+    "Spoon about 2 tbsp of batter per pancake onto the pan in circular rounds, roughly 8cm across.",
+    "Optional: press a few sultanas onto each pancake before flipping.",
+    "After a few minutes, check if golden brown underneath and flip carefully.",
+    "Cook for another couple of minutes then remove from pan.",
+    "Repeat with remaining batter — makes about 4 pancakes.",
+    "Serve in a stack with greek yoghurt, chopped walnuts, a dash of cinnamon and a drizzle of honey or maple syrup."
+  ],
+  "bulk_up": "Double the batter for 2 people — add a second carrot and extra cheese.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh. Can be made ahead and reheated in a pan.",
+  "notes": "Creator made these for their grandpa. Cottage cheese or whipped soft cheese both work — the cheese adds moisture and protein. Don't make them too large or they won't cook through evenly. The sultanas are optional but add a nice burst of sweetness.",
+  "twin": {
+    "twin_id": "emsbalance-budget-week-4-breakfast",
+    "twin_reason": "Both are savoury-leaning baked egg breakfast options that cook in a mould or pan — egg cups vs carrot pancakes. Both work as a meal-prep-friendly breakfast stack."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "emsbalance-budget-week-7-breakfast",
+  "name": "Tiramisu Style Weetabix Cheesecake",
+  "source_account": "@emsbalance",
+  "source_url": "https://emsbalance.substack.com/p/week-7-babe-on-a-budget",
+  "image": "images/recipes/emsbalance-budget-week-7-breakfast.jpg",
+  "servings": "1",
+  "time": "5 min + overnight",
+  "meal_type": [
+    "breakfast"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "no-cook",
+    "high-protein",
+    "meal-prep",
+    "budget"
+  ],
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [
+      "2-3 weetabix"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "3-4 tbsp yoghurt (skyr for higher protein)",
+      "2 tbsp milk"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "1 tsp instant coffee (mixed with a little boiling water, or 1 shot espresso)",
+      "1 tbsp honey",
+      "dusting of cocoa powder"
+    ]
+  },
+  "steps": [
+    "Add weetabix to a lidded container. Cover with milk and dissolved coffee. Leave to soak for a couple of minutes.",
+    "Press the soaked weetabix down once mushy to form a firm base.",
+    "Mix yoghurt with honey until combined.",
+    "Spoon over the weetabix base.",
+    "Finish with a dusting of cocoa powder.",
+    "Refrigerate overnight or for at least a few hours."
+  ],
+  "bulk_up": null,
+  "bulk_down": "Use 2 weetabix instead of 3.",
+  "storage": "Fridge in a lidded container. Best the next morning.",
+  "notes": "If using thick yoghurt like skyr, mix with a little milk first to loosen. Adjust honey to taste — creator uses 1 tbsp. A spiritual cousin to the lemon weetabix cheesecake from week 2 — coffee and cocoa vs lemon curd.",
+  "twin": {
+    "twin_id": "emsbalance-budget-week-2-breakfast",
+    "twin_reason": "Both are overnight weetabix cheesecakes — same base method, completely different flavour. Lemon curd version is bright and citrusy; this one is rich and coffee-forward like a tiramisu."
+  }
+}

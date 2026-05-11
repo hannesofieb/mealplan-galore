@@ -1,0 +1,82 @@
+{
+  "id": "marinated-chickpeas-broccoli-tzatziki",
+  "name": "Marinated Chickpeas, Tenderstem Broccoli & Tzatziki",
+  "source_account": "@alfiecooks",
+  "publication": "The Veg Table",
+  "source_url": "https://alfiecooks.substack.com/p/marinated-chickpeas-tenderstem-broccoli",
+  "image": "images/recipes/marinated-chickpeas-broccoli-tzatziki.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan-adaptable",
+    "high-protein",
+    "gluten-free",
+    "quick",
+    "girl-dinner",
+    "hosting",
+    "budget"
+  ],
+  "alternative_proteins": [
+    "grilled halloumi on top",
+    "grilled chicken breast (sliced)",
+    "add a soft-boiled egg"
+  ],
+  "ingredients": {
+    "protein": [
+      "570g jar chickpeas (drained, reserve 1-2 tbsp of liquid)"
+    ],
+    "grains_and_carbs": [
+      "toasted sourdough or flatbread (to serve)"
+    ],
+    "vegetables": [
+      "200g tenderstem or purple sprouting broccoli",
+      "0.5 cucumber (for tzatziki)"
+    ],
+    "dairy_and_fats": [
+      "250g greek-style yoghurt (dairy-free works too)",
+      "2-3 tbsp extra virgin olive oil (for chickpeas)",
+      "2 tbsp olive oil (for broccoli)"
+    ],
+    "aromatics": [
+      "1 small red onion (finely diced)",
+      "1 garlic clove (minced, for chickpeas)",
+      "1 garlic clove (minced, for tzatziki)",
+      "0.5 red chilli (finely chopped, optional)",
+      "juice of 0.5 lemon + zest (for chickpeas)",
+      "juice of 0.5 lemon (for tzatziki)",
+      "large handful fresh parsley (finely chopped)",
+      "large handful fresh mint or dill (for tzatziki)"
+    ],
+    "pantry": [
+      "1 tbsp smoked paprika (for broccoli)",
+      "1 tbsp dried oregano (for broccoli)",
+      "1 tbsp garlic powder (for broccoli)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Marinate chickpeas: combine drained chickpeas with finely diced red onion, minced garlic, chilli (optional), lemon juice, lemon zest, chopped parsley, olive oil and 1–2 tbsp of the chickpea liquid. Season with salt and pepper. Set aside — the longer they sit, the better.",
+    "Roast broccoli: preheat oven to 180°C fan (or use air fryer). Cut into even pieces, toss with salt, pepper, paprika, oregano, garlic powder and olive oil. Spread on a baking tray and roast for about 10 minutes until tender and slightly charred.",
+    "Make tzatziki: grate cucumber into a clean cloth and squeeze out as much moisture as possible. Combine in a bowl with yoghurt, minced garlic, chopped mint or dill, lemon juice and salt. Season to taste.",
+    "To serve: spread tzatziki on the base of plates. Add roasted broccoli on top, then pile on plenty of marinated chickpeas. Finish with a good drizzle of extra virgin olive oil.",
+    "Serve with toasted sourdough or flatbread."
+  ],
+  "bulk_up": "Use 2 jars of chickpeas — serves 4 as a main or 6 as a side. Great for hosting.",
+  "bulk_down": null,
+  "storage": "Marinated chickpeas keep in fridge 3 days and taste better over time. Store all elements separately.",
+  "notes": "From Alfie Steiner's 'The Veg Table' Substack. The chickpeas are best marinated for at least 30 minutes. Jar chickpeas are noticeably better than tinned here — look for Bold Bean Co or similar. The chickpea liquid (aquafaba) adds silkiness to the marinade. Works as a light main, a side or a spread for flatbreads.",
+  "twin": {
+    "twin_id": "hot-honey-halloumi-chickpea-salad",
+    "twin_reason": "Both are fresh chickpea salad dishes with a lemony herb dressing served alongside a creamy yoghurt element. Hot honey vs marinated herbs — same fresh, high-protein format."
+  }
+}

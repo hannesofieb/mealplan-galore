@@ -1,0 +1,51 @@
+{
+  "id": "emsbalance-budget-week-3-breakfast",
+  "name": "Hazelnut Crème Pastries",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DQyj8SsCd3a/?img_index=15",
+  "image": "images/recipes/emsbalance-budget-week-3-breakfast.jpg",
+  "servings": "makes a tray",
+  "time": "20 min",
+  "meal_type": "breakfast",
+  "leftover_lunch": false,
+  "season": [
+    "winter",
+    "all"
+  ],
+  "tags": [
+    "vegetarian",
+    "bake",
+    "sweet",
+    "budget",
+    "entertaining"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 egg (for egg wash)"
+    ],
+    "grains_and_carbs": [
+      "1 roll puff pastry (320g)"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [],
+    "aromatics": [],
+    "pantry": [
+      "3 tbsp hazelnut crème",
+      "icing sugar (optional, to dust)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 180°C.",
+    "Roll out puff pastry and cut down the middle.",
+    "Generously smother one half with hazelnut crème.",
+    "Place the other half on top and cut into desired shapes — twist up any scraps.",
+    "Lay onto a baking tray and egg wash.",
+    "Bake for 15 minutes.",
+    "Optional: dust with icing sugar to serve."
+  ],
+  "bulk_up": null,
+  "bulk_down": null,
+  "storage": "Best eaten fresh and warm.",
+  "notes": "Pastry scraps can be twisted into twists and baked alongside the shapes — no waste. Cut into stars, rectangles or any shape you like.",
+  "season_note": "Available year-round — season tags are suggestions only"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "chicken-katsu-bowl",
+  "name": "Chicken Katsu Bowl",
+  "source_account": "@laurastevenss",
+  "source_url": "https://www.instagram.com/p/DF1wnAXTX6a/",
+  "image": "images/recipes/chicken-katsu-bowl.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "asian-inspired",
+    "comfort",
+    "girl-dinner",
+    "hosting",
+    "air-fryer"
+  ],
+  "alternative_proteins": [
+    "tofu (pressed, panko-coated)",
+    "pork tenderloin (thin slices)",
+    "salmon (panko-coated)"
+  ],
+  "ingredients": {
+    "protein": [
+      "2 chicken breasts"
+    ],
+    "grains_and_carbs": [
+      "rice (to serve)",
+      "panko breadcrumbs (for coating)"
+    ],
+    "vegetables": [
+      "0.5 cup edamame (cooked)",
+      "0.5 cup purple cabbage (shredded)",
+      "0.5 cucumber (sliced)",
+      "fried shallots (to serve)"
+    ],
+    "dairy_and_fats": [
+      "kewpie mayo (for sauce)",
+      "chilli oil (for marinade)"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "2 tbsp tamari or soy sauce (for marinade)",
+      "1 tbsp sesame oil (for marinade)",
+      "1 tbsp oyster sauce (for marinade)",
+      "1 tbsp honey (for marinade)",
+      "sriracha (for sauce)",
+      "water (to loosen sauce)",
+      "black sesame seeds (to serve)"
+    ]
+  },
+  "steps": [
+    "Mix tamari, sesame oil, chilli oil, oyster sauce and honey together. Add chicken and marinate for 15–30 minutes.",
+    "Remove chicken from marinade and coat in panko breadcrumbs.",
+    "Air fry at 200°C for approximately 25 minutes, adjusting based on your air fryer.",
+    "Mix kewpie mayo with a little sriracha and water to make the sauce.",
+    "Cook rice as per packet instructions.",
+    "Slice chicken once cooked.",
+    "Serve over rice with edamame, purple cabbage, cucumber, fried shallots and black sesame seeds. Drizzle with sriracha mayo."
+  ],
+  "bulk_up": "Use 4 chicken breasts for 4 portions — scales easily.",
+  "bulk_down": "1 chicken breast for 1 portion.",
+  "storage": "Store components separately. Re-crisp panko chicken in air fryer before serving.",
+  "notes": "The marinade is the key — the tamari and oyster sauce combination gives a deep umami flavour before the panko goes on. Kewpie mayo is markedly different from regular mayo — strongly recommended. Air fryer timing varies — check at 20 minutes. Great meal prep dish — components all keep well separately.",
+  "twin": {
+    "twin_id": "danish-sticky-sesame-chicken",
+    "twin_reason": "Both are crispy coated chicken dishes served over rice with Asian-inspired glazes and sauces. Katsu uses panko and a tamari marinade; the Danish version uses a flour-egg coating with a honey soy glaze."
+  }
+}

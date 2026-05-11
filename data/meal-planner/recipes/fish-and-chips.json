@@ -1,0 +1,65 @@
+{
+  "id": "fish-and-chips",
+  "name": "Fish and Chips",
+  "original_title": "Fish and chips",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/kos/fish-and-chips/",
+  "image": "images/recipes/fish-and-chips.jpg",
+  "servings": "2",
+  "time": "40 min",
+  "meal_type": [
+    "dinner"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "hosting",
+    "girl-dinner"
+  ],
+  "shortcut_note": "Frozen battered fish (oven-cooked) is a perfectly good shortcut — skip the batter and just make the chips and tartare sauce.",
+  "alternative_proteins": [
+    "frozen battered fish fillets (oven-cooked)",
+    "battered halloumi (vegetarian version)"
+  ],
+  "ingredients": {
+    "protein": [
+      "2 white fish fillets (cod, haddock or pollock)"
+    ],
+    "grains_and_carbs": [
+      "400g potatoes (cut into thick chips)",
+      "100g plain flour (for batter)"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "150ml cold sparkling water or beer (for batter)",
+      "oil for frying or oven-roasting chips"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "1 tsp baking powder",
+      "salt & pepper",
+      "malt vinegar (to serve)",
+      "tartare sauce (to serve)",
+      "ketchup (to serve)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 220°C. Toss chips in oil and season with salt. Spread on a baking tray and roast for 30–35 minutes until golden and crispy.",
+    "Make batter: mix flour, baking powder and salt. Whisk in cold sparkling water until just combined (lumps are fine).",
+    "Dip fish fillets in batter and fry in hot oil for 4–5 minutes per side until golden and crispy.",
+    "Drain on paper towels. Serve with chips, tartare sauce, malt vinegar and ketchup."
+  ],
+  "bulk_up": null,
+  "bulk_down": null,
+  "storage": "Best eaten immediately — batter goes soggy.",
+  "notes": "Classic British comfort food on Matprat. Oven-roasting the chips rather than frying is much easier and nearly as good. Frozen battered fish cooked in the oven is a completely valid shortcut that saves time and washing up — just make the chips and sauce.",
+  "twin": {
+    "twin_id": "fiskepinner-wrap",
+    "twin_reason": "Both are battered/breaded fish dishes — fish and chips is the classic sit-down version; fish finger wraps are the quick Friday-night wrap version. Great to do one full cook and one easy shortcut."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "spagetti-reker-tomat-chili",
+  "name": "Spaghetti with Prawns, Tomato and Chilli",
+  "original_title": "Spagetti med reker, tomat og chili",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/spagetti-med-reker-tomat-og-chili/",
+  "image": "images/recipes/spagetti-reker-tomat-chili.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "quick",
+    "pasta",
+    "girl-dinner",
+    "budget",
+    "spicy",
+    "hosting",
+    "ten-minute-baddies"
+  ],
+  "alternative_proteins": [
+    "scallops",
+    "fish fillet (flaked through sauce)",
+    "crab meat"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g prawns (peeled and cooked or raw)"
+    ],
+    "grains_and_carbs": [
+      "180g spaghetti"
+    ],
+    "vegetables": [
+      "400g tinned chopped tomatoes",
+      "2 spring onions or 1 shallot (finely sliced)"
+    ],
+    "dairy_and_fats": [
+      "2 tbsp extra virgin olive oil (plus extra to finish)",
+      "parmesan (optional, to serve)"
+    ],
+    "aromatics": [
+      "3 garlic cloves (minced)",
+      "0.5-1 red chilli (finely chopped)",
+      "zest of 0.5 lemon",
+      "fresh parsley (to serve)"
+    ],
+    "pantry": [
+      "salt & pepper",
+      "pasta water (reserved)"
+    ]
+  },
+  "steps": [
+    "Cook spaghetti in well-salted water. Reserve pasta water. Drain.",
+    "Heat olive oil in a large pan. Fry garlic and chilli for 1-2 minutes until fragrant.",
+    "Add chopped tomatoes. Simmer for 8-10 minutes until slightly reduced.",
+    "If using raw prawns: add to sauce and cook for 3-4 minutes until pink. If using cooked prawns: add for the final 1-2 minutes just to heat through.",
+    "Add cooked spaghetti and a splash of pasta water. Toss well.",
+    "Stir through lemon zest and fresh parsley. Season generously.",
+    "Serve with a drizzle of good olive oil."
+  ],
+  "bulk_up": "Double all quantities for 4 portions — an impressive quick hosting pasta.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh — prawns don't reheat well.",
+  "notes": "Trine recommends shelling the prawns yourself for the best flavour — the shells add sweetness to the sauce if you briefly fry them first. Lemon zest and fresh parsley at the end brighten the whole dish.",
+  "twin": {
+    "twin_id": "shrimp-tacos-pineapple-salsa",
+    "twin_reason": "Both are quick prawn/shrimp dishes with bold flavouring — spaghetti with chilli tomato vs tacos with pineapple salsa. Same 20-minute energy, very different format."
+  }
+}

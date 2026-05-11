@@ -1,0 +1,102 @@
+{
+  "id": "emsbalance-tikka-shawarma-fajita-week-5",
+  "name": "5 Veggie Dinners: Tikka, Shawarma, Lasagne, Fajita & Tortellini",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DUQS6WsCvla/",
+  "image": "images/meal-plans/emsbalance-tikka-shawarma-fajita-week-5.jpg",
+  "season": ["all"],
+  "tags": ["vegetarian", "budget", "spicy", "meal-prep", "leftovers-for-lunch", "girl-dinner", "freezer-friendly"],
+  "total_shop_cost": "£33.97 (Sainsbury's, prices vary)",
+  "series": "Babe on a Budget — Episode 5",
+  "notes": "Meals 2 and 4 are intentionally linked — leftover homemade wraps from the shawarma kebabs become nachos for the fajita tray bake. Meal 5 (tortellini) is the fastest meal in the week at 10 minutes. Creator recommends spending the £1 saved on shop-bought wraps to skip the homemade step.",
+  "days": {
+    "monday": {
+      "dinner": "paneer-chickpea-cauliflower-tikka-tray-bake",
+      "lunch": "leftovers"
+    },
+    "tuesday": {
+      "dinner": "shredded-tofu-shawarma-kebabs",
+      "lunch": "leftovers",
+      "note": "Save leftover wraps for meal 4 nachos"
+    },
+    "wednesday": {
+      "dinner": "marry-me-butterbean-lasagne",
+      "lunch": "leftovers"
+    },
+    "thursday": {
+      "dinner": "spicy-fajita-tray-bake",
+      "lunch": "leftovers",
+      "note": "Uses leftover wraps from Tuesday as nachos"
+    },
+    "friday": {
+      "dinner": "creamy-tomato-tortellini",
+      "lunch": "leftovers"
+    }
+  },
+  "breakfast_options": "emsbalance-budget-week-5-breakfast",
+  "store_cupboard_staples": [
+    "oil",
+    "minced garlic",
+    "minced ginger",
+    "chilli flakes",
+    "dried parsley",
+    "plain flour",
+    "smoked paprika",
+    "onion powder",
+    "salt & pepper",
+    "mixed herbs",
+    "lemon juice",
+    "dried mint",
+    "cayenne pepper",
+    "veggie stock cube",
+    "lasagne sheets",
+    "ground cumin",
+    "honey",
+    "BBQ sauce",
+    "hot sauce (optional)"
+  ],
+  "shopping_list": {
+    "protein": [
+      "200g paneer",
+      "200g extra firm tofu",
+      "300g tomato & mozzarella tortellini",
+      "400g tin chickpeas",
+      "400g tin butter beans"
+    ],
+    "grains_and_carbs": [
+      "2kg white potatoes",
+      "250g microwave rice",
+      "2x garlic baguettes",
+      "150g plain flour (for wraps)"
+    ],
+    "vegetables": [
+      "1 cauliflower",
+      "3x red onions",
+      "2x bell peppers",
+      "250g flat top mushrooms",
+      "120g baby leaf spinach",
+      "little gem lettuce",
+      "small cucumber",
+      "1 avocado",
+      "fresh basil"
+    ],
+    "dairy_and_fats": [
+      "1kg greek style natural yoghurt",
+      "300ml crème fraîche",
+      "220g mature cheddar"
+    ],
+    "pantry": [
+      "tikka paste pots (2-3 tbsp needed)",
+      "400ml coconut milk",
+      "400g tin chopped tomatoes",
+      "100g sun-dried tomatoes",
+      "tomato purée",
+      "mango chutney",
+      "56g shawarma seasoning",
+      "150g chia seeds",
+      "150g raspberries",
+      "100g dark chocolate",
+      "2 tsp honey"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "creamy-roasted-tomato-basil-orzo",
+  "name": "Creamy Roasted Tomato & Fresh Basil Orzo",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DWCPDKDKhd0/",
+  "image": "images/recipes/creamy-roasted-tomato-basil-orzo.jpg",
+  "servings": "2-3",
+  "time": "45 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "pasta",
+    "comfort",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "spring",
+    "summer"
+  ],
+  "alternative_proteins": [
+    "chicken breast (shredded)",
+    "bacon lardons",
+    "prawns",
+    "beef mince",
+    "chicken mince"
+  ],
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [
+      "200g orzo"
+    ],
+    "vegetables": [
+      "400g baby plum tomatoes"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp crème fraîche",
+      "handful mature cheddar (grated)",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "handful fresh basil (shredded)",
+      "1 tsp dried basil",
+      "1 tsp dried parsley"
+    ],
+    "pantry": [
+      "1 tsp chilli flakes",
+      "2 tsp Italian seasoning",
+      "1 tsp brown sugar",
+      "1 tbsp balsamic vinegar",
+      "2 tbsp green pesto",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 190°C.",
+    "Place tomatoes in a baking dish. Drizzle with olive oil and season with chilli flakes, Italian seasoning, dried parsley, dried basil, minced garlic, salt and pepper.",
+    "Roast for 30–40 minutes — the longer the better.",
+    "Cook orzo as per packet instructions. Drain and set aside.",
+    "Remove tomatoes from the oven and crush with the back of a fork.",
+    "Stir through crème fraîche, shredded fresh basil and balsamic vinegar. Mix well.",
+    "Add cooked orzo and combine.",
+    "Top with grated cheddar and green pesto. Finish with black pepper."
+  ],
+  "bulk_up": "More orzo and more tomatoes.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Reheat in microwave.",
+  "notes": "The longer the tomatoes roast the more intensely flavoured the sauce — don't rush it. Brown sugar helps caramelise and balance the acidity. Green pesto on top rather than stirred through keeps it bright and fresh. A great use-up-before-it-goes-off recipe.",
+  "twin": {
+    "twin_id": "spinach-ricotta-spaghetti-bake",
+    "twin_reason": "Both are oven-roasted tomato pasta dishes with a creamy element and cheese topping. Orzo vs spaghetti, and this one is lighter and more summery with the pesto finish."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "spicy-fajita-tray-bake",
+  "name": "Spicy Fajita Tray Bake",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DUYCBxXinBw/",
+  "image": "images/recipes/spicy-fajita-tray-bake.jpg",
+  "servings": "3",
+  "time": "35 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "summer",
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "gluten-free",
+    "tray-bake",
+    "spicy",
+    "meal-prep",
+    "budget",
+    "girl-dinner"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g chickpeas (drained)"
+    ],
+    "grains_and_carbs": [
+      "4-5 white potatoes (diced)",
+      "leftover wraps from meal 2 (made into nachos)"
+    ],
+    "vegetables": [
+      "1 red onion (sliced)",
+      "2 bell peppers (sliced)",
+      "2-4 flat top mushrooms (sliced)",
+      "1 avocado (fresh, to serve)"
+    ],
+    "dairy_and_fats": [
+      "2 tbsp crème fraîche",
+      "handful mature cheddar (grated)",
+      "olive oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "1 tsp lemon juice",
+      "1 tsp dried parsley"
+    ],
+    "pantry": [
+      "200g chopped tomatoes",
+      "1 tsp tomato purée",
+      "1 tsp BBQ sauce",
+      "2 tsp smoked paprika",
+      "1 tsp chilli powder",
+      "1 tsp onion granules",
+      "1 tsp ground cumin",
+      "1 tsp cayenne pepper",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "Dice potatoes, drizzle with olive oil and season with smoked paprika, chilli powder, onion granules, ground cumin, minced garlic, salt and pepper.",
+    "Roast for 15 minutes.",
+    "Slice all veggies. Remove potatoes from oven and add veggies and chickpeas.",
+    "Mix chopped tomatoes with tomato purée, BBQ sauce, smoked paprika and dried parsley. Pour into the dish and mix well.",
+    "Return to oven for another 15 minutes.",
+    "Meanwhile, cut leftover wraps into triangles, spray with olive oil, sprinkle with salt and air fry for 5 minutes to make nachos.",
+    "Once potatoes are cooked, top with grated cheddar and return to the oven for 3–5 minutes.",
+    "Stir lemon juice and dried parsley into crème fraîche.",
+    "Serve everything together with fresh avocado and the crème fraîche. Scoop with nachos."
+  ],
+  "bulk_up": "Extra potatoes.",
+  "bulk_down": null,
+  "storage": "Fridge in an airtight container — leave off the crème fraîche and avocado. Reheat until piping hot.",
+  "notes": "Uses leftover wraps from meal 2 (shredded tofu shawarma kebabs) as nachos — a deliberate zero-waste link between the two recipes. Add avocado and crème fraîche fresh when serving, not when storing.",
+  "twin": {
+    "twin_id": "shredded-tofu-shawarma-kebabs",
+    "twin_reason": "Meals 2 and 4 from the same week — leftover wraps from the shawarma kebabs become nachos for this tray bake. Make them back to back for zero waste."
+  },
+  "alternative_proteins": [
+    "chicken thigh",
+    "beef mince",
+    "pulled pork",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

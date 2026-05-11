@@ -1,0 +1,72 @@
+{
+  "id": "creamy-sausage-gnocchi-faithsfresh",
+  "name": "Creamy Sausage Gnocchi",
+  "source_account": "@faithsfresh",
+  "source_url": "https://www.instagram.com/p/C9gPO18Sue6/",
+  "image": "images/recipes/creamy-sausage-gnocchi-faithsfresh.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "one-pot"
+  ],
+  "alternative_proteins": [
+    "pork sausages (remove skin, crumble)",
+    "chicken sausages",
+    "beef mince",
+    "chorizo (crumbled)"
+  ],
+  "ingredients": {
+    "protein": [
+      "3-4 sausages (any — plant-based or regular, skins removed, crumbled)"
+    ],
+    "grains_and_carbs": [
+      "300g potato gnocchi"
+    ],
+    "vegetables": [
+      "large handful fresh spinach",
+      "handful fresh basil"
+    ],
+    "dairy_and_fats": [
+      "240ml double cream or coconut cream",
+      "60g parmesan or vegan parmesan (grated)",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "0.5 onion (diced)",
+      "2 garlic cloves (minced)"
+    ],
+    "pantry": [
+      "400g tin crushed tomatoes",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Heat olive oil in a pan. Add diced onion and cook until softened.",
+    "Add crumbled sausage meat and minced garlic. Cook until sausage is browned.",
+    "Pour in crushed tomatoes and cream. Stir to combine. Bring to medium-high heat.",
+    "Once boiling, add gnocchi. Cover with a lid and cook on medium-low for 5 minutes, stirring occasionally, until gnocchi is cooked through.",
+    "Add grated parmesan, fresh spinach and basil. Stir until spinach wilts and cheese melts.",
+    "Season generously with salt and pepper. Serve immediately."
+  ],
+  "bulk_up": "More sausage and more gnocchi — sauce scales easily.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Gnocchi can absorb sauce — add a splash of water when reheating.",
+  "notes": "The gnocchi cooks directly in the sauce — no separate boiling needed. Coconut cream makes this dairy-free without losing any richness. Very similar to the BOAB creamy sausage pea gnocchi but with a tomato-cream base and no oven step.",
+  "twin": {
+    "twin_id": "creamy-sausage-pea-gnocchi",
+    "twin_reason": "Both are creamy sausage gnocchi dishes cooked in a single pan. The BOAB version uses crème fraîche and peas and goes under the grill; this uses tomato cream and spinach and stays on the hob. Same comfort format, different sauce."
+  }
+}

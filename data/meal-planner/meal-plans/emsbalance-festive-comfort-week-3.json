@@ -1,0 +1,104 @@
+{
+  "id": "emsbalance-festive-comfort-week-3",
+  "name": "5 Festive-Leaning Veggie Dinners: Sprouts, Stuffing, Halloumi & Tofu",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DRuFUB1ijaX/",
+  "image": "images/meal-plans/emsbalance-festive-comfort-week-3.jpg",
+  "season": "autumn-winter",
+  "tags": ["vegetarian", "budget", "comfort", "festive", "meal-prep", "leftovers-for-lunch", "freezer-friendly"],
+  "total_shop_cost": "£35.80 (Sainsbury's, prices vary)",
+  "series": "Babe on a Budget — Episode 3",
+  "notes": "Strongest festive feel of the three weeks so far — sprouts, cranberry, stuffing and boursin make several appearances. The curry (meal 5) works year-round. Creator notes mango chutney is a leftover from week 1.",
+  "days": {
+    "monday": {
+      "dinner": "veggie-festive-sarnies",
+      "lunch": "leftovers"
+    },
+    "tuesday": {
+      "dinner": "one-pot-mushroom-lentil-lasagne",
+      "lunch": "leftovers"
+    },
+    "wednesday": {
+      "dinner": "smoky-bbq-bean-halloumi-burritos",
+      "lunch": "leftovers"
+    },
+    "thursday": {
+      "dinner": "creamy-boursin-sausage-sprout-pasta",
+      "lunch": "leftovers"
+    },
+    "friday": {
+      "dinner": "tofu-potato-chickpea-curry-naan",
+      "lunch": "leftovers",
+      "note": "Uses mango chutney leftover from week 1 if running these weeks consecutively"
+    }
+  },
+  "breakfast_options": "emsbalance-budget-week-3-breakfast",
+  "store_cupboard_staples": [
+    "oil",
+    "minced garlic",
+    "minced ginger",
+    "onion powder",
+    "dried parsley",
+    "rosemary",
+    "BBQ seasoning",
+    "smoked paprika",
+    "cinnamon",
+    "cumin",
+    "ground coriander",
+    "turmeric",
+    "garam masala",
+    "salt & pepper",
+    "veggie stock",
+    "lasagne sheets",
+    "BBQ sauce",
+    "mayo (optional)",
+    "gravy granules (optional)",
+    "crispy onions (optional)",
+    "mango chutney (optional — leftover from week 1)"
+  ],
+  "shopping_list": {
+    "protein": [
+      "8 veggie sausages",
+      "1 block halloumi",
+      "220g extra firm tofu",
+      "400g tin chickpeas",
+      "400g tin mixed beans in chilli sauce",
+      "400g tin lentils"
+    ],
+    "grains_and_carbs": [
+      "1kg baby potatoes",
+      "pasta (of choice)",
+      "1 sheet puff pastry (320g)",
+      "170g sage & onion stuffing mix",
+      "1 white baguette",
+      "tortilla wraps",
+      "1 bag microwave spicy rice",
+      "peshwari naan"
+    ],
+    "vegetables": [
+      "400g shallots",
+      "brussels sprouts",
+      "300g mushrooms",
+      "1 green bell pepper",
+      "fresh red chillies",
+      "rocket",
+      "baby gem lettuce",
+      "1 avocado",
+      "fresh parsley"
+    ],
+    "dairy_and_fats": [
+      "200g mature cheddar",
+      "300ml crème fraîche",
+      "150g boursin",
+      "150g natural yoghurt",
+      "6 eggs",
+      "300g hazelnut crème"
+    ],
+    "pantry": [
+      "400g tin chopped tomatoes",
+      "400ml coconut milk",
+      "1 jar cranberry sauce",
+      "1 lemon"
+    ]
+  }
+}

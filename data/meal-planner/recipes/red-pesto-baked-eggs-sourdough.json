@@ -1,0 +1,76 @@
+{
+  "id": "red-pesto-baked-eggs-sourdough",
+  "name": "Red Pesto Baked Eggs on Sourdough",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DWTnwyOKcjb/",
+  "image": "images/recipes/red-pesto-baked-eggs-sourdough.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "breakfast",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "hosting",
+    "spring",
+    "summer",
+    "bake"
+  ],
+  "ingredients": {
+    "protein": [
+      "4 eggs"
+    ],
+    "grains_and_carbs": [
+      "4 slices sourdough bread"
+    ],
+    "vegetables": [
+      "250g cherry tomatoes",
+      "100g baby spinach"
+    ],
+    "dairy_and_fats": [
+      "50g feta (crumbled)",
+      "salted butter (for toast)",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "1 tsp garlic granules",
+      "fresh parsley"
+    ],
+    "pantry": [
+      "2-3 tbsp red pesto",
+      "1 tsp chilli flakes",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "Place cherry tomatoes in a baking dish. Drizzle with olive oil, season with salt, pepper, chilli flakes and garlic granules.",
+    "Roast for 10 minutes.",
+    "Remove and crush with the back of a fork.",
+    "Stir through red pesto and baby spinach.",
+    "Make 4 wells in the mix and crack one egg into each well.",
+    "Bake for 10–13 minutes — 13 minutes for fully set whites with no gloopiness.",
+    "Toast sourdough and butter generously.",
+    "Top with crumbled feta, fresh parsley and black pepper.",
+    "Serve on top of the buttered sourdough."
+  ],
+  "bulk_up": "More eggs and more bread.",
+  "bulk_down": "2 eggs for a single portion.",
+  "storage": "Best eaten fresh — eggs don't reheat well once baked.",
+  "notes": "Great for hosting brunch — makes a big pan that looks impressive with very little effort. 13 minutes gives fully set whites; go to 11 minutes if you like a slightly runny yolk. The spinach wilts beautifully into the tomato-pesto base.",
+  "twin": {
+    "twin_id": "big-veggie-brekkie-boab6-leftovers",
+    "twin_reason": "Both cook eggs in red pesto — this is the baked, composed brunch version; the big brekkie is the quick fry-up version. Same core idea, different execution."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "hummus-without-tahini",
+  "name": "Hummus Without Tahini",
+  "source_account": "@taneesha.greaves",
+  "source_url": "https://www.instagram.com/p/DD7OTlkRVlY/",
+  "image": "images/recipes/hummus-without-tahini.jpg",
+  "servings": "4-6 as a dip",
+  "time": "5 min",
+  "meal_type": [
+    "snack",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "no-cook",
+    "quick",
+    "hosting",
+    "budget",
+    "ten-minute-baddies",
+    "allergen-friendly"
+  ],
+  "ingredients": {
+    "protein": [
+      "400g tin chickpeas (drained) or 360ml rehydrated dried chickpeas"
+    ],
+    "grains_and_carbs": [
+      "flatbread or pita (to serve)"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "2 tbsp olive oil"
+    ],
+    "aromatics": [
+      "1-2 garlic cloves",
+      "juice of 1/3 lemon"
+    ],
+    "pantry": [
+      "0.25 tsp salt",
+      "0.75 tsp ground cumin",
+      "1 ice cube"
+    ]
+  },
+  "steps": [
+    "Add drained chickpeas, olive oil, lemon juice, salt, cumin and garlic to a food processor or blender.",
+    "Add 1 ice cube — this is the secret to extra creamy hummus.",
+    "Blend until completely smooth. Taste and adjust salt, lemon and cumin.",
+    "If too thick, add a small splash of cold water and blend again."
+  ],
+  "bulk_up": "Use 2 tins of chickpeas — doubles easily.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container up to 5 days.",
+  "notes": "Created as a tahini-free alternative — tahini is a sesame allergen. The ice cube is the key technique — it creates a lighter, creamier texture. Using dried rehydrated chickpeas gives a fresher flavour than tinned. If you're not allergic to sesame, add 0.25 cup tahini for a more traditional flavour.",
+  "twin": {
+    "twin_id": "crispy-lentil-salad-bowl",
+    "twin_reason": "The lentil salad bowl uses homemade hummus as its base — this tahini-free version is a great allergen-friendly alternative to use as that base."
+  }
+}

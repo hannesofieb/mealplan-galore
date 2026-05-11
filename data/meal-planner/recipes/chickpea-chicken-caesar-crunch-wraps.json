@@ -1,0 +1,79 @@
+{
+  "id": "chickpea-chicken-caesar-crunch-wraps",
+  "name": "Chickpea & Chicken Caesar-ish Crunch Wraps",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DVy3FtuiuvA/",
+  "image": "images/recipes/chickpea-chicken-caesar-crunch-wraps.jpg",
+  "servings": "1",
+  "time": "15 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "ten-minute-baddies"
+  ],
+  "alternative_proteins": [
+    "real chicken goujons",
+    "grilled chicken breast",
+    "prawns",
+    "beef mince",
+    "chicken mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "2 chicken goujons / nuggets (frozen, cooked as per packet)",
+      "2-3 tbsp chickpeas (drained)"
+    ],
+    "grains_and_carbs": [
+      "1 large wrap"
+    ],
+    "vegetables": [
+      "handful lettuce (chopped)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp mayo",
+      "drizzle olive oil",
+      "grated cheese (cheddar or hard veggie cheese)",
+      "small knob of butter (for crisping the wrap)"
+    ],
+    "aromatics": [
+      "tiny bit of minced garlic",
+      "splash of lemon juice",
+      "black pepper"
+    ],
+    "pantry": [
+      "tiny bit of dijon mustard",
+      "tiny splash of red wine vinegar",
+      "salt (to taste)"
+    ]
+  },
+  "steps": [
+    "Cook chicken goujons as per packet instructions.",
+    "Make the dressing: mix mayo, olive oil, a tiny bit of minced garlic, dijon mustard, red wine vinegar, lemon juice, black pepper and a little grated cheese. Taste and adjust.",
+    "Add chickpeas to the dressing and mix to coat.",
+    "Chop lettuce and add to the bowl along with the cooked goujons.",
+    "Load everything into the wrap and fold tightly.",
+    "Melt a little cheese in a hot pan. Place the wrap on top of the melting cheese. Once the cheese starts to crisp, flip and cook the other side until golden and crunchy.",
+    "Serve immediately."
+  ],
+  "bulk_up": "Double the wrap and filling quantities.",
+  "bulk_down": null,
+  "storage": "Best eaten immediately — the wrap loses crunch quickly.",
+  "notes": "The melted cheese pan-crisp on the outside of the wrap is the key technique — creates a crunchy, cheesy shell. Creator calls it 'caesar-ish' because it uses whatever's in the fridge rather than a proper caesar dressing. Any chicken nugget or goujon works.",
+  "twin": {
+    "twin_id": "chorizo-halloumi-hot-honey-crunch-wraps",
+    "twin_reason": "Both use the same pan-crisp wrap technique — cheese melted in the pan, wrap placed on top to create a crunchy shell. Different fillings, same satisfying crunch."
+  }
+}

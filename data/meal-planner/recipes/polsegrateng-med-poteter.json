@@ -1,0 +1,67 @@
+{
+  "id": "polsegrateng-med-poteter",
+  "name": "Sausage and Potato Gratin",
+  "original_title": "Pølsegrateng med poteter",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/familien/polsegrateng-med-poteter/",
+  "image": "images/recipes/polsegrateng-med-poteter.jpg",
+  "servings": "2",
+  "time": "50 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "girl-dinner",
+    "budget",
+    "bake"
+  ],
+  "alternative_proteins": [
+    "bacon lardons",
+    "chicken sausages",
+    "vegetarian sausages"
+  ],
+  "ingredients": {
+    "protein": [
+      "4 sausages (sliced)"
+    ],
+    "grains_and_carbs": [
+      "3 medium potatoes (thinly sliced)"
+    ],
+    "vegetables": [
+      "1 onion (thinly sliced)"
+    ],
+    "dairy_and_fats": [
+      "200ml cream or crème fraîche",
+      "50g grated cheese",
+      "1 tbsp butter"
+    ],
+    "aromatics": [
+      "1 garlic clove (minced)"
+    ],
+    "pantry": [
+      "salt & pepper",
+      "nutmeg (pinch)",
+      "fresh thyme or dried mixed herbs"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 190°C. Butter an ovenproof dish.",
+    "Layer sliced potatoes in the dish. Season each layer with salt, pepper and herbs.",
+    "Add sliced onion, garlic and sausages between the layers.",
+    "Pour cream over the top. Cover tightly with foil.",
+    "Bake for 35 minutes. Remove foil, top with grated cheese and bake for another 15 minutes until golden and the potatoes are tender."
+  ],
+  "bulk_up": "Use a larger dish and more of everything — great for hosting.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Reheat in oven.",
+  "notes": "A heartier, potato-based version of the macaroni gratin. The cream soaks into the potato layers as they bake. More of a weekend or hosting dish due to the longer bake time. Very good with a simple green salad on the side."
+}

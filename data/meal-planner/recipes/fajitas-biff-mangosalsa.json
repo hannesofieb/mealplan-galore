@@ -1,0 +1,79 @@
+{
+  "id": "fajitas-biff-mangosalsa",
+  "name": "Beef Fajitas with Mango and Habanero Salsa",
+  "original_title": "Fajitas med biffkjøtt & mangosalsa",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/fajitas-med-biffkjott-mangosalsa/",
+  "image": "images/recipes/fajitas-biff-mangosalsa.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "quick",
+    "comfort",
+    "hosting",
+    "girl-dinner",
+    "spicy"
+  ],
+  "scaling_note": "Original serves 4. Scaled to 2 portions.",
+  "method_note": "Full recipe paywalled on Trinesmatblogg.no — visible: 600g entrecôte, tacokrydder, mango, rødløk. Method reconstructed from fajita technique.",
+  "alternative_proteins": [
+    "chicken breast (strips)",
+    "pork fillet (strips)",
+    "beef mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "300g entrecôte or sirloin (sliced into thin strips)"
+    ],
+    "grains_and_carbs": [
+      "4-6 flour tortillas"
+    ],
+    "vegetables": [
+      "0.5 mango (finely diced, for salsa)",
+      "0.25 red onion (finely diced, for salsa)",
+      "1-2 peppers (sliced, for fajitas)",
+      "1 red onion (sliced, for fajitas)",
+      "fresh coriander (for salsa)"
+    ],
+    "dairy_and_fats": [
+      "sour cream (to serve)",
+      "1 tbsp oil"
+    ],
+    "aromatics": [
+      "juice of 0.5 lime (for salsa)",
+      "juice of 0.5 lime (for serving)"
+    ],
+    "pantry": [
+      "2 tbsp taco or fajita seasoning",
+      "0.5 habanero or jalapeño pepper (finely chopped, for salsa — optional for extra heat)",
+      "guacamole (to serve)",
+      "salsa (to serve)"
+    ]
+  },
+  "steps": [
+    "Make mango salsa: combine diced mango, finely diced red onion, habanero/jalapeño, coriander and lime juice. Mix and set aside.",
+    "Season beef strips with taco seasoning.",
+    "Heat oil in a pan or cast iron skillet over high heat. Fry sliced peppers and red onion until slightly charred. Remove and set aside.",
+    "In the same hot pan, fry beef strips in batches over high heat for 2–3 minutes until caramelised. Don't overcrowd — you want it to sear, not steam.",
+    "Warm tortillas.",
+    "Fill tortillas with beef, peppers, onion and mango habanero salsa. Serve with sour cream, guacamole and extra lime."
+  ],
+  "bulk_up": "Double all quantities — great for a Friday night crowd.",
+  "bulk_down": null,
+  "storage": "Store beef and salsa separately. Beef reheats well in a hot pan.",
+  "notes": "Habanero is significantly hotter than jalapeño — use very sparingly or substitute with a mild chilli. The mango salsa is what elevates this above standard fajitas. Entrecôte (ribeye) gives the best result — it stays juicy at high heat.",
+  "twin": {
+    "twin_id": "spicy-fajita-tray-bake",
+    "twin_reason": "Both are fajita-spiced dishes served in tortillas with similar toppings. The tray bake uses the oven with plant-based protein; Trine's uses high-heat pan-frying with beef for a caramelised finish."
+  }
+}

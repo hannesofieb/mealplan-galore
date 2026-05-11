@@ -1,0 +1,92 @@
+{
+  "id": "smoky-sweet-potato-halloumi-black-bean-traybake",
+  "name": "Smoky Sweet Potato, Halloumi & Black Bean Traybake with Creamy Corn",
+  "source_account": "@emsbalance",
+  "source_url": "https://emsbalance.substack.com/p/week-8-babe-on-a-budget",
+  "image": "images/recipes/smoky-sweet-potato-halloumi-black-bean-traybake.jpg",
+  "servings": "3",
+  "time": "35 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "summer",
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "gluten-free",
+    "tray-bake",
+    "spicy",
+    "meal-prep",
+    "budget",
+    "girl-dinner"
+  ],
+  "alternative_proteins": [
+    "chicken thigh",
+    "pulled pork",
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "225g halloumi (cubed)",
+      "400g black beans (drained)"
+    ],
+    "grains_and_carbs": [
+      "2 large sweet potatoes (diced)"
+    ],
+    "vegetables": [
+      "1 bell pepper (diced)",
+      "150g sweetcorn (drained)",
+      "1 avocado (to serve)",
+      "pickled red onions (to serve, from meal 1)",
+      "fresh coriander (to serve)"
+    ],
+    "dairy_and_fats": [
+      "2 tbsp yoghurt (to serve + for corn)",
+      "1 tbsp mayo (for corn)",
+      "1 tbsp olive oil",
+      "handful feta (to serve)"
+    ],
+    "aromatics": [
+      "1 tsp garlic",
+      "juice of 0.5 lime (for corn)",
+      "juice of 0.5 lime (to serve)"
+    ],
+    "pantry": [
+      "1 tsp smoked paprika (for traybake)",
+      "1 tsp BBQ seasoning",
+      "0.5 tsp cumin",
+      "0.5 tsp cinnamon",
+      "0.5 tsp dried parsley",
+      "1 tsp smoked paprika (for corn)",
+      "tajin or chilli flakes (for corn)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "Dice sweet potato, drizzle with olive oil and season with smoked paprika, BBQ seasoning, garlic, cumin, cinnamon, dried parsley, salt and pepper.",
+    "Roast for 15 minutes.",
+    "Dice bell pepper and halloumi. Remove tray from oven, add pepper, drained black beans and halloumi. Mix well and return to oven for 20 minutes.",
+    "Meanwhile make creamy corn: fry drained sweetcorn in a little oil, season with smoked paprika, salt and pepper. Cook until charred. Remove from heat and mix through mayo, yoghurt and lime juice. Top with tajin or chilli flakes.",
+    "Remove traybake from oven once sweet potato is cooked through.",
+    "Top with yoghurt, creamy corn, sliced avocado, fresh coriander, pickled red onions, feta and a squeeze of lime juice."
+  ],
+  "bulk_up": "Extra veggies.",
+  "bulk_down": null,
+  "storage": "Store traybake and toppings separately. Reheat traybake then add fresh toppings.",
+  "notes": "Pickled red onions carry over from meal 1 — make them at the start of the week. The creamy corn is the standout element — creator calls it a recent obsession. Tajin adds a citrusy heat to the corn that chilli flakes alone don't replicate.",
+  "twin": {
+    "twin_id": "halloumi-black-bean-tray-bake-tacos",
+    "twin_reason": "Both are halloumi and black bean traybakes with a smoky spice blend. The taco version uses wraps; this one is served as a loaded bowl with creamy corn. Same core ingredients, different format."
+  }
+}

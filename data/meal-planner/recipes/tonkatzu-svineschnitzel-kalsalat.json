@@ -1,0 +1,73 @@
+{
+  "id": "tonkatzu-svineschnitzel-kalsalat",
+  "name": "Tonkatsu — Pork Schnitzel with Pickled Cabbage Salad and Chilli Mayo",
+  "original_title": "Tonkatzu – schnitzel med syltet kålsalat og chilimajones",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/tonkatzu-schnitzel-med-syltet-kalsalat-og-chilimajones/",
+  "image": "images/recipes/tonkatzu-svineschnitzel-kalsalat.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "asian-inspired",
+    "comfort",
+    "hosting",
+    "girl-dinner"
+  ],
+  "alternative_proteins": [
+    "chicken breast (flattened)",
+    "pork loin chops"
+  ],
+  "ingredients": {
+    "protein": [
+      "350g pork loin fillet (ytrefilet), thinly sliced and lightly pounded"
+    ],
+    "grains_and_carbs": [
+      "panko breadcrumbs (for coating)",
+      "rice (to serve)"
+    ],
+    "vegetables": [
+      "150g white cabbage (finely shredded, for slaw)"
+    ],
+    "dairy_and_fats": [
+      "1 egg (beaten)",
+      "oil for shallow frying",
+      "2 tbsp mayo (for chilli mayo)"
+    ],
+    "aromatics": [
+      "1 tsp sriracha or chilli sauce (for chilli mayo)"
+    ],
+    "pantry": [
+      "plain flour (for dredging)",
+      "salt & pepper",
+      "75ml water",
+      "1.5 tbsp sugar (for pickling slaw)",
+      "1 tbsp rice vinegar (for pickling slaw)",
+      "tonkatsu sauce (optional, to serve)"
+    ]
+  },
+  "steps": [
+    "Make pickled slaw: thinly shred cabbage. Bring 75ml water, sugar and rice vinegar to a simmer until sugar dissolves. Pour over cabbage and leave to pickle for 15+ minutes.",
+    "Make chilli mayo: mix mayo with sriracha.",
+    "Season pork slices with salt and pepper. Dredge in flour, dip in beaten egg, then coat in panko breadcrumbs.",
+    "Shallow fry in about 1cm of oil over medium-high heat for 3-4 minutes per side until golden and cooked through. Drain on paper towels.",
+    "Serve tonkatsu with rice, pickled cabbage slaw, chilli mayo and tonkatsu sauce if using."
+  ],
+  "bulk_up": "Use full 700g pork for 4 portions.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh. Re-crisp in oven or air fryer.",
+  "notes": "Tonkatsu is the Japanese pork schnitzel. Panko breadcrumbs give a much crispier crust than regular breadcrumbs — don't substitute. The pickled cabbage is essential — it cuts through the richness of the fried pork.",
+  "twin": {
+    "twin_id": "chicken-katsu-bowl",
+    "twin_reason": "Both are panko-coated katsu dishes served with Asian accompaniments and a spicy mayo. Chicken katsu (air-fried, tamari marinade) vs pork tonkatsu (pan-fried, traditional method)."
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "orange-poppyseed-drizzle-loaf",
+  "name": "Orange Poppyseed Drizzle Loaf",
+  "source_account": "@helenhtaylor",
+  "source_url": "https://www.instagram.com/p/DTgE-uxCASL/",
+  "image": "images/recipes/orange-poppyseed-drizzle-loaf.jpg",
+  "servings": "8-10 slices",
+  "time": "70 min",
+  "meal_type": [
+    "breakfast",
+    "snack"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "bake",
+    "sweet",
+    "hosting",
+    "breakfast",
+    "budget"
+  ],
+  "ingredients": {
+    "protein": [
+      "4 eggs"
+    ],
+    "grains_and_carbs": [
+      "280g self-raising flour",
+      "1 tsp baking powder"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "200ml olive oil",
+      "full fat greek yoghurt (to serve)",
+      "crème fraîche (to serve)"
+    ],
+    "aromatics": [
+      "zest of 1 orange",
+      "juice of 1 orange (for drizzle)"
+    ],
+    "pantry": [
+      "200g caster sugar",
+      "1 tsp vanilla extract",
+      "3 tbsp poppyseeds",
+      "0.5 cup icing sugar (for drizzle)"
+    ]
+  },
+  "steps": [
+    "Whisk olive oil, orange zest, eggs, caster sugar, vanilla extract, poppyseeds, self-raising flour and baking powder together in a large bowl until thoroughly combined.",
+    "Pour into a lined 900g loaf tin.",
+    "Bake at 170°C for at least 1 hour. Check after 45 minutes — if it has browned too much, loosely cover the top with foil.",
+    "Check with a skewer in the centre — if it comes out clean, it's done.",
+    "While the cake bakes, mix orange juice and icing sugar until silky smooth.",
+    "Remove cake from oven. While still hot, poke a wooden skewer all over at different depths.",
+    "Pour the orange drizzle evenly over the hot cake and allow to sink in.",
+    "Leave for at least 10 minutes before removing from tin.",
+    "Serve warm with greek yoghurt or crème fraîche, or just as it is."
+  ],
+  "bulk_up": null,
+  "bulk_down": "Makes a full loaf — freezes well in slices.",
+  "storage": "Wrapped at room temperature up to 3 days. Freezes well sliced.",
+  "notes": "Poking the skewer while still hot and immediately pouring the drizzle is the key step — allows the syrup to soak all the way through. Loosely covering with foil at 45 minutes prevents over-browning while the centre finishes cooking. One-bowl method — very simple.",
+  "twin": {
+    "twin_id": "lemon-passionfruit-yoghurt-loaf",
+    "twin_reason": "Both are olive oil citrus loaf cakes with a drizzle finish and a yoghurt serving suggestion. Lemon and passionfruit vs orange and poppyseed — make both for a brunch spread."
+  }
+}

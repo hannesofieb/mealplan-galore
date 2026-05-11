@@ -1,0 +1,80 @@
+{
+  "id": "gochujang-chicken-fried-rice",
+  "name": "Gochujang Chicken Fried Rice",
+  "source_account": "@sophiethenutritionist",
+  "source_url": "https://www.instagram.com/p/DWE-0WDDLg5/",
+  "image": "images/recipes/gochujang-chicken-fried-rice.jpg",
+  "servings": "1",
+  "time": "15 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "asian-inspired",
+    "ten-minute-baddies"
+  ],
+  "notes_on_series": "Uses leftover gochujang chicken and cooked jasmine rice from Sophie's PACKED LUNCH week. Also works as a standalone — use any cooked/leftover chicken with gochujang and day-old rice.",
+  "alternative_proteins": [
+    "pork mince",
+    "tofu (crumbled)",
+    "beef mince",
+    "prawns"
+  ],
+  "ingredients": {
+    "protein": [
+      "0.5 batch gochujang chicken (leftover — or cook 150g chicken mince fresh with 1 tsp gochujang, 1 tsp soy sauce, 1 tsp honey)",
+      "1 egg"
+    ],
+    "grains_and_carbs": [
+      "1 portion cooked jasmine rice (day-old or cold works best)"
+    ],
+    "vegetables": [
+      "50g frozen peas",
+      "50g frozen edamame",
+      "1 spring onion (finely sliced)"
+    ],
+    "dairy_and_fats": [
+      "splash of neutral oil",
+      "few drops sesame oil"
+    ],
+    "aromatics": [
+      "0.5 garlic clove (grated)",
+      "0.5 tsp fresh ginger (grated)",
+      "fresh coriander (roughly chopped, to serve)"
+    ],
+    "pantry": [
+      "1 tsp gochujang paste",
+      "0.5 tsp soy sauce",
+      "1 tsp sesame seeds (optional)",
+      "sriracha (optional, to serve)",
+      "lime (squeeze to serve)"
+    ]
+  },
+  "steps": [
+    "Heat a splash of oil in a pan or wok over medium-high heat.",
+    "Beat egg in a jug and pour into the pan. Scramble until fully cooked, then push to the side.",
+    "Add grated garlic and ginger. Fry for 30 seconds.",
+    "Add the rice and break up any clumps. Stir-fry for 1–2 minutes.",
+    "Add the leftover gochujang chicken and frozen vegetables. Stir-fry for 2–3 minutes until heated through.",
+    "Splash over soy sauce and extra gochujang. Add a few drops of sesame oil. Stir everything together.",
+    "Top with spring onion, sesame seeds, chopped coriander and a squeeze of lime. Add sriracha if you like it spicy."
+  ],
+  "bulk_up": "Double all quantities for 2 portions.",
+  "bulk_down": null,
+  "storage": "Best eaten immediately — fried rice doesn't reheat as well as it's made.",
+  "notes": "Part of Sophie Gastman's PACKED LUNCH week using leftover gochujang chicken and rice. Cold, day-old rice is ideal for fried rice — it fries rather than steams. The egg is scrambled in the pan first before adding rice — easier and faster than the restaurant trick of pushing it to the side and scrambling separately.",
+  "twin": {
+    "twin_id": "tofu-fried-rice",
+    "twin_reason": "Both are quick one-pan fried rice dishes with bold Asian seasoning — gochujang chicken vs tofu. Same method, same 15-minute energy, different protein."
+  }
+}

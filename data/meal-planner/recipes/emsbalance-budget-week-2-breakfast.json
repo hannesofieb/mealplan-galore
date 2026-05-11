@@ -1,0 +1,50 @@
+{
+  "id": "emsbalance-budget-week-2-breakfast",
+  "name": "Lemon Weetabix Cheesecake",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DQyj8SsCd3a/?img_index=15",
+  "image": "images/recipes/emsbalance-budget-week-2-breakfast.jpg",
+  "servings": "1",
+  "time": "5 min + fridge time",
+  "meal_type": "breakfast",
+  "season": [
+    "all"
+  ],
+  "tags": [
+    "vegetarian",
+    "no-cook",
+    "high-protein",
+    "budget",
+    "meal-prep"
+  ],
+  "ingredients": {
+    "protein": [
+      "150g skyr yoghurt"
+    ],
+    "grains_and_carbs": [
+      "2-3 weetabix",
+      "1 digestive biscuit"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "splash of almond milk"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "2 tsp lemon curd"
+    ]
+  },
+  "steps": [
+    "Crumble weetabix into a shallow tupperware container.",
+    "Cover with a splash of almond milk until soaked up.",
+    "Press the soaked weetabix into the bottom of the container to form a base.",
+    "Spoon over skyr yoghurt and swirl through lemon curd.",
+    "Pop into the fridge until ready to eat.",
+    "Crumble a digestive biscuit on top just before eating."
+  ],
+  "bulk_up": null,
+  "bulk_down": null,
+  "storage": "Make the night before and keep in the fridge. Add digestive topping fresh.",
+  "notes": "Use a shallow container for best cheesecake effect. Add the digestive biscuit topping only when ready to eat to keep the crunch.",
+  "season_note": "Available year-round — season tags are suggestions only"
+}

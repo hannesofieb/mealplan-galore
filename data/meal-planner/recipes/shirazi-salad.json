@@ -1,0 +1,71 @@
+{
+  "id": "shirazi-salad",
+  "name": "Shirazi Salad",
+  "source_account": "@alfiecooks",
+  "publication": "The Veg Table",
+  "source_url": "https://alfiecooks.substack.com/p/take-a-dip-archives-season-2-episode-44e",
+  "image": "images/recipes/shirazi-salad.jpg",
+  "servings": "4-6 as a side or dip",
+  "time": "20 min",
+  "meal_type": [
+    "lunch",
+    "snack"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only. Best in summer when tomatoes are at their peak.",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "no-cook",
+    "hosting",
+    "quick",
+    "summer",
+    "side"
+  ],
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [
+      "tortilla chips (to serve as a dip)"
+    ],
+    "vegetables": [
+      "1 cucumber (seeds removed, finely diced)",
+      "6 large tomatoes (finely diced)",
+      "1 red onion (finely diced)"
+    ],
+    "dairy_and_fats": [
+      "2 tbsp extra virgin olive oil"
+    ],
+    "aromatics": [
+      "30g fresh parsley (finely chopped)",
+      "30g fresh mint (finely chopped)",
+      "juice of 1 lemon"
+    ],
+    "pantry": [
+      "1 tbsp pomegranate molasses (optional but recommended)",
+      "1 tbsp salt (for drawing moisture from tomatoes)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Slice cucumber in half and scoop out seeds to prevent sogginess. Finely dice. Optional: toss with a pinch of salt and leave for 10 minutes, then drain.",
+    "Finely dice tomatoes and add to a sieve with 1 tbsp salt. Leave for 15 minutes to draw out moisture.",
+    "Finely dice red onion, parsley and mint.",
+    "Drain the tomatoes and cucumber, reserving 2 tbsp of tomato juice for the dressing.",
+    "Make the dressing: mix 2 tbsp olive oil, 2 tbsp reserved tomato juice, salt, pepper and lemon juice.",
+    "Combine all chopped ingredients in a large bowl. Mix well.",
+    "Dress just before serving so it stays fresh. Top with pomegranate molasses if using."
+  ],
+  "bulk_up": "Already a generous batch — scales proportionally.",
+  "bulk_down": "Halve all quantities for 2 as a side.",
+  "storage": "Keep undressed in the fridge up to 1 day. Add dressing just before serving.",
+  "notes": "From Alfie Steiner's 'The Veg Table' Substack. Traditionally an Iranian salad — the key difference from a standard chopped salad is removing the seeds from both cucumber and tomato to prevent wateriness, then drawing out excess moisture with salt. Pomegranate molasses adds a sweet-sour depth. Serve as a dip with tortilla chips, alongside flatbreads, or as a side to any Mediterranean-style dish. Also excellent alongside the harissa chicken grain salad.",
+  "twin": {
+    "twin_id": "natures-multivitamin-salad",
+    "twin_reason": "Both are fresh, herb-heavy chopped salads designed to be made in advance and served alongside a protein. Shirazi is simpler and Middle Eastern; the multivitamin salad is more complex with chickpeas and quinoa."
+  }
+}

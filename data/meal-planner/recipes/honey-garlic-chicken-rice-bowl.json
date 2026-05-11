@@ -1,0 +1,76 @@
+{
+  "id": "honey-garlic-chicken-rice-bowl",
+  "name": "Honey Garlic Chicken Rice Bowl",
+  "source_account": "@zachs.foods",
+  "source_url": "https://www.instagram.com/p/DTf2VIYkfal/",
+  "image": "images/recipes/honey-garlic-chicken-rice-bowl.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "asian-inspired",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "hosting"
+  ],
+  "scaling_note": "Original uses 450g (450g) chicken thighs serving 4. Scaled to 225g for 2 portions. Double for hosting.",
+  "alternative_proteins": [
+    "tofu (pressed, cubed)",
+    "pork strips",
+    "beef strips",
+    "prawns"
+  ],
+  "ingredients": {
+    "protein": [
+      "225g chicken thighs (boneless, skinless)"
+    ],
+    "grains_and_carbs": [
+      "rice (to serve)"
+    ],
+    "vegetables": [
+      "2 tbsp green onion whites (for sauce)",
+      "spring onion greens (to serve)"
+    ],
+    "dairy_and_fats": [
+      "1 tsp canola or neutral oil"
+    ],
+    "aromatics": [
+      "3 garlic cloves (minced)"
+    ],
+    "pantry": [
+      "1 tbsp cornstarch (to coat chicken)",
+      "0.75 tbsp low-sodium soy sauce",
+      "1.5 tbsp honey",
+      "1 tbsp water",
+      "0.25 tbsp sugar",
+      "0.25 tsp red pepper flakes",
+      "0.25 tsp paprika",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Mix all sauce ingredients together in a small bowl: soy sauce, honey, water, sugar, red pepper flakes, paprika and minced garlic. Set aside.",
+    "Season chicken with salt and pepper. Coat in cornstarch.",
+    "Heat oil in a pan over medium-high heat. Cook chicken for 5–6 minutes per side until golden and cooked through.",
+    "Pour sauce over chicken in the pan. Toss to coat and cook for 1–2 minutes until sticky and glossy.",
+    "Serve over rice with sliced spring onions."
+  ],
+  "bulk_up": "Double to original 450g chicken for 4 portions — great for hosting.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Reheat in pan or microwave.",
+  "notes": "Very simple 5-ingredient sauce that delivers a lot of flavour. Cornstarch coating is what gives the chicken its glossy, restaurant-style finish. Low-sodium soy keeps it from being too salty.",
+  "twin": {
+    "twin_id": "honey-cashew-chicken",
+    "twin_reason": "Both are sticky honey-soy glazed Asian-inspired chicken dishes served over rice. Honey cashew adds peppers and cashews; this one is simpler and quicker — great weeknight alternative."
+  }
+}

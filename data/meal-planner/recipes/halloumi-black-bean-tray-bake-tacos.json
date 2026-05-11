@@ -1,0 +1,79 @@
+{
+  "id": "halloumi-black-bean-tray-bake-tacos",
+  "name": "Halloumi & Black Bean Tray Bake Tacos",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DPwdGESiqID/?img_index=1",
+  "image": "images/recipes/halloumi-black-bean-tray-bake-tacos.jpg",
+  "servings": "2-3",
+  "time": "30 min",
+  "meal_type": "dinner",
+  "leftover_lunch": true,
+  "season": [
+    "summer",
+    "all"
+  ],
+  "tags": [
+    "vegetarian",
+    "meal-prep",
+    "freezer-friendly",
+    "budget",
+    "tray-bake"
+  ],
+  "ingredients": {
+    "protein": [
+      "400g black beans (drained)",
+      "1 block halloumi (cubed)"
+    ],
+    "grains_and_carbs": [
+      "6-8 mini wraps"
+    ],
+    "vegetables": [
+      "2 red onions",
+      "3 bell peppers"
+    ],
+    "dairy_and_fats": [
+      "sour cream (to serve)",
+      "1 tbsp oil"
+    ],
+    "aromatics": [
+      "2 tbsp chipotle paste",
+      "fresh parsley (to serve)"
+    ],
+    "pantry": [
+      "1 tsp garlic powder",
+      "1 tsp paprika",
+      "1 tsp onion powder",
+      "salt & pepper"
+    ]
+  },
+  "to_serve": [
+    "sour cream",
+    "avocado",
+    "fresh parsley"
+  ],
+  "steps": [
+    "Preheat oven to 180°C.",
+    "Slice veggies and cube halloumi. Add everything into a roasting tray along with drained black beans.",
+    "Drizzle with oil and season with paprika, garlic powder, onion powder, salt, pepper and chipotle paste. Toss well.",
+    "Roast for 20–25 minutes, then give everything a good mix.",
+    "Top with sour cream, avocado and fresh parsley. Serve in wraps."
+  ],
+  "bulk_up": "Extra veggies and black beans. Cook some of the basmati rice and stir that through too.",
+  "bulk_down": null,
+  "storage": "Fridge up to 3 days. Add sour cream and avocado before reheating. Freezes well.",
+  "notes": "Add sour cream and avo fresh after reheating, not before freezing.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "twin": {
+    "twin_id": "harissa-paneer-sweet-potato-tray-bake",
+    "twin_reason": "Both are tray bakes — one loaded into tacos, one served with a yoghurt dressing. Same easy method, great to alternate week to week."
+  },
+  "alternative_proteins": [
+    "chicken thigh",
+    "pulled pork",
+    "lamb mince",
+    "beef mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "roasted-tomato-soup",
+  "name": "Roasted Tomato Soup",
+  "source_account": "@faithsfresh",
+  "source_url": "https://www.instagram.com/p/DEbc4LkMopK/",
+  "image": "images/recipes/roasted-tomato-soup.jpg",
+  "servings": "3-4",
+  "time": "60 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "comfort",
+    "meal-prep",
+    "girl-dinner",
+    "hosting",
+    "budget",
+    "freezer-friendly"
+  ],
+  "alternative_proteins": [
+    "serve with a grilled cheese sandwich",
+    "add a swirl of cream and croutons for hosting",
+    "top with crispy chickpeas for protein"
+  ],
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [
+      "grilled cheese sandwich (to serve — optional but highly recommended)"
+    ],
+    "vegetables": [
+      "6 medium tomatoes (chopped)",
+      "1 red bell pepper (chopped)",
+      "2 onions (chopped)",
+      "2 carrots (chopped)",
+      "2 celery sticks (finely chopped)",
+      "2 whole garlic heads (tops cut off)"
+    ],
+    "dairy_and_fats": [
+      "60ml raw cashews (blended to powder)",
+      "olive oil (generous drizzle)"
+    ],
+    "aromatics": [
+      "handful fresh basil",
+      "fresh thyme (several sprigs)"
+    ],
+    "pantry": [
+      "salt & pepper",
+      "vegetable broth or water (to thin, optional — to taste)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "Add chopped tomatoes, red pepper, onions, carrots and celery to a large baking tray. Add both garlic heads (tops cut off). Drizzle generously with olive oil, season with salt, pepper and thyme.",
+    "Roast for 45 minutes until everything is soft and beginning to caramelise.",
+    "Blend cashews in a food processor or blender until they become a fine powder.",
+    "Add the roasted vegetables to a blender with the cashew powder, the squeezed-out roasted garlic cloves (discard skins) and fresh basil.",
+    "Blend until completely smooth.",
+    "Pour into a pot. Add salt to taste (about 1 tsp). Add vegetable broth or water to thin to your preferred consistency.",
+    "Warm through gently and serve with grilled cheese."
+  ],
+  "bulk_up": "Already makes 3–4 portions. Freezes beautifully.",
+  "bulk_down": "Half quantities for 2 portions.",
+  "storage": "Fridge up to 4 days or freeze. Reheat in pan or microwave.",
+  "notes": "Creator says they could drink this straight. The cashew powder is the clever dairy-free cream substitute — it blends completely smooth and adds body and richness. Two full garlic heads may seem like a lot but they become sweet and mellow after roasting. Best served with a grilled cheese sandwich.",
+  "twin": {
+    "twin_id": "one-pot-dal",
+    "twin_reason": "Both are deeply warming, blended comfort soups designed for cold nights — roasted tomato vs spiced red lentil. Great to alternate across the week for soup season."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "emsbalance-budget-week-4-breakfast",
+  "name": "Mini Baked Egg Cups",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DTVHe8VCq1T/?img_index=5",
+  "image": "images/recipes/emsbalance-budget-week-4-breakfast.jpg",
+  "servings": "1240mls",
+  "time": "30 min",
+  "meal_type": [
+    "breakfast",
+    "lunch",
+    "snack"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "meal-prep",
+    "gluten-free",
+    "budget",
+    "girl-dinner"
+  ],
+  "ingredients": {
+    "protein": [
+      "8 eggs"
+    ],
+    "grains_and_carbs": [],
+    "vegetables": [
+      "1 red bell pepper (diced)",
+      "1 red onion (diced)"
+    ],
+    "dairy_and_fats": [
+      "splash of milk",
+      "handful mature cheddar (grated)"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "1 tsp chilli flakes",
+      "1 tsp dried parsley",
+      "1 tsp smoked paprika",
+      "salt & pepper",
+      "hot sauce (to serve)"
+    ]
+  },
+  "steps": [
+    "Crack eggs into a jug and add a large splash of milk.",
+    "Add diced red pepper, red onion, chilli flakes, dried parsley, smoked paprika, salt, pepper and grated cheddar. Whisk together.",
+    "Pour into a muffin mould.",
+    "Bake at 180°C for 25–30 minutes — they're done when a knife comes out clean.",
+    "Serve with hot sauce."
+  ],
+  "bulk_up": null,
+  "bulk_down": null,
+  "storage": "Fridge in an airtight container. Reheat in microwave for 20 seconds or until piping hot.",
+  "notes": "Makes 1240mls from 8 eggs. Great for meal prep — make a batch and grab them throughout the week. Work well as a snack or light lunch too. Leftover veggie sausages from meal 2 can be crumbled in for extra protein.",
+  "season_note": "Available year-round — season tags are suggestions only"
+}

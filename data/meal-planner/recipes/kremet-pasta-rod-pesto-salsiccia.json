@@ -1,0 +1,80 @@
+{
+  "id": "kremet-pasta-rod-pesto-salsiccia",
+  "name": "Creamy Pasta with Red Pesto and Salsiccia",
+  "original_title": "Kremet pasta med rød pesto og salsiccia",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/kremet-pasta-med-rod-pesto-og-salsiccia/",
+  "image": "images/recipes/kremet-pasta-rod-pesto-salsiccia.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "pasta",
+    "comfort",
+    "quick",
+    "girl-dinner",
+    "hosting",
+    "budget"
+  ],
+  "scaling_note": "Original serves 4. Scaled to 2 portions.",
+  "method_note": "Full recipe paywalled on Trinesmatblogg.no — visible: pasta (4 portions), 250-300g salsiccia. Method reconstructed from red pesto cream pasta technique.",
+  "alternative_proteins": [
+    "regular pork sausages (skin removed)",
+    "Italian pork mince",
+    "chicken mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "125-150g salsiccia (Italian pork sausage, skin removed and crumbled)"
+    ],
+    "grains_and_carbs": [
+      "180g pasta"
+    ],
+    "vegetables": [
+      "1 red pepper (sliced)",
+      "0.5 red onion (sliced)",
+      "handful sun-dried tomatoes (sliced)"
+    ],
+    "dairy_and_fats": [
+      "100ml double cream",
+      "parmesan (grated, to serve)",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "2 garlic cloves (minced)",
+      "fresh basil or parsley (to serve)"
+    ],
+    "pantry": [
+      "2-3 tbsp red pesto",
+      "salt & pepper",
+      "pasta water (reserved)",
+      "chilli flakes (optional)"
+    ]
+  },
+  "steps": [
+    "Cook pasta in well-salted water. Reserve a cup of pasta water. Drain.",
+    "Fry crumbled salsiccia in olive oil until browned. Remove and set aside.",
+    "In the same pan, fry sliced red onion and pepper until soft. Add garlic and cook for 1 minute.",
+    "Add red pesto and sun-dried tomatoes. Stir and cook for 1 minute.",
+    "Return salsiccia to the pan. Pour in cream and a splash of pasta water. Simmer for 2–3 minutes until slightly reduced.",
+    "Add cooked pasta and toss well to coat. Add more pasta water to loosen if needed.",
+    "Serve with grated parmesan and fresh herbs."
+  ],
+  "bulk_up": "Double all quantities — great for hosting.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Add a splash of cream or pasta water when reheating.",
+  "notes": "Salsiccia is an Italian seasoned pork sausage — found in most supermarkets. Regular pork sausages with the skin removed and crumbled work well as a substitute. The red pesto and sun-dried tomatoes give a concentrated sweetness that makes this punch well above its simplicity.",
+  "twin": {
+    "twin_id": "creamy-red-pesto-sausage-pasta",
+    "twin_reason": "Both are creamy red pesto sausage pasta dishes with an Italian flavour profile. Trine's uses salsiccia and bell pepper; the BOAB version uses standard sausages in a simpler sauce. Same weeknight comfort format."
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "ravioli-butterbean-pasta-salad",
+  "name": "Ravioli & Butterbean Pasta Salad",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DXbnP5HsdlW/",
+  "image": "images/recipes/ravioli-butterbean-pasta-salad.jpg",
+  "servings": "3",
+  "time": "15 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "quick",
+    "hosting",
+    "girl-dinner",
+    "budget",
+    "summer",
+    "pasta",
+    "no-cook"
+  ],
+  "alternative_proteins": [
+    "chicken breast (shredded)",
+    "prawns",
+    "tuna",
+    "salmon (flaked)"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g butter beans (drained)",
+      "150g mozzarella (torn into chunks)"
+    ],
+    "grains_and_carbs": [
+      "250g fresh ravioli (basil & pine nuts or similar)"
+    ],
+    "vegetables": [
+      "200g cherry tomatoes (halved)",
+      "100g tenderstem broccoli (chopped)",
+      "240ml frozen peas",
+      "50g rocket"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp cream cheese",
+      "2 tbsp green pesto",
+      "olive oil (glug of balsamic)"
+    ],
+    "aromatics": [
+      "1 tsp lemon juice"
+    ],
+    "pantry": [
+      "balsamic vinegar (to serve)",
+      "chilli flakes (to serve)",
+      "dried parsley (to serve)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Chop tenderstem broccoli into pieces. Cook broccoli, frozen peas and ravioli together in boiling water for 4–5 minutes.",
+    "Drain and reserve a cup of pasta water.",
+    "Halve cherry tomatoes. Pat dry mozzarella and chop into chunks. Drain butter beans.",
+    "In a large salad bowl, mix green pesto, cream cheese and lemon juice. Add a little pasta water until at desired dressing consistency.",
+    "Add tomatoes, mozzarella, butter beans and rocket.",
+    "Add drained ravioli and greens. Toss everything together.",
+    "Season with salt and pepper. Finish with a glug of balsamic vinegar, chilli flakes and dried parsley."
+  ],
+  "bulk_up": "More ravioli and more beans.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Eat leftovers cold — tastes great the next day.",
+  "notes": "Creator describes as the best pasta salad you can make. Works equally well warm or cold. Great for a picnic, park or any gathering. Cook ravioli and veg together in one pot to save washing up. Brand-agnostic — use any fresh filled pasta.",
+  "twin": {
+    "twin_id": "creamy-roasted-tomato-basil-orzo",
+    "twin_reason": "Both are summery pasta dishes with pesto, tomatoes and fresh elements. The orzo is warm and roasted; this one is a fresh salad that works cold. Make both for a summer spread."
+  }
+}

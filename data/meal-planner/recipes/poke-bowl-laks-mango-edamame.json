@@ -1,0 +1,78 @@
+{
+  "id": "poke-bowl-laks-mango-edamame",
+  "name": "Colourful Poke Bowl with Salmon, Mango and Edamame",
+  "original_title": "Fargerik poke bowl med laks, mango og edamamebønner",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/fargerik-poke-bowl-med-laks-mango-og-edamamebonner/",
+  "image": "images/recipes/poke-bowl-laks-mango-edamame.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "quick",
+    "girl-dinner",
+    "hosting",
+    "summer",
+    "asian-inspired"
+  ],
+  "alternative_proteins": [
+    "tuna (sashimi-grade)",
+    "cooked prawns",
+    "chicken breast (grilled)"
+  ],
+  "ingredients": {
+    "protein": [
+      "250-300g salmon fillet (diced into small cubes)"
+    ],
+    "grains_and_carbs": [
+      "200g sushi rice or other rice"
+    ],
+    "vegetables": [
+      "0.5 mango (diced or sliced)",
+      "0.5 cup edamame (cooked, shelled)",
+      "0.25 small red cabbage (finely shredded)",
+      "handful radishes (thinly sliced)",
+      "avocado (optional)",
+      "sesame seeds (to serve)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp sesame oil (for dressing)"
+    ],
+    "aromatics": [
+      "spring onion (sliced, to serve)"
+    ],
+    "pantry": [
+      "100ml soy sauce (for dressing)",
+      "1 tbsp rice vinegar",
+      "1 tsp honey"
+    ]
+  },
+  "steps": [
+    "Cook rice as per packet instructions. Cool slightly.",
+    "Make soy dressing: mix soy sauce, sesame oil, rice vinegar and honey.",
+    "Toss diced raw salmon with 3-4 tablespoons of the dressing. Leave to marinate for 5-10 minutes.",
+    "Prep all toppings: shred cabbage, slice radishes, dice mango, shell edamame.",
+    "Divide rice between bowls. Arrange all toppings in sections over the rice.",
+    "Drizzle with remaining dressing. Top with sesame seeds and spring onion."
+  ],
+  "bulk_up": "Double all quantities — a beautiful hosting dish arranged on a platter.",
+  "bulk_down": "Half quantities for 1 portion.",
+  "storage": "Best eaten immediately — raw salmon doesn't keep once dressed. Rice keeps 2 days separately.",
+  "notes": "Use very fresh, sashimi-grade salmon. The soy dressing does double duty — it both marinates the salmon and dresses the bowl. Poke is pronounced 'poh-kay'. Arrange toppings in sections for the classic Hawaiian presentation.",
+  "twin": {
+    "twin_id": "miso-salmon-rice-bowls",
+    "twin_reason": "Both are salmon rice bowl dishes — the poke bowl uses raw marinated salmon with a soy dressing; the miso salmon bowl uses air-fried miso-glazed salmon. Same bowl format, different salmon prep."
+  }
+}

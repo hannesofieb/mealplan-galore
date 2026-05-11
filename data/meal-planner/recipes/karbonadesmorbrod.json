@@ -1,0 +1,72 @@
+{
+  "id": "karbonadesmorbrod",
+  "name": "Karbonade Open Sandwich",
+  "original_title": "Karbonadesmørbrød",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/gjester/karbonadesmorbrod/",
+  "image": "images/recipes/karbonadesmorbrod.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "hosting"
+  ],
+  "alternative_proteins": [
+    "pork mince",
+    "beef mince",
+    "mixed beef and pork mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "250g beef mince (formed into flat oval patties — karbonader)"
+    ],
+    "grains_and_carbs": [
+      "2 thick slices bread (rye or white)"
+    ],
+    "vegetables": [
+      "fried onions (rings)",
+      "pickled cucumber or pickles",
+      "lettuce (optional)"
+    ],
+    "dairy_and_fats": [
+      "butter (for bread and frying)",
+      "1 tbsp oil"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "1 tbsp plain flour (to coat patties)",
+      "salt & pepper",
+      "mustard (to serve)",
+      "ketchup (to serve)"
+    ]
+  },
+  "steps": [
+    "Season mince with salt and pepper. Shape into 2 flat oval patties.",
+    "Dust lightly with flour.",
+    "Fry in butter and oil over medium-high heat for 3–4 minutes per side until well-browned and cooked through.",
+    "Fry onion rings in the same pan until golden and soft.",
+    "Butter the bread. Layer with the karbonade, fried onions and pickles.",
+    "Serve with mustard and ketchup on the side."
+  ],
+  "bulk_up": "Make extra patties — they reheat well and are great in a roll the next day.",
+  "bulk_down": null,
+  "storage": "Patties keep in fridge 2 days. Reheat in pan.",
+  "notes": "Karbonadesmørbrød is a Norwegian institution — a homemade beef patty on open-faced bread with fried onions. The flour dusting gives the patty its characteristic browned crust. Traditionally served on rye bread with mustard and pickles.",
+  "twin": {
+    "twin_id": "biffsandwich",
+    "twin_reason": "Both are Norwegian beef sandwiches from Matprat. The biffsandwich uses beef strips; the karbonade uses a homemade flat patty — same concept, different cut and technique."
+  }
+}

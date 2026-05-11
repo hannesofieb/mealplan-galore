@@ -1,0 +1,86 @@
+{
+  "id": "vegetarisk-moussaka",
+  "name": "Vegetarian Moussaka with Greek Salad",
+  "original_title": "Vegetarisk moussaka med gresk salat",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/vegetarisk-moussaka-med-gresk-salat/",
+  "image": "images/recipes/vegetarisk-moussaka.jpg",
+  "servings": "2",
+  "time": "90 min",
+  "meal_type": [
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "comfort",
+    "hosting",
+    "bake",
+    "greek"
+  ],
+  "scaling_note": "Original serves 4+. Scaled to 2 portions. Double for hosting.",
+  "method_note": "Full recipe paywalled on Trinesmatblogg.no — first ingredients visible: rødløk, hvitløk, smør, hvetemel. Reconstructed from standard vegetarian moussaka technique.",
+  "alternative_proteins": [
+    "lamb mince (makes it traditional moussaka)",
+    "beef mince",
+    "lentils"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g tinned green or brown lentils (drained)",
+      "or 150g quorn/plant-based mince"
+    ],
+    "grains_and_carbs": [
+      "bread (to serve)"
+    ],
+    "vegetables": [
+      "1 aubergine (sliced into rounds)",
+      "1 red onion (finely diced)",
+      "2 garlic cloves (minced)",
+      "400g tinned chopped tomatoes",
+      "1 courgette (sliced)",
+      "1 potato (thinly sliced, optional base layer)"
+    ],
+    "dairy_and_fats": [
+      "15g butter (for béchamel)",
+      "150ml milk",
+      "30g parmesan or vegetarian hard cheese (grated)",
+      "2 tbsp olive oil"
+    ],
+    "aromatics": [
+      "fresh flat-leaf parsley (to serve)"
+    ],
+    "pantry": [
+      "2 tbsp plain flour (for béchamel)",
+      "1 tsp ground cinnamon",
+      "0.5 tsp allspice",
+      "1 tsp dried oregano",
+      "1 tsp tomato purée",
+      "salt & pepper",
+      "pinch of nutmeg (for béchamel)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 190°C.",
+    "Slice aubergine into rounds, salt generously and leave for 15 minutes to draw out moisture. Pat dry. Fry in olive oil until golden on each side. Set aside.",
+    "Fry red onion in olive oil until soft. Add garlic, cinnamon, allspice and oregano. Cook for 1 minute. Add tomato purée and tinned tomatoes. Add lentils or plant mince. Simmer 10–15 minutes until thickened. Season.",
+    "Make béchamel: melt butter in a saucepan, add flour and stir for 1 minute. Gradually whisk in milk until smooth and thickened. Season with salt, pepper and nutmeg. Remove from heat and stir in half the cheese.",
+    "Layer in an ovenproof dish: start with potato slices if using, then aubergine, then mince/lentil sauce, then more aubergine. Pour béchamel over the top and scatter remaining cheese.",
+    "Bake for 35–40 minutes until golden and bubbling.",
+    "Rest for 10 minutes before serving with a simple Greek salad alongside."
+  ],
+  "bulk_up": "Double all quantities for 4 portions — the classic serving size.",
+  "bulk_down": null,
+  "storage": "Fridge up to 3 days. Reheats well in oven or microwave.",
+  "notes": "Salting the aubergine before frying is essential — removes bitterness and prevents it absorbing too much oil. The béchamel topping is the signature of moussaka. Worth the effort for hosting.",
+  "twin": {
+    "twin_id": "marry-me-butterbean-lasagne",
+    "twin_reason": "Both are layered baked dishes with a béchamel topping — moussaka uses aubergine and spiced mince/lentils; the lasagne uses butter beans and pasta. Same comforting baked format."
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "kylling-satay-peanottsaus-mangosalat",
+  "name": "Chicken Satay with Peanut Sauce and Mango Salad",
+  "original_title": "Kylling satay med peanøttsaus og mangosalat",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/kylling-satay-med-peanottsaus-og-mangosalat/",
+  "image": "images/recipes/kylling-satay-peanottsaus-mangosalat.jpg",
+  "servings": "2",
+  "time": "30 min + 30 min marinating",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "asian-inspired",
+    "hosting",
+    "girl-dinner",
+    "summer"
+  ],
+  "scaling_note": "Original uses 800g chicken. Scaled to 2 portions with 400g.",
+  "alternative_proteins": [
+    "pork tenderloin (strips)",
+    "prawns",
+    "tofu (pressed, cubed)"
+  ],
+  "ingredients": {
+    "protein": [
+      "400g chicken breast or thigh fillet (cut into strips or cubes for skewers)"
+    ],
+    "grains_and_carbs": [
+      "rice (to serve, optional)"
+    ],
+    "vegetables": [
+      "0.5-1 mango (diced)",
+      "0.5 cucumber (in strips or sliced)",
+      "2 spring onions (sliced)",
+      "fresh coriander or mint"
+    ],
+    "dairy_and_fats": [
+      "3 tbsp peanut butter (for sauce)",
+      "1 tbsp coconut milk or cream (for sauce)"
+    ],
+    "aromatics": [
+      "juice of 0.5 lime (for marinade + salad)",
+      "1 garlic clove (minced, for sauce)"
+    ],
+    "pantry": [
+      "3 tbsp soy sauce (for marinade)",
+      "1 tbsp honey (for marinade)",
+      "1 tsp turmeric",
+      "1 tsp cumin",
+      "0.5 tsp chilli powder",
+      "1 tbsp soy sauce (for sauce)",
+      "1 tbsp honey (for sauce)",
+      "1 tsp chilli flakes (for sauce)",
+      "1 tbsp rice vinegar (for salad)"
+    ]
+  },
+  "steps": [
+    "Mix marinade: soy sauce, honey, lime juice, turmeric, cumin and chilli powder. Add chicken and marinate for at least 30 minutes.",
+    "Thread marinated chicken onto skewers. Grill, pan-fry or air-fry at 200°C for 10-12 minutes until cooked through and slightly charred.",
+    "Make peanut sauce: whisk peanut butter, soy sauce, honey, garlic, coconut milk and chilli flakes. Add warm water to loosen to a pourable consistency.",
+    "Make mango salad: combine diced mango, cucumber and spring onions. Dress with lime juice and rice vinegar.",
+    "Serve satay skewers with peanut sauce for dipping, mango salad alongside and rice if desired."
+  ],
+  "bulk_up": "Double to original 800g chicken for 4 portions — excellent for hosting.",
+  "bulk_down": null,
+  "storage": "Grilled chicken keeps 3 days. Assemble fresh.",
+  "notes": "Soak wooden skewers in water for 30 minutes before using to prevent burning. The mango salad is very similar to the mango habanero salsa in the fajitas recipe — both work excellently with grilled proteins.",
+  "twin": {
+    "twin_id": "asiatisk-kyllingsalat-mango-peanott",
+    "twin_reason": "Both are Asian-inspired chicken dishes with peanut sauce and mango — the Asian salad has the chicken sliced in, while this is skewered satay with the mango as a separate salad."
+  }
+}

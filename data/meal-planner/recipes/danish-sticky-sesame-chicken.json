@@ -1,0 +1,84 @@
+{
+  "id": "danish-sticky-sesame-chicken",
+  "name": "Sticky Sesame Chicken with Pointed Cabbage",
+  "source_account": "@mariavestergaard.dk",
+  "source_url": "https://www.instagram.com/p/DDpBMbvsLhI/",
+  "image": "images/recipes/danish-sticky-sesame-chicken.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "asian-inspired",
+    "comfort",
+    "girl-dinner",
+    "hosting",
+    "budget"
+  ],
+  "scaling_note": "Original serves 4. Scaled to 2 portions. Double for hosting.",
+  "original_language": "Danish",
+  "original_title": "Sticky kylling med spidskål og sesam",
+  "alternative_proteins": [
+    "pork strips",
+    "beef strips",
+    "tofu (pressed, sliced)"
+  ],
+  "ingredients": {
+    "protein": [
+      "250g chicken breast (cut into very small pieces)"
+    ],
+    "grains_and_carbs": [
+      "rice (to serve)"
+    ],
+    "vegetables": [
+      "0.25 pointed cabbage (hispi/spidskål, finely shredded)",
+      "1-2 spring onions (finely sliced, to serve)"
+    ],
+    "dairy_and_fats": [
+      "0.5 dl neutral oil (for frying)",
+      "chili mayo (to serve)"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "1 egg (beaten)",
+      "0.5 dl plain flour",
+      "0.5 tsp salt",
+      "0.5 tsp paprika",
+      "0.5 tsp garlic powder",
+      "0.5 tbsp sesame oil (for glaze)",
+      "1.5 tbsp soy sauce (for glaze)",
+      "1 tbsp ketchup (for glaze)",
+      "1 tbsp runny honey (for glaze)",
+      "1 tbsp sweet chilli sauce (for glaze)",
+      "0.5 tsp garlic powder (for glaze)",
+      "0.5 tbsp sesame seeds",
+      "sweet chilli sauce (extra to serve)"
+    ]
+  },
+  "steps": [
+    "Cut chicken into very small pieces.",
+    "Beat egg in one bowl. Mix flour with salt, paprika and garlic powder in another bowl.",
+    "Coat chicken: first in flour, then egg, then flour again.",
+    "Fry chicken in plenty of neutral oil in a pan until cooked through and golden on the surface. Remove and set aside.",
+    "Mix all glaze ingredients together: sesame oil, soy sauce, ketchup, honey, sweet chilli sauce and garlic powder.",
+    "Add glaze to the pan, bring to a boil, then add the fried chicken and toss to coat.",
+    "Cook rice as per packet instructions. Finely shred the pointed cabbage.",
+    "Serve sesame chicken with rice, shredded cabbage, chilli mayo, sweet chilli sauce and sliced spring onions."
+  ],
+  "bulk_up": "Double back to original 500g chicken for 4 portions.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Re-crisp chicken in air fryer or pan when reheating.",
+  "notes": "The triple-dip coating (flour → egg → flour) gives a crispier crust than single-coating. Pointed cabbage (hispi/spidskål) is a sweeter, more tender alternative to regular cabbage — regular cabbage works too. Creator describes this as one of their most popular recipes.",
+  "twin": {
+    "twin_id": "honey-cashew-chicken",
+    "twin_reason": "Both are sticky glazed Asian-inspired chicken dishes with a soy-honey sauce. The Danish version uses a battered fry method for extra crispiness; the cashew version is a quicker stir-fry."
+  }
+}

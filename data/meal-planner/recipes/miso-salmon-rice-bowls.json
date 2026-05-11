@@ -1,0 +1,82 @@
+{
+  "id": "miso-salmon-rice-bowls",
+  "name": "Miso Salmon Rice Bowls",
+  "source_account": "@sophiethenutritionist",
+  "source_url": "https://www.instagram.com/p/DVy4TBbDIZD/",
+  "image": "images/recipes/miso-salmon-rice-bowls.jpg",
+  "servings": "2",
+  "time": "25 min + 10-60 min marinating",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "meal-prep",
+    "girl-dinner",
+    "hosting",
+    "asian-inspired"
+  ],
+  "alternative_proteins": [
+    "cod or sea bass (same marinade)",
+    "chicken thigh (marinate same way, air fry at 200°C for 15-18 min)",
+    "tofu (press well, marinate, air fry 20 min)"
+  ],
+  "ingredients": {
+    "protein": [
+      "2 x 180g salmon fillets"
+    ],
+    "grains_and_carbs": [
+      "jasmine rice (to serve)"
+    ],
+    "vegetables": [
+      "150g white cabbage (finely shredded)",
+      "150g red cabbage (finely shredded)",
+      "0.5 carrot (julienned, about 50g)",
+      "1 spring onion (finely sliced)",
+      "handful coriander (roughly chopped)"
+    ],
+    "dairy_and_fats": [
+      "0.5 tbsp toasted sesame oil (for slaw dressing)",
+      "0.25 tsp sesame oil (for marinade)"
+    ],
+    "aromatics": [
+      "0.5 tsp grated ginger (for slaw dressing)",
+      "pickles or quick-pickled cucumber (to serve)",
+      "spring onions (to serve)",
+      "sesame seeds (to serve)"
+    ],
+    "pantry": [
+      "2 tbsp white miso paste (for marinade)",
+      "1 tbsp sake, Shaoxing rice wine or dry white wine (for marinade)",
+      "1 tbsp mirin (for marinade)",
+      "1 tbsp soy sauce (for marinade)",
+      "0.5 tsp honey (for marinade)",
+      "0.75 tbsp rice wine vinegar (for slaw)",
+      "0.5 tbsp soy sauce (for slaw)",
+      "1 tsp honey or maple syrup (for slaw)",
+      "0.375 tsp white miso paste (for slaw)"
+    ]
+  },
+  "steps": [
+    "Whisk all marinade ingredients together. Coat salmon fillets and leave to marinate for 10–60 minutes.",
+    "Make the slaw dressing: mix rice wine vinegar, sesame oil, soy sauce, honey, grated ginger and white miso. Add all shredded vegetables and coriander and toss well.",
+    "Cook salmon: air fry at 200°C for 8–9 minutes, or oven at 200°C for 10–12 minutes.",
+    "Cook jasmine rice as per packet instructions.",
+    "Assemble bowls: rice, slaw, salmon. Garnish with pickles, sliced spring onions and sesame seeds."
+  ],
+  "bulk_up": "Full Sophie batch uses 2 salmon fillets and makes 2 lunches. Scale up for hosting.",
+  "bulk_down": "1 fillet + half slaw for 1 portion.",
+  "storage": "Store rice, slaw and salmon separately. Salmon keeps 2 days in fridge. Slaw keeps 3 days. Reheat salmon gently.",
+  "notes": "Miso marinade is very forgiving — even 10 minutes makes a big difference. The miso caramelises beautifully in the air fryer. White miso is sweeter and milder than red — don't substitute. The slaw dressing also has white miso which makes it particularly good. Part of Sophie Gastman's PACKED LUNCH series.",
+  "twin": {
+    "twin_id": "chicken-katsu-bowl",
+    "twin_reason": "Both are composed Japanese-inspired rice bowls with a bold sauce-marinated protein and Asian-dressed slaw. Miso-glazed salmon vs panko katsu chicken."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "kyllingkjottboller-spinatpasta",
+  "name": "Chicken Meatballs with Spinach Pasta",
+  "original_title": "Kyllingkjøttboller med spinatpasta",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/rask/kyllingkjottboller-med-spinatpasta/",
+  "image": "images/recipes/kyllingkjottboller-spinatpasta.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "pasta"
+  ],
+  "alternative_proteins": [
+    "pork mince meatballs",
+    "beef meatballs",
+    "shop-bought meatballs"
+  ],
+  "ingredients": {
+    "protein": [
+      "250g chicken mince (formed into small meatballs)"
+    ],
+    "grains_and_carbs": [
+      "150g pasta (spaghetti or tagliatelle)"
+    ],
+    "vegetables": [
+      "100g baby spinach",
+      "1 garlic clove (minced)"
+    ],
+    "dairy_and_fats": [
+      "100ml cream or crème fraîche",
+      "parmesan (to serve)",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "0.5 tsp garlic powder",
+      "0.5 tsp onion powder"
+    ],
+    "pantry": [
+      "salt & pepper",
+      "pasta water (reserved)",
+      "lemon juice (squeeze, optional)"
+    ]
+  },
+  "steps": [
+    "Season chicken mince with garlic powder, onion powder, salt and pepper. Roll into small meatballs.",
+    "Fry in olive oil until golden brown all over and cooked through, about 8–10 minutes. Remove and set aside.",
+    "Cook pasta. Reserve a cup of pasta water. Drain.",
+    "In the same pan, fry garlic briefly. Add cream and a splash of pasta water. Simmer for 2 minutes.",
+    "Add spinach and stir until wilted. Add pasta and toss to coat.",
+    "Return meatballs to the pan. Toss gently. Add a squeeze of lemon if desired.",
+    "Serve with grated parmesan."
+  ],
+  "bulk_up": "More mince and more pasta — easy to scale.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Reheat in pan with a splash of cream or water.",
+  "notes": "A quick weeknight pasta that comes together in one pan. The spinach wilts into the cream sauce beautifully. Good quality chicken mince makes noticeably better meatballs.",
+  "twin": {
+    "twin_id": "arrabbiata-spaghetti-meatball-bake",
+    "twin_reason": "Both are pasta and meatball dishes — the Norwegian version is a creamy spinach sauce; the arrabbiata is a spicy tomato bake. Great to alternate across the week."
+  }
+}

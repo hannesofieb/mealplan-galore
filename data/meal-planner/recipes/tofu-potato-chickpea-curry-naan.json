@@ -1,0 +1,83 @@
+{
+  "id": "tofu-potato-chickpea-curry-naan",
+  "name": "Tofu, Potato & Chickpea Curry with Mini Naan Bites",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DR4YOtGChHy/",
+  "image": "images/recipes/tofu-potato-chickpea-curry-naan.jpg",
+  "servings": "3",
+  "time": "30-40 min",
+  "meal_type": "dinner",
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "gluten-free",
+    "curry",
+    "meal-prep",
+    "freezer-friendly",
+    "budget"
+  ],
+  "ingredients": {
+    "protein": [
+      "220g extra firm tofu (torn into chunks)",
+      "200g chickpeas (drained)"
+    ],
+    "grains_and_carbs": [
+      "300g baby potatoes (diced)",
+      "peshwari naan (cubed and air fried)"
+    ],
+    "vegetables": [
+      "2 shallots (or 1 white onion)",
+      "1 red chilli (sliced)",
+      "0.5 green bell pepper (diced)",
+      "fresh parsley (to serve)",
+      "fresh chilli (to serve)"
+    ],
+    "dairy_and_fats": [
+      "150g natural yoghurt (to serve)",
+      "200-400ml coconut milk",
+      "1 tbsp oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "1 tsp minced ginger"
+    ],
+    "pantry": [
+      "200g chopped tomatoes",
+      "1 tsp ground coriander",
+      "1 tsp ground cumin",
+      "1 tsp ground turmeric",
+      "1 tsp garam masala",
+      "1 tsp mango chutney",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Tear tofu into chunks and pan fry in oil until beginning to brown. Can be done in a separate pan simultaneously to save time.",
+    "Remove tofu. Add more oil to the pan along with shallots and sliced red chilli. Cook until soft.",
+    "Add minced ginger, garlic, ground coriander, turmeric and cumin. Fry for 30 seconds then add chopped tomatoes.",
+    "Add chickpeas, diced green pepper and diced baby potatoes. Mix well. Cover with around 300ml water, put the lid on and cook for 15–20 minutes until potatoes are soft.",
+    "Re-add tofu. Add garam masala and around 200ml coconut milk. Simmer for 5 more minutes.",
+    "Stir through mango chutney.",
+    "Cut naan into cubes, spray with oil and air fry for 5 minutes.",
+    "Serve curry topped with natural yoghurt, fresh chilli and parsley, with mini naan bites on the side."
+  ],
+  "bulk_up": "Double the portion — use more potatoes and the full tins of chopped tomatoes, chickpeas and coconut milk.",
+  "bulk_down": null,
+  "storage": "Fridge up to 3 days or freeze — without the naan. Make naan fresh each time.",
+  "notes": "Mango chutney is listed as a week 1 leftover in the original. Naan should not be stored with the curry — always make fresh. Tofu can be cooked in a separate pan simultaneously to speed things up.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "twin": {
+    "twin_id": "roasted-sweet-potato-paneer-curry",
+    "twin_reason": "Both are vegetarian curries with a coconut milk base, sweet potato or potato, and a legume/protein. Great alternatives to each other across different weeks."
+  },
+  "alternative_proteins": [
+    "chicken thigh",
+    "lamb",
+    "prawns"
+  ]
+}

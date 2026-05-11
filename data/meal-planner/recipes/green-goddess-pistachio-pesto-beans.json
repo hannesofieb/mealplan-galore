@@ -1,0 +1,91 @@
+{
+  "id": "green-goddess-pistachio-pesto-beans",
+  "name": "Green Goddess Pistachio Pesto Beans",
+  "source_account": "@makeitbrunch",
+  "source_url": "https://makeitbrunch.com/recipe/green-goddess-pistachio-pesto-beans/",
+  "image": "images/recipes/green-goddess-pistachio-pesto-beans.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "high-protein",
+    "high-fibre",
+    "quick",
+    "one-pot",
+    "girl-dinner",
+    "budget"
+  ],
+  "scaling_note": "Original serves 4. Scaled to 2 portions. Double for hosting or meal prep.",
+  "nutrition_per_portion": {
+    "calories": "492 kcal",
+    "protein": "30g",
+    "fibre": "14g",
+    "fat": "23g",
+    "carbs": "47g"
+  },
+  "alternative_proteins": [
+    "add grilled chicken on top",
+    "add halloumi (cubed, pan-fried)",
+    "sub butter beans or chickpeas for white beans"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 tin (540ml) white beans (drained)",
+      "175g silken tofu"
+    ],
+    "grains_and_carbs": [
+      "naan or sourdough (to serve)"
+    ],
+    "vegetables": [
+      "1 small zucchini / courgette (sliced thick)",
+      "240ml fresh baby spinach",
+      "0.5 cup kale (leaves only, stems removed)"
+    ],
+    "dairy_and_fats": [
+      "0.5 cup coconut milk",
+      "1 tbsp extra virgin olive oil"
+    ],
+    "aromatics": [
+      "0.5 cup fresh basil",
+      "juice of 0.25 lemon"
+    ],
+    "pantry": [
+      "2 tbsp nutritional yeast",
+      "2 tbsp roasted pistachios",
+      "0.125 tsp asafoetida / hing (optional but adds depth)",
+      "0.5 tsp dried thyme",
+      "0.5 tsp chilli flakes",
+      "salt & pepper",
+      "chilli oil (optional topping)",
+      "vegan yoghurt or sour cream (optional topping)",
+      "extra roasted pistachios (optional topping)"
+    ]
+  },
+  "steps": [
+    "Heat olive oil in a large pan over medium-high heat. Add asafoetida, thyme and chilli flakes. Toast for 30 seconds.",
+    "Add zucchini, spinach and kale. Stir and cook for 1–2 minutes. Cover and let the vegetables soften for a few minutes, checking every minute.",
+    "Once greens are wilted, transfer vegetables to a blender with silken tofu, basil, lemon juice, nutritional yeast, roasted pistachios and coconut milk. Blend until completely smooth. Season with salt and pepper.",
+    "In the same skillet over low-medium heat, add the drained white beans. Pour the green pesto cream sauce over the top. Mix well and cook for a few minutes until slightly thickened.",
+    "Serve with naan or bread. Top with chilli oil, vegan yoghurt or sour cream, extra pistachios and fresh parsley or basil."
+  ],
+  "bulk_up": "Double to original 4-portion recipe. The sauce can also be tossed with pasta instead of beans.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Add a splash of water when reheating to loosen.",
+  "notes": "Asafoetida (hing) is an Indian spice that adds a subtle onion/garlic depth — available in South Asian grocery shops. Skip it or sub a small amount of garlic powder if unavailable. The sauce doubles as a pasta sauce. For a saucier result add a splash of water.",
+  "twin": {
+    "twin_id": "cherry-tomato-basil-butter-beans",
+    "twin_reason": "Both are creamy one-pot bean dishes with a blended sauce — green pistachio pesto vs cherry tomato and basil. Same comforting, high-protein format from different colour palettes."
+  }
+}

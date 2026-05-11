@@ -1,0 +1,76 @@
+{
+  "id": "kremet-fiskesuppe-rod-pesto-rotgronnsaker",
+  "name": "Creamy Fish Soup with Red Pesto and Root Vegetables",
+  "original_title": "Kremet fiskesuppe med rød pesto og rotgrønnsaker",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/kremet-fiskesuppe-med-rod-pesto-og-rotgronnsaker/",
+  "image": "images/recipes/kremet-fiskesuppe-rod-pesto-rotgronnsaker.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "quick",
+    "hosting",
+    "girl-dinner"
+  ],
+  "alternative_proteins": [
+    "salmon",
+    "trout",
+    "pollock",
+    "sea bass"
+  ],
+  "ingredients": {
+    "protein": [
+      "200-250g cod fillet (or salmon, trout, pollock — cut into chunks)"
+    ],
+    "grains_and_carbs": [
+      "crusty bread (to serve)"
+    ],
+    "vegetables": [
+      "1 carrot (diced)",
+      "1 parsnip or celeriac (diced)",
+      "1 red pepper (diced)",
+      "1 potato (diced)"
+    ],
+    "dairy_and_fats": [
+      "150ml cream",
+      "1 tbsp neutral oil"
+    ],
+    "aromatics": [
+      "2 garlic cloves (minced)",
+      "fresh parsley (to serve)"
+    ],
+    "pantry": [
+      "500ml fish or vegetable stock",
+      "2-3 tbsp red pesto",
+      "1 tsp smoked paprika",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Heat oil in a large pot. Fry garlic and paprika for 1 minute.",
+    "Add diced root vegetables (carrot, parsnip/celeriac, potato) and red pepper. Stir to coat.",
+    "Pour in stock. Bring to a boil and simmer for 15 minutes until vegetables are tender.",
+    "Stir in cream and red pesto. Bring back to a simmer.",
+    "Add fish chunks and cook for 5-6 minutes until just cooked through.",
+    "Season with salt and pepper. Serve with fresh parsley and crusty bread."
+  ],
+  "bulk_up": "Double all quantities for 4 portions — great hosting soup.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh — fish doesn't reheat well. Soup base (without fish) keeps 2 days.",
+  "notes": "Add fish right at the end and don't overcook it — 5-6 minutes is enough for cod chunks. Red pesto adds a flavour depth that's quite different from regular fish soup. Celeriac gives a wonderful earthy sweetness.",
+  "twin": {
+    "twin_id": "fransk-fiskegryte-sei-blaskjell",
+    "twin_reason": "Both are Norwegian-style creamy fish soups. The French fish stew has mussels and a bouillabaisse style; this one is simpler with red pesto and root vegetables."
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "chorizo-halloumi-hot-honey-crunch-wraps",
+  "name": "Chorizo, Halloumi & Hot Honey Crunch Wraps with Cheesy Herby Fries",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DUIjU23ikYI/",
+  "image": "images/recipes/chorizo-halloumi-hot-honey-crunch-wraps.jpg",
+  "servings": "1",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "girl-dinner",
+    "hosting",
+    "comfort",
+    "budget",
+    "spicy",
+    "air-fryer"
+  ],
+  "ingredients": {
+    "protein": [
+      "40g chorizo",
+      "80g halloumi"
+    ],
+    "grains_and_carbs": [
+      "2-3 potatoes (sliced into fries)",
+      "1 large wrap"
+    ],
+    "vegetables": [
+      "50g red bell pepper (diced)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp cream cheese",
+      "handful grated cheddar",
+      "small knob of butter",
+      "1 tbsp olive oil",
+      "ranch dressing (to serve, bottled or homemade)"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "1 tsp dried parsley"
+    ],
+    "pantry": [
+      "2 tsp tomato paste",
+      "1 tsp hot honey (plus extra for the wrap glaze)",
+      "1 tsp smoked paprika",
+      "1 tsp onion granules",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Slice potatoes, drizzle with olive oil and season with onion granules, minced garlic, dried parsley, salt and pepper. Air fry for around 25 minutes.",
+    "Dice veggie chorizo, halloumi and red pepper into chunks. Cook in a lightly oiled pan for around 5 minutes until beginning to soften.",
+    "Season with smoked paprika, minced garlic, dried parsley and black pepper.",
+    "Add tomato paste and hot honey. Fry for a further 2–3 minutes then take off the heat.",
+    "Stir in cream cheese and grated cheddar until melted and combined.",
+    "Spoon everything into a wrap and fold tightly.",
+    "Mix a small knob of melted butter with a dash of smoked paprika and hot honey. Brush over the outside of the wrap.",
+    "Fry the wrap in a hot dry pan until crunchy and golden on both sides.",
+    "Serve with the herby fries and ranch dressing on the side."
+  ],
+  "bulk_up": "Double all quantities — the method scales easily to 2 portions.",
+  "bulk_down": null,
+  "storage": "Best eaten immediately — the wrap loses its crunch quickly.",
+  "notes": "The butter-paprika-honey glaze on the outside of the wrap is the key step for the crunch — don't skip it. Creator would add cheese to the fries next time. Ranch can be bottled or homemade.",
+  "alternative_proteins": [
+    "real chorizo",
+    "bacon",
+    "pulled pork",
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

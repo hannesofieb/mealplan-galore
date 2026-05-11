@@ -1,0 +1,87 @@
+{
+  "id": "korean-chicken-mince-bowl",
+  "name": "Korean Chicken Mince Bowl",
+  "source_account": "@saralange11",
+  "source_url": "https://www.instagram.com/p/DQ6ukltDduc/",
+  "image": "images/recipes/korean-chicken-mince-bowl.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "asian-inspired",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "hosting"
+  ],
+  "scaling_note": "Original serves 4. Scaled to 2 portions. Double back for hosting.",
+  "original_language": "Danish",
+  "original_title": "Korean Chicken Bowl med hakket kylling",
+  "alternative_proteins": [
+    "beef mince",
+    "pork mince",
+    "lamb mince",
+    "turkey mince",
+    "tofu (crumbled)"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g chicken mince"
+    ],
+    "grains_and_carbs": [
+      "cooked rice (to serve)"
+    ],
+    "vegetables": [
+      "0.5 cucumber (sliced or julienned for pickled cucumbers)",
+      "spring onions (to serve)"
+    ],
+    "dairy_and_fats": [
+      "37g mayo (for sesame dressing)",
+      "37g greek yoghurt (for sesame dressing)",
+      "0.5 tbsp sesame oil (for dressing)",
+      "0.5 tbsp sesame oil (for pickled cucumbers)"
+    ],
+    "aromatics": [
+      "1 garlic clove (finely chopped, for mince marinade)",
+      "0.5 garlic clove (for sesame dressing)"
+    ],
+    "pantry": [
+      "1 tbsp gochujang",
+      "1 tbsp ketchup",
+      "1 tbsp soy sauce (for marinade)",
+      "1 tbsp honey or maple syrup (for marinade)",
+      "1 tbsp white wine vinegar (for marinade)",
+      "0.5 tbsp soy sauce (for dressing)",
+      "0.5 tbsp soy sauce (for pickled cucumbers)",
+      "0.5 tbsp white wine vinegar (for pickled cucumbers)",
+      "0.5 tbsp sugar or maple syrup (for pickled cucumbers)",
+      "1 tbsp sesame seeds (for pickled cucumbers)",
+      "1 tbsp chopped spring onion (for pickled cucumbers)",
+      "sesame seeds (to serve)"
+    ]
+  },
+  "steps": [
+    "Mix all marinade/sauce ingredients together: gochujang, ketchup, soy sauce, honey, white wine vinegar and garlic. Set aside.",
+    "Make sesame dressing: mix mayo, greek yoghurt, garlic, sesame oil and soy sauce until combined.",
+    "Make pickled cucumbers: slice cucumber and toss with soy sauce, white wine vinegar, sugar, sesame oil, sesame seeds and spring onion. Set aside to marinate.",
+    "Fry chicken mince in a pan until cooked through. Add the sauce and heat through for a couple of minutes until the sauce coats the mince.",
+    "Serve over rice with pickled cucumbers, sesame mayo dressing, extra spring onions and sesame seeds."
+  ],
+  "bulk_up": "Double to original 400g chicken for 4 portions.",
+  "bulk_down": null,
+  "storage": "Keep all components separate. Reheat mince in pan. Pickled cucumbers keep in fridge for 3 days.",
+  "notes": "Three components make this special — the gochujang mince, the sesame mayo and the pickled cucumbers. The pickled cucumbers add crunch and acidity that cuts through the richness. Make them first so they have time to marinate.",
+  "twin": {
+    "twin_id": "gochujang-sticky-rice-bowls",
+    "twin_reason": "Both are gochujang-based mince rice bowls with pickled vegetables and a creamy sauce on the side. Very similar format — this one has a fuller sesame mayo dressing and pickled cucumbers."
+  }
+}

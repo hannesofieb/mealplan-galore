@@ -1,0 +1,80 @@
+{
+  "id": "pasta-ovnsbakt-blomkal-chorizo-gronnaalpesto",
+  "name": "Pasta with Oven-Roasted Cauliflower, Chorizo and Kale Pesto",
+  "original_title": "Pasta med ovnsbakt blomkål, chorizo og grønnkålpesto",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/pasta-med-ovnsbakt-blomkaal-chorizo-og-gronnkalpesto/",
+  "image": "images/recipes/pasta-ovnsbakt-blomkal-chorizo-gronnaalpesto.jpg",
+  "servings": "2",
+  "time": "35 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "pasta",
+    "comfort",
+    "quick",
+    "girl-dinner",
+    "budget"
+  ],
+  "scaling_note": "Original serves 4. Scaled to 2 portions.",
+  "method_note": "Full recipe paywalled on Trinesmatblogg.no — visible: pasta, blomkål (cauliflower), 75g grønnkål, hvitløk. Method reconstructed.",
+  "alternative_proteins": [
+    "regular smoked sausage",
+    "bacon lardons",
+    "chicken breast (diced)"
+  ],
+  "ingredients": {
+    "protein": [
+      "75g chorizo (sliced or diced)"
+    ],
+    "grains_and_carbs": [
+      "180g pasta"
+    ],
+    "vegetables": [
+      "0.5 head cauliflower (in florets)",
+      "75g kale (for pesto)",
+      "handful sun-dried tomatoes (sliced)"
+    ],
+    "dairy_and_fats": [
+      "40ml olive oil (for pesto)",
+      "parmesan (grated, to serve)",
+      "1 tbsp olive oil (for roasting)"
+    ],
+    "aromatics": [
+      "2-3 garlic cloves",
+      "juice of 0.5 lemon"
+    ],
+    "pantry": [
+      "30g pine nuts or cashews (for pesto)",
+      "salt & pepper",
+      "pasta water (reserved)",
+      "chilli flakes (optional)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C. Toss cauliflower florets with olive oil, salt and pepper. Roast for 20–25 minutes until golden and caramelised.",
+    "Make kale pesto: blanch kale for 1 minute, drain and squeeze dry. Blend with garlic, nuts, lemon juice, olive oil, salt and a little parmesan until smooth. Add pasta water to loosen.",
+    "Cook pasta in well-salted water. Reserve a cup of pasta water. Drain.",
+    "Fry chorizo in a dry pan until crispy. Add sun-dried tomatoes.",
+    "Toss cooked pasta with kale pesto, adding pasta water to reach desired consistency.",
+    "Add roasted cauliflower and chorizo. Toss gently.",
+    "Serve with extra parmesan and chilli flakes."
+  ],
+  "bulk_up": "Double all quantities for 4 portions.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Kale pesto keeps separately up to 3 days.",
+  "notes": "Roasting the cauliflower until properly caramelised is key — it should be golden and almost nutty. The kale pesto is a great fridge staple. Chorizo provides most of the seasoning so go easy on extra salt.",
+  "twin": {
+    "twin_id": "kale-pesto-pasta",
+    "twin_reason": "Both are kale pesto pasta dishes — Trine's version adds roasted cauliflower and chorizo for a heartier meal; the @faithsfresh version uses silken tofu for a lighter, vegan sauce."
+  }
+}

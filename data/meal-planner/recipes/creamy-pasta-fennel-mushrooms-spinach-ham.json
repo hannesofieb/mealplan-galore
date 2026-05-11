@@ -1,0 +1,86 @@
+{
+  "id": "creamy-pasta-fennel-mushrooms-spinach-ham",
+  "name": "Creamy Pasta with Fennel, Mushrooms, Spinach & Fennel Ham",
+  "source_account": "@randine.tommesine",
+  "source_url": "https://www.instagram.com/p/DVsxW-tDJtz/",
+  "image": "images/recipes/creamy-pasta-fennel-mushrooms-spinach-ham.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "pasta",
+    "quick",
+    "girl-dinner",
+    "hosting"
+  ],
+  "scaling_note": "Original recipe serves 2–3 — kept at 2 as base. Easy to scale up for hosting.",
+  "original_title": "Kremet pasta med fenikel, sopp, spinat og fenikelskinke",
+  "original_language": "Norwegian",
+  "source_note": "Recipe from a chef at Michelin restaurant Havfruen, Måløy, Norway.",
+  "alternative_proteins": [
+    "regular ham",
+    "pancetta",
+    "bacon lardons",
+    "prosciutto",
+    "chicken breast (sliced)",
+    "beef mince",
+    "pork mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "150g fennel ham (fenikelskinke), cut into strips"
+    ],
+    "grains_and_carbs": [
+      "200g pasta"
+    ],
+    "vegetables": [
+      "1 fennel bulb (thinly sliced)",
+      "200g mushrooms (sliced)"
+    ],
+    "dairy_and_fats": [
+      "200ml double cream",
+      "handful grated parmesan",
+      "butter (for frying)",
+      "olive oil (for frying)"
+    ],
+    "aromatics": [
+      "2 garlic cloves (finely chopped)",
+      "1-2 shallots (finely chopped)",
+      "juice of 0.5 lemon",
+      "fresh parsley (to serve)"
+    ],
+    "pantry": [
+      "50-100ml pasta water",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Cook pasta in well-salted water as per packet instructions. Reserve 50–100ml pasta water before draining.",
+    "Slice fennel thinly. Slice mushrooms. Finely chop garlic and shallots. Cut ham into strips.",
+    "Fry mushrooms in butter and a little olive oil over high heat until golden. Season lightly with salt and pepper. Set aside.",
+    "In the same pan over medium heat, fry fennel and shallots until soft and lightly golden. Add garlic towards the end.",
+    "Add cream and a little pasta water. Simmer for a couple of minutes until the sauce thickens slightly.",
+    "Add the cooked pasta, mushrooms and fennel ham. Stir well to combine.",
+    "Add spinach after the pasta is mixed in — let it wilt quickly in the pan.",
+    "Add parmesan and lemon juice. Adjust consistency with more pasta water if needed. Season with salt and pepper.",
+    "Serve topped with chopped parsley and extra parmesan."
+  ],
+  "bulk_up": "Scale to 3 portions with 300g pasta and 300ml cream — serves comfortably for hosting.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Reheat in pan with a splash of cream or pasta water.",
+  "notes": "Original recipe is from a self-taught cook at a Michelin restaurant in Måløy, Norway. Fennel ham (fenikelskinke) is a Norwegian cured meat with an anise flavour that works beautifully with the fennel — if unavailable, regular ham works but loses the anise note. Fry mushrooms separately on high heat so they brown rather than steam. Add spinach last to keep it bright green.",
+  "twin": {
+    "twin_id": "creamy-boursin-sausage-sprout-pasta",
+    "twin_reason": "Both are creamy, rich pasta dishes with a cured/processed meat and a green vegetable wilted through at the end. Different flavour profiles — fennel and mushroom vs boursin and sprouts — but same comforting format."
+  }
+}

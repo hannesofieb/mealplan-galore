@@ -1,0 +1,76 @@
+{
+  "id": "fresh-shrimp-ceviche",
+  "name": "Fresh Shrimp Ceviche",
+  "source_account": "@madelinemehria",
+  "source_url": "https://www.instagram.com/p/DW_5IdGgU5X/",
+  "image": "images/recipes/fresh-shrimp-ceviche.jpg",
+  "servings": "4 as starter, 2 as main",
+  "time": "30 min + 30 min marinating",
+  "meal_type": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "gluten-free",
+    "high-protein",
+    "hosting",
+    "girl-dinner",
+    "summer",
+    "no-cook",
+    "ten-minute-baddies"
+  ],
+  "alternative_proteins": [
+    "white fish (sea bass, tilapia — let lime fully cook if using raw)",
+    "scallops",
+    "mixed seafood"
+  ],
+  "quantity_note": "Original recipe lists ingredients without quantities. Quantities below are based on standard ceviche ratios for 4 starter / 2 main portions.",
+  "ingredients": {
+    "protein": [
+      "400g raw shrimp, peeled and deveined (or par-boiled — see method)"
+    ],
+    "grains_and_carbs": [
+      "tortilla chips or tostadas (to serve)"
+    ],
+    "vegetables": [
+      "2 roma tomatoes (finely diced)",
+      "0.5 red onion (finely diced)",
+      "2 green onions, white part only (finely sliced)",
+      "1 cucumber (finely diced)",
+      "1 serrano pepper (finely diced, adjust to heat preference)"
+    ],
+    "dairy_and_fats": [],
+    "aromatics": [
+      "large handful fresh coriander (cilantro, roughly chopped)"
+    ],
+    "pantry": [
+      "6-8 limes (juice — enough to fully submerge the shrimp, approx 200-250ml)",
+      "salt (to taste)",
+      "hot sauce (to taste)"
+    ]
+  },
+  "steps": [
+    "If par-boiling: bring a pot of water to a boil, add shrimp and cook for 60–90 seconds until just pink. Transfer immediately to ice water to stop cooking. Drain and roughly chop into bite-sized pieces.",
+    "If using raw lime-cooked: roughly chop raw shrimp and submerge completely in fresh lime juice in a non-reactive bowl. Refrigerate for 20–30 minutes until opaque and 'cooked' by the acid.",
+    "Finely dice tomatoes, red onion, green onion (white part), cucumber and serrano pepper.",
+    "Drain most of the lime juice from the shrimp, leaving a few tablespoons.",
+    "Combine shrimp with all the diced veg and coriander. Mix well.",
+    "Season generously with salt and taste. Add more lime juice and hot sauce to your preference.",
+    "Serve immediately with tortilla chips or tostadas."
+  ],
+  "bulk_up": "Scale everything proportionally — ceviche is easy to double for a crowd.",
+  "bulk_down": "Halve quantities for 2 starter portions or 1 main.",
+  "storage": "Best eaten same day — the lime continues to cook the shrimp and the texture changes overnight. If making ahead, prep all veg separately and combine max 1 hour before serving.",
+  "notes": "Creator par-boils the shrimp then finishes in lime — this is safer and faster than full lime-cooking. For raw lime cooking, use very fresh shrimp and allow at least 30 minutes. Serrano is hotter than jalapeño — use half if heat-sensitive. The quality of the lime juice is everything — use fresh, not bottled. Great for hosting — can prep all elements separately and assemble quickly.",
+  "twin": {
+    "twin_id": "guacamole-and-chips",
+    "twin_reason": "Both are fresh, Mexican-inspired sharing dishes that work as starters or alongside each other. Serve ceviche and guac together for a full hosting spread."
+  }
+}

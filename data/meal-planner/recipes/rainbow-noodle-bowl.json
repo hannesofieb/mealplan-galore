@@ -1,0 +1,77 @@
+{
+  "id": "rainbow-noodle-bowl",
+  "name": "Rainbow Noodle Bowl",
+  "source_account": "@beatthebudget",
+  "source_url": "https://www.instagram.com/p/DMqEnAJolGU/",
+  "image": "images/recipes/rainbow-noodle-bowl.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "meal-prep",
+    "summer"
+  ],
+  "scaling_note": "Original makes 4 portions. Scaled to 2. Double for meal prep.",
+  "alternative_proteins": [
+    "beef mince",
+    "pork mince",
+    "tofu (crumbled)",
+    "prawns"
+  ],
+  "ingredients": {
+    "protein": [
+      "250g chicken mince"
+    ],
+    "grains_and_carbs": [
+      "100g flat rice noodles"
+    ],
+    "vegetables": [
+      "250g carrots (peeled into ribbons with a peeler)",
+      "0.5 red cabbage (shredded)",
+      "fresh coriander (half roughly chopped, half for serving)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp olive oil or sesame oil"
+    ],
+    "aromatics": [
+      "juice of 0.5 lime",
+      "0.5 tbsp rice vinegar (for each veg pot)"
+    ],
+    "pantry": [
+      "1 tbsp soy sauce",
+      "0.5 tbsp honey",
+      "0.5 tsp garlic granules",
+      "salt & pepper",
+      "lime wedges (to serve)"
+    ]
+  },
+  "steps": [
+    "To two separate bowls, add the shredded cabbage and carrot ribbons. Add a pinch of salt and 0.5 tbsp rice vinegar to each. Massage the vinegar into the veg with your hands. Add a splash of water to the carrots. Set aside to quick-pickle.",
+    "Heat 1 tbsp oil in a pan over high heat. Add chicken mince, season with salt and pepper and leave to brown for 4–5 minutes.",
+    "Add soy sauce, garlic granules and honey. Continue to fry for about 3 more minutes until cooked and glossy. Set aside and cool.",
+    "Cook rice noodles as per packet instructions. Rinse with cold water. Toss with a little sesame oil, juice of half a lime, salt, pepper and half the coriander.",
+    "Assemble: pickled cabbage, pickled carrots, honey soy chicken, noodles, lime wedges and remaining coriander."
+  ],
+  "bulk_up": "Double to original 500g mince for 4 portions.",
+  "bulk_down": null,
+  "storage": "Fridge up to 3 days. Eat cold or at room temperature.",
+  "notes": "The quick-pickled veg is what makes this — the vinegar cuts through the richness of the chicken. Using a peeler on the carrots creates elegant ribbons. Great eaten cold straight from the fridge.",
+  "twin": {
+    "twin_id": "crunchy-thai-noodle-salad",
+    "twin_reason": "Both are rainbow-style noodle salad bowls with Asian-inspired dressings, quick-pickled vegetables and a marinated protein. Very similar format — great to alternate."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "creamy-charred-corn",
+  "name": "Creamy Charred Corn",
+  "source_account": "@emsbalance",
+  "source_url": "https://emsbalance.substack.com/p/ep-1-babe-on-a-budget-hosts",
+  "image": "images/recipes/creamy-charred-corn.jpg",
+  "servings": "4 as a side",
+  "time": "15 min",
+  "meal_type": [
+    "snack",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "summer",
+    "spring"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "gluten-free",
+    "quick",
+    "hosting",
+    "budget",
+    "girl-dinner",
+    "side"
+  ],
+  "series": "Babe on a Budget Hosts — EP 1",
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [],
+    "vegetables": [
+      "480ml frozen sweetcorn (can scale up easily)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp sour cream",
+      "1 tbsp mayonnaise",
+      "olive oil"
+    ],
+    "aromatics": [
+      "lime juice (generous squeeze)",
+      "fresh coriander"
+    ],
+    "pantry": [
+      "1-2 tsp smoked paprika",
+      "1 tsp chilli powder",
+      "tajin or chilli flakes (to top)",
+      "crumbled salad cheese (to top)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Fry sweetcorn in a little olive oil over medium-high heat.",
+    "Season with smoked paprika, chilli powder, salt and pepper.",
+    "Cook until the corn begins to char, stirring occasionally.",
+    "Remove from heat and mix through sour cream, mayonnaise and a generous squeeze of lime juice.",
+    "Top with fresh coriander, crumbled salad cheese and tajin or chilli flakes."
+  ],
+  "bulk_up": "Double or triple the corn — easily scales for a crowd.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh. Can be made ahead and reheated gently.",
+  "notes": "Mexican street corn (elote) inspired. Part of the Girls Night Mexican feast. Tajin adds a citrusy, slightly salty heat that chilli flakes alone can't replicate — worth buying if you don't have it. Also appears as a topping in the smoky sweet potato traybake (week 8 meal 4).",
+  "twin": {
+    "twin_id": "smoky-sweet-potato-halloumi-black-bean-traybake",
+    "twin_reason": "The creamy charred corn method is exactly the same — appears as a side dish here and as a topping in the traybake. Make a big batch and use it across both."
+  }
+}

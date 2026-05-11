@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meal Planner</title>
+    <link rel="stylesheet" href="branding.css">
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="index-recipies-section.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+    <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</nav>
+
+<div class="nav__overlay" id="navOverlay">
+    <a href="recipes.html" class="nav__overlay-link">Recipe archive</a>
+    <a href="planner.html" class="nav__overlay-link">Meal planner</a>
+    <a href="grocery.html" class="nav__overlay-link">Grocery list</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+
+    <!-- illustrations sit behind everything -->
+    <div class="hero__bg">
+    </div>
+
+    <!-- headline -->
+    <div class="hero__content">
+        <h1 class="hero__h1">
+            <span>Let's make something with</span>
+            <span class="hero__input-wrap" id="inputWrap">
+                <!-- pills get injected here by JS -->
+                <span class="hero__typed" id="typedText"></span><span class="hero__cursor">|</span>
+            </span>
+        </h1>
+    </div>
+
+    <!-- scroll prompt — hidden until first pill added -->
+    <div class="scroll-prompt" id="scrollPrompt">
+        <div class="scroll-prompt__inner">
+            <p class="scroll-prompt__text">scroll down for recipes with <em id="promptIngredients"></em></p>
+            <div class="scroll-prompt__chevron">
+                <svg width="28" height="12px" viewBox="0 0 28 16" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 2l12 12L26 2"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<div class="unknown-popup" id="unknownPopup">
+        we don't have that in our repertoire
+</div>
+<div class="hero__bg" id="heroBg"></div>
+
+
+<!-- RECIPE RESULTS SECTION -->
+<section class="recipes-section" id="recipesSection">
+    <div class="recipes-section__inner">
+
+        <div class="recipes-section__header">
+            <h2 class="recipes-section__heading" id="recipesHeading">
+            </h2>
+        </div>
+
+        <div class="recipes-grid" id="recipesGrid">
+            <!-- recipe cards injected by mealplan.js -->
+        </div>
+
+    </div>
+</section>
+
+<script src="data/data.js"></script>
+<script src="mealplan.js"></script>
+<script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "id": "reuben-sandwich",
+  "name": "Reuben Sandwich",
+  "original_title": "Reuben sandwich",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/kos/reuben-sandwich/",
+  "image": "images/recipes/reuben-sandwich.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "quick",
+    "girl-dinner",
+    "hosting"
+  ],
+  "method_note": "Recipe reconstructed from Matprat.no — URL fetch was blocked. Based on recipe name and standard Reuben technique.",
+  "ingredients": {
+    "protein": [
+      "150g pastrami or salt beef (thinly sliced)"
+    ],
+    "grains_and_carbs": [
+      "4 slices rye or sourdough bread"
+    ],
+    "vegetables": [
+      "sauerkraut (drained, handful)"
+    ],
+    "dairy_and_fats": [
+      "4 slices Swiss or Jarlsberg cheese",
+      "butter (for toasting)"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "3 tbsp mayo",
+      "1 tbsp ketchup",
+      "1 tsp Worcestershire sauce",
+      "splash of lemon juice (Russian dressing)"
+    ]
+  },
+  "steps": [
+    "Make Russian dressing: mix mayo, ketchup, Worcestershire sauce and lemon juice.",
+    "Layer pastrami, sauerkraut and cheese on 2 slices of bread. Spread Russian dressing on the other 2 slices. Press together.",
+    "Butter the outside of the sandwiches. Pan-fry over medium heat for 3–4 minutes per side until golden and cheese is melted."
+  ],
+  "bulk_up": "Scale by number of sandwiches.",
+  "bulk_down": null,
+  "storage": "Best eaten immediately.",
+  "notes": "Classic American deli sandwich. The key is the pan-fry in butter — it creates a crispy, melty result. Use Swiss, Jarlsberg or any meltable cheese. Thousand Island dressing can be used instead of Russian dressing.",
+  "twin": {
+    "twin_id": "biffsandwich",
+    "twin_reason": "Both are hearty meat sandwiches from Matprat. The Reuben is grilled with sauerkraut and Russian dressing; the beef sandwich is a simpler open-style."
+  }
+}

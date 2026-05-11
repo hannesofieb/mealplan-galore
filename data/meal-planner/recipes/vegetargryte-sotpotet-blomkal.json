@@ -1,0 +1,83 @@
+{
+  "id": "vegetargryte-sotpotet-blomkal",
+  "name": "Vegetable Stew with Sweet Potato, Cauliflower and Lentils",
+  "original_title": "Vegetargryte med søtpotet og blomkål",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/vegetargryte-med-sotpotet-og-blomkal/",
+  "image": "images/recipes/vegetargryte-sotpotet-blomkal.jpg",
+  "servings": "2",
+  "time": "45 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "high-protein",
+    "high-fibre",
+    "comfort",
+    "budget",
+    "meal-prep",
+    "freezer-friendly"
+  ],
+  "alternative_proteins": [
+    "add chicken thigh (diced)",
+    "add tinned chickpeas",
+    "add coconut yoghurt on top (vegan)"
+  ],
+  "ingredients": {
+    "protein": [
+      "80g red lentils"
+    ],
+    "grains_and_carbs": [
+      "basmati rice or naan (to serve)"
+    ],
+    "vegetables": [
+      "0.5 onion (diced)",
+      "2 garlic cloves (minced)",
+      "250g sweet potato (cubed)",
+      "1 carrot (sliced)",
+      "0.5 head cauliflower (in florets)",
+      "400g tinned chopped tomatoes"
+    ],
+    "dairy_and_fats": [
+      "200ml coconut milk",
+      "1 tbsp neutral oil"
+    ],
+    "aromatics": [
+      "1 tsp ginger (minced)",
+      "fresh coriander (to serve)"
+    ],
+    "pantry": [
+      "1.5 tsp garam masala",
+      "1 tsp cumin",
+      "1 tsp turmeric",
+      "0.5 tsp chilli flakes",
+      "200ml vegetable stock",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Fry onion in neutral oil until soft. Add garlic, ginger, garam masala, cumin, turmeric and chilli flakes. Cook for 2 minutes.",
+    "Add sweet potato, carrot and cauliflower. Stir to coat in spices.",
+    "Add red lentils, chopped tomatoes, coconut milk and stock. Stir well.",
+    "Bring to a boil then simmer for 25-30 minutes until vegetables are tender and lentils have dissolved into the sauce.",
+    "Season with salt and pepper. Serve with basmati rice or naan and fresh coriander."
+  ],
+  "bulk_up": "Double all quantities — freezes very well.",
+  "bulk_down": null,
+  "storage": "Fridge 4 days or freeze. One of the best batch-cook stews.",
+  "notes": "Garam masala is a warming Indian spice blend — not the same as curry powder. The lentils dissolve and thicken the stew as it cooks, no blending needed. Very similar to the peanut curry but without peanut butter — lighter and more Indian in character.",
+  "twin": {
+    "twin_id": "peanottcurry-sotpotet-blomkal",
+    "twin_reason": "Both are Trine's sweet potato and cauliflower curries. The peanut curry adds coconut milk and peanut butter for a Thai-inspired richness; this is an Indian-spiced lentil stew with garam masala."
+  }
+}

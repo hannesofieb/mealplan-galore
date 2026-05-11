@@ -1,0 +1,70 @@
+{
+  "id": "red-thai-noodle-soup",
+  "name": "Red Thai Noodle Soup",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DTkiMhECk4X/",
+  "image": "images/recipes/red-thai-noodle-soup.jpg",
+  "servings": "1",
+  "time": "10 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "quick",
+    "girl-dinner",
+    "asian-inspired",
+    "budget",
+    "flexible",
+    "ten-minute-baddies"
+  ],
+  "series": "Ten Minute Baddies — EP 1",
+  "flexibility_note": "This recipe is deliberately loose — use whatever you have. Any curry paste, any protein, any greens, any toppings. The method is the recipe.",
+  "ingredients": {
+    "protein": [
+      "1 egg (jammy boiled, optional)",
+      "gyozas or any cooked protein (optional)"
+    ],
+    "grains_and_carbs": [
+      "1 nest noodles"
+    ],
+    "vegetables": [
+      "tenderstem broccoli or any greens (optional)",
+      "kimchi (optional topping)"
+    ],
+    "dairy_and_fats": [
+      "150ml coconut milk",
+      "chilli oil (to serve)"
+    ],
+    "aromatics": [
+      "1 tsp minced ginger",
+      "1 tsp minced garlic"
+    ],
+    "pantry": [
+      "1 tsp red thai curry paste (or any curry paste you have)",
+      "0.5 cup water (approx — adjust for consistency)"
+    ]
+  },
+  "steps": [
+    "Fry red thai curry paste with minced ginger and garlic for 1–2 minutes.",
+    "If using gyozas: air fry separately at 180°C for 8 minutes until crispy.",
+    "Add 150ml coconut milk and half a cup of water. Whisk well to remove any lumps of curry paste. Add more or less water to reach your preferred consistency.",
+    "Add noodles and simmer for 4–5 minutes until cooked.",
+    "Transfer to a bowl and top with jammy boiled egg, tenderstem broccoli, kimchi and chilli oil — or whatever you have."
+  ],
+  "bulk_up": "Add more noodles, extra protein and more veg.",
+  "bulk_down": null,
+  "storage": "Best made fresh — noodles absorb the broth quickly.",
+  "notes": "Creator made this as a fridge/freezer clear-out meal. Any curry paste works. Toppings are fully flexible — mushrooms, peppers, any greens, any cooked protein all work. A true freestyle dish.",
+  "alternative_proteins": [
+    "chicken breast (poached)",
+    "prawns",
+    "beef strips"
+  ]
+}

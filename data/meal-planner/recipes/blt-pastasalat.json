@@ -1,0 +1,77 @@
+{
+  "id": "blt-pastasalat",
+  "name": "BLT Pasta Salad with Lemon Dressing",
+  "original_title": "BLT pastasalat – med bacon, tomater og sitrondressing",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/blt-pastasalat-med-bacon-tomater-og-sitrondressing/",
+  "image": "images/recipes/blt-pastasalat.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "quick",
+    "salad",
+    "pasta",
+    "girl-dinner",
+    "budget",
+    "summer",
+    "meal-prep"
+  ],
+  "scaling_note": "Original serves 4+. Scaled to 2 portions.",
+  "method_note": "Full recipe paywalled on Trinesmatblogg.no — visible: 350g pasta farfalle, olivenolje, sitron, majones. Method reconstructed from BLT pasta salad technique.",
+  "alternative_proteins": [
+    "chicken breast (grilled, sliced — skip the bacon)",
+    "smoked salmon instead of bacon"
+  ],
+  "ingredients": {
+    "protein": [
+      "100g bacon (cut into pieces, fried crispy)"
+    ],
+    "grains_and_carbs": [
+      "175g pasta (farfalle or other short pasta)"
+    ],
+    "vegetables": [
+      "150g cherry tomatoes (halved)",
+      "2 handfuls lettuce or romaine (roughly torn)",
+      "2 spring onions (sliced)"
+    ],
+    "dairy_and_fats": [
+      "50g mayo",
+      "1 tbsp extra virgin olive oil",
+      "1 tbsp crème fraîche or sour cream (optional)"
+    ],
+    "aromatics": [
+      "zest and juice of 0.5 lemon",
+      "fresh herbs (chives or parsley, chopped)"
+    ],
+    "pantry": [
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Cook pasta as per packet instructions. Drain and rinse with cold water to cool. Toss with olive oil to prevent sticking.",
+    "Fry bacon pieces until crispy. Drain on paper towels.",
+    "Make lemon dressing: mix mayo, lemon zest and juice, fresh herbs and a little crème fraîche. Season with salt and pepper.",
+    "Combine cooled pasta, cherry tomatoes, lettuce and spring onions in a large bowl.",
+    "Add the dressing and toss well. Top with crispy bacon pieces.",
+    "Serve immediately or refrigerate — keep bacon separate to maintain crunch."
+  ],
+  "bulk_up": "Double quantities for 4 portions — great for a summer gathering.",
+  "bulk_down": null,
+  "storage": "Keep dressing and bacon separate for meal prep. Dressed salad keeps 1 day. Rinsing the pasta with cold water prevents clumping.",
+  "notes": "BLT = Bacon, Lettuce, Tomato. The lemon dressing is lighter than a classic caesar — fresh and summery. Keep the bacon separate and add just before serving for maximum crunch.",
+  "twin": {
+    "twin_id": "chicken-caesar-pasta-salad",
+    "twin_reason": "Both are creamy-dressed pasta salads with a protein and fresh greens, designed for meal prep. BLT pasta uses bacon and a lemon mayo; the caesar version uses chicken meatballs and caesar dressing."
+  }
+}

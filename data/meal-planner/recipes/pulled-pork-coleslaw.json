@@ -1,0 +1,76 @@
+{
+  "id": "pulled-pork-coleslaw",
+  "name": "Pulled Pork with Coleslaw",
+  "original_title": "Pulled pork med coleslaw",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/gjester/pulled-pork-med-coleslaw/",
+  "image": "images/recipes/pulled-pork-coleslaw.jpg",
+  "servings": "4",
+  "time": "4-6 hours (slow cook) + 20 min prep",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "hosting",
+    "meal-prep",
+    "freezer-friendly"
+  ],
+  "alternative_proteins": [
+    "pulled chicken (thighs, much faster — 1.5 hrs)",
+    "pulled jackfruit (vegan version)"
+  ],
+  "ingredients": {
+    "protein": [
+      "800g-1kg pork shoulder"
+    ],
+    "grains_and_carbs": [
+      "burger buns or flatbreads"
+    ],
+    "vegetables": [
+      "0.25 white cabbage (shredded)",
+      "2 carrots (grated)",
+      "0.5 red onion (finely sliced)"
+    ],
+    "dairy_and_fats": [
+      "3 tbsp mayo",
+      "1 tsp apple cider vinegar"
+    ],
+    "aromatics": [
+      "juice of 0.5 lemon"
+    ],
+    "pantry": [
+      "2 tsp smoked paprika",
+      "1 tsp cumin",
+      "1 tsp garlic powder",
+      "1 tsp brown sugar",
+      "1 tsp salt",
+      "0.5 tsp chilli flakes",
+      "200ml BBQ sauce",
+      "100ml chicken stock",
+      "salt & pepper (for coleslaw)"
+    ]
+  },
+  "steps": [
+    "Mix spices (paprika, cumin, garlic powder, sugar, salt, chilli flakes). Rub all over the pork shoulder.",
+    "Place in a slow cooker with stock. Cook on low for 6 hours or high for 4 hours until falling apart.",
+    "Shred with two forks. Mix through BBQ sauce.",
+    "Make coleslaw: toss cabbage, carrot and red onion with mayo, apple cider vinegar, lemon juice, salt and pepper.",
+    "Serve pulled pork in buns or flatbreads with coleslaw."
+  ],
+  "bulk_up": "Already a larger batch — freeze extra pulled pork.",
+  "bulk_down": "Use 400g pork shoulder for 2 portions.",
+  "storage": "Pulled pork keeps in fridge 4 days or freezes very well. Coleslaw keeps 3 days.",
+  "notes": "The slow cooker method is very hands-off. Pulled pork is one of the best freezer staples — make a big batch and freeze in portions for quick weeknight dinners. Leftover pulled pork is excellent in tacos, burritos, on pizza or with rice.",
+  "twin": {
+    "twin_id": "smoky-bbq-bean-halloumi-burritos",
+    "twin_reason": "Both are smoky BBQ-flavoured meals served in flatbreads — pulled pork vs BBQ beans and halloumi. Great to do one meat and one veggie version across the week."
+  }
+}

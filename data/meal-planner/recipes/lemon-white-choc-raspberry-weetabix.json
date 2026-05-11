@@ -1,0 +1,60 @@
+{
+  "id": "lemon-white-choc-raspberry-weetabix",
+  "name": "Lemon, White Chocolate & Raspberry Weetabix Cheesecake",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DXgwzVFKRT3/",
+  "image": "images/recipes/lemon-white-choc-raspberry-weetabix.jpg",
+  "servings": "1",
+  "time": "5 min + overnight",
+  "meal_type": [
+    "breakfast",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "no-cook",
+    "high-protein",
+    "meal-prep",
+    "budget",
+    "girl-dinner",
+    "summer"
+  ],
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [
+      "2-3 weetabix"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "greek yoghurt (generous layer)",
+      "milk (splash, to soak weetabix)",
+      "white chocolate chips (to top)"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "lemon curd (mixed into yoghurt)",
+      "frozen raspberries (mixed in and on top)"
+    ]
+  },
+  "steps": [
+    "Add weetabix to a container and cover with a splash of milk. Leave to soak for a few minutes then press down to form a firm base.",
+    "Mix greek yoghurt with lemon curd and frozen raspberries. Stir and press together.",
+    "Spoon over the weetabix base.",
+    "Top with more frozen raspberries and white chocolate chips.",
+    "Refrigerate overnight."
+  ],
+  "bulk_up": "Make multiple containers — keeps for a few days in the fridge.",
+  "bulk_down": null,
+  "storage": "Fridge in lidded container up to 3 days. Can be prepped several days in advance.",
+  "notes": "Third flavour variation of the weetabix cheesecake series — combines elements of the lemon curd white chocolate version and the dark chocolate raspberry version. Creator calls it 'summer in a brekkie'. Frozen raspberries work better than fresh here — they release juice into the yoghurt as they thaw.",
+  "twin": {
+    "twin_id": "lemon-curd-white-chocolate-chia-pudding",
+    "twin_reason": "Both are lemon curd and white chocolate no-cook breakfast preps — weetabix base vs chia pudding base. Make both in the same batch prep session for variety across the week."
+  }
+}

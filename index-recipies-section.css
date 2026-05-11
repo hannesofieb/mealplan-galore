@@ -1,0 +1,204 @@
+/* ============================================================
+   RECIPES-SECTION.CSS — results section below hero
+   ============================================================ */
+
+/* hidden by default — locked until pantry has ingredients */
+.recipes-section {
+    min-height: 100vh;
+    background: var(--cream);
+    padding: 8vw 5vw;
+    position: relative;
+    z-index: 2;
+
+    /* hidden state */
+    display: none;
+    opacity: 0;
+    transition: opacity 0.6s ease;
+}
+
+/* revealed by JS when first ingredient is added */
+.recipes-section.visible {
+    display: block;
+    opacity: 1;
+}
+
+.recipes-section__inner {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.recipes-section {
+    min-height: 100vh;
+    background: var(--cream);
+    padding: 12vw 5vw 8vw;  /* more top padding */
+    position: relative;
+    z-index: 2;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+
+.recipes-section__heading {
+    font-family: var(--font-body);
+    font-style: normal;
+    font-weight: 400;
+    font-size: 3em;
+    color: var(--ink);
+    margin-bottom: 6vw;
+    line-height: 1.1;
+    text-align: center;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* "pick a base recipe..." part */
+.recipes-section__heading-suffix {
+    font-weight: 400;
+    color: var(--ink);
+}
+
+/* ingredient names — bold, colour coded */
+.heading-ingredient {
+    font-weight: 700;
+}
+
+.heading-ingredient--pr { color: var(--blue, #4a90e2); }
+.heading-ingredient--v  { color: var(--green,     #3d8a4e); }
+.heading-ingredient--gr { color: var(--orange,   #e8920a); }
+.heading-ingredient--d  { color: var(--blue,   #7ab3d4); }
+.heading-ingredient--h  { color: var(--green-dark,   #0c3d12); }
+.heading-ingredient--null { color: var(--brown, #2a1f16); }
+
+.recipes-section__heading em {
+    font-style: italic;
+    color: var(--coral);
+}
+
+/* ============================================================
+   RECIPE GRID
+   Auto-fill columns — as many as fit at 280px minimum.
+   Cards stretch to fill the row.
+   ============================================================ */
+
+.recipes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2px; /* tight gap — editorial feel */
+}
+
+/* ============================================================
+   RECIPE CARD
+   ============================================================ */
+
+.recipe-card {
+    background: white;
+    padding: 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    cursor: pointer;
+    transition: background 0.15s ease;
+    position: relative;
+    border: 1px solid var(--border, #e8e0d0);
+}
+
+.recipe-card:hover {
+    background: var(--cream);
+}
+
+.recipe-card__emoji {
+    font-size: 2.2rem;
+    flex-shrink: 0;
+    line-height: 1;
+    margin-top: 2px;
+}
+
+.recipe-card__body {
+    flex: 1;
+    min-width: 0; /* prevents text overflow */
+}
+
+.recipe-card__source {
+    font-size: 0.68rem;
+    font-weight: 500;
+    color: var(--ink-lighter, #a8a8a8);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 5px;
+}
+
+.recipe-card__name {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: clamp(1rem, 1.5vw, 1.3rem);
+    font-weight: 400;
+    color: var(--ink);
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.recipe-card__meta {
+    display: flex;
+    gap: 12px;
+    font-size: 0.72rem;
+    color: var(--ink-lighter, #a8a8a8);
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+/* matched ingredient tags */
+.recipe-card__matches {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.recipe-card__match-tag {
+    font-size: 0.65rem;
+    font-weight: 500;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--cream);
+    color: var(--coral);
+    border: 1px solid var(--coral);
+}
+
+/* add to plan button */
+.recipe-card__add {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1.5px solid var(--ink-lighter, #a8a8a8);
+    background: transparent;
+    color: var(--ink-lighter, #a8a8a8);
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    line-height: 1;
+}
+
+.recipe-card__add:hover {
+    border-color: var(--coral);
+    color: var(--coral);
+}
+
+.recipe-card__add--in-plan {
+    background: var(--coral);
+    border-color: var(--coral);
+    color: white;
+}
+
+/* empty state */
+.recipes-empty {
+    grid-column: 1 / -1;
+    padding: 60px 20px;
+    text-align: center;
+    color: var(--ink-lighter, #a8a8a8);
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.4rem;
+}

@@ -1,0 +1,71 @@
+{
+  "id": "pasta-med-entrecote-gorgonzola",
+  "name": "Pasta with Entrecôte and Gorgonzola",
+  "original_title": "Pasta med entrecôte og gorgonzola",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/kos/pasta-med-entrecote-og-gorgonzola/",
+  "image": "images/recipes/pasta-med-entrecote-gorgonzola.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "pasta",
+    "hosting",
+    "girl-dinner"
+  ],
+  "method_note": "Recipe reconstructed from Matprat.no — URL fetch was blocked. Based on recipe name and standard steak + blue cheese pasta technique.",
+  "alternative_proteins": [
+    "sirloin",
+    "chicken thigh (sliced)",
+    "pork tenderloin"
+  ],
+  "ingredients": {
+    "protein": [
+      "2 entrecôte steaks (about 150g each)"
+    ],
+    "grains_and_carbs": [
+      "200g pasta (tagliatelle or pappardelle work well)"
+    ],
+    "vegetables": [
+      "handful fresh spinach or rocket (optional)"
+    ],
+    "dairy_and_fats": [
+      "100ml double cream",
+      "75g gorgonzola (crumbled)",
+      "1 tbsp butter"
+    ],
+    "aromatics": [
+      "1 garlic clove (minced)",
+      "fresh parsley (to serve)"
+    ],
+    "pantry": [
+      "salt & pepper",
+      "pasta water (reserved)"
+    ]
+  },
+  "steps": [
+    "Cook pasta in well-salted water. Reserve a cup of pasta water. Drain.",
+    "Season steaks with salt and pepper. Pan-fry in butter over high heat — 2–3 min per side for medium-rare. Rest for 5 minutes then slice.",
+    "In the same pan over medium heat, add garlic and fry briefly. Add cream and let simmer for 2 minutes.",
+    "Crumble in gorgonzola and stir until melted. Thin with pasta water to desired consistency.",
+    "Toss pasta in the sauce. Top with sliced steak and fresh parsley."
+  ],
+  "bulk_up": null,
+  "bulk_down": "Use 1 steak for 1 generous portion.",
+  "storage": "Fridge in airtight container — steak is best sliced and kept separate. Reheat sauce gently.",
+  "notes": "A Norwegian dinner party classic — elegant but very simple. The gorgonzola sauce is powerful so a little goes a long way. Let the steak rest before slicing so the juices redistribute.",
+  "twin": {
+    "twin_id": "creamy-pasta-fennel-mushrooms-spinach-ham",
+    "twin_reason": "Both are rich, cream-based pasta dishes from Norwegian/Scandinavian creators featuring a premium protein. Steak and gorgonzola vs fennel and ham — same indulgent weeknight or hosting format."
+  }
+}

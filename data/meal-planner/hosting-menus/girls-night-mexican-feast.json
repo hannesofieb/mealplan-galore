@@ -1,0 +1,78 @@
+{
+  "id": "girls-night-mexican-feast",
+  "name": "Girls Night Mexican Feast",
+  "source_account": "@emsbalance",
+  "source_url": "https://emsbalance.substack.com/p/ep-1-babe-on-a-budget-hosts",
+  "image": "images/hosting-menus/girls-night-mexican-feast.jpg",
+  "serves": "4",
+  "total_cost": "£25.96 (including a bottle of wine, Tesco, prices vary)",
+  "occasion": "Girls night, casual dinner party, family style sharing",
+  "season": ["all"],
+  "series": "Babe on a Budget Hosts — EP 1",
+  "tags": ["vegetarian", "hosting", "mexican", "sharing", "budget", "girl-dinner"],
+  "wine_pairing": "Sauvignon Blanc — works with the zingy lime and salty halloumi",
+  "notes": "Family style — everything goes in the middle. Enchiladas go in the oven first, then make the corn and guac while they bake. Guac and chips can be served as a starter while guests arrive. Meal prep friendly — enchiladas reheat well the next day for lunches.",
+  "menu": [
+    {
+      "course": "starter / side",
+      "recipe_id": "guacamole-and-chips",
+      "notes": "Serve while enchiladas bake — keeps guests happy"
+    },
+    {
+      "course": "main",
+      "recipe_id": "halloumi-black-bean-enchiladas",
+      "notes": "The centrepiece — bakes for 25 minutes"
+    },
+    {
+      "course": "side",
+      "recipe_id": "creamy-charred-corn",
+      "notes": "Make while enchiladas are in the oven"
+    }
+  ],
+  "shopping_list": {
+    "protein": [
+      "2x 225g halloumi",
+      "400g tin black beans"
+    ],
+    "grains_and_carbs": [
+      "8 plain tortilla wraps",
+      "salted tortilla chips"
+    ],
+    "vegetables": [
+      "2 red onions",
+      "1 red bell pepper",
+      "baby plum tomatoes",
+      "2 avocados",
+      "frozen sweetcorn (1kg bag)"
+    ],
+    "dairy_and_fats": [
+      "mature cheddar",
+      "300ml soured cream",
+      "salad cheese",
+      "mayonnaise"
+    ],
+    "pantry": [
+      "400g tomato passata",
+      "2 limes",
+      "fresh coriander",
+      "jalapeños (optional)",
+      "tajin (optional)"
+    ],
+    "drinks": [
+      "1 bottle Sauvignon Blanc"
+    ]
+  },
+  "store_cupboard_staples": [
+    "minced garlic",
+    "smoked paprika",
+    "cayenne pepper",
+    "chilli powder",
+    "dried parsley",
+    "cumin",
+    "BBQ sauce",
+    "mayonnaise",
+    "salt & pepper",
+    "chilli flakes",
+    "olive oil"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "shredded-tofu-shawarma-kebabs",
+  "name": "Shredded Tofu Shawarma Kebabs",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DUS3Keeijm-/",
+  "image": "images/recipes/shredded-tofu-shawarma-kebabs.jpg",
+  "servings": "2",
+  "time": "45 min (30 min with shop-bought wraps)",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "meal-prep",
+    "budget",
+    "girl-dinner",
+    "air-fryer",
+    "spicy"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g extra firm tofu (grated)"
+    ],
+    "grains_and_carbs": [
+      "3-5 potatoes (sliced into chips)",
+      "150g plain flour (for homemade wraps)",
+      "75ml water (for wraps)",
+      "1 tsp butter or oil (for wraps)"
+    ],
+    "vegetables": [
+      "baby gem lettuce",
+      "small cucumber (sliced)",
+      "0.5 red onion (sliced)"
+    ],
+    "dairy_and_fats": [
+      "3 tbsp yoghurt",
+      "olive oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "1 tsp lemon juice",
+      "1 tsp dried mint"
+    ],
+    "pantry": [
+      "2-3 tsp shawarma seasoning",
+      "2 tsp smoked paprika",
+      "1 tsp onion granules",
+      "2 tsp mixed herbs",
+      "hot sauce (optional)",
+      "salt & pepper",
+      "pinch of salt (for wraps)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "For homemade wraps: knead together flour, water, butter or oil and a pinch of salt for around 3 minutes until a dough forms. Leave to rest.",
+    "Slice potatoes, drizzle with oil and season with smoked paprika, onion granules, mixed herbs, minced garlic, salt and pepper. Roast for 30 minutes, shaking halfway.",
+    "Press moisture out of tofu then grate it. Drizzle with olive oil and season with shawarma seasoning. Air fry for 10–15 minutes until crispy.",
+    "Make yoghurt dressing: mix yoghurt, lemon juice, dried mint, salt and pepper. Chop salad ingredients.",
+    "Roll out rested dough portions and cook for a couple of minutes each side in a hot dry pan — they're ready when they start to bubble.",
+    "Layer everything into wraps with a generous amount of yoghurt dressing and optional hot sauce. Wrap up and enjoy."
+  ],
+  "bulk_up": "Double the tofu. Plenty of potatoes and salad in this shop already. Scale wraps with 2 parts flour to 1 part water.",
+  "bulk_down": null,
+  "storage": "Keep all elements separate for leftovers. Reheat chips and tofu in the air fryer before assembling.",
+  "notes": "Grating the tofu rather than cubing it gives a shredded meat-like texture that takes on the shawarma seasoning really well. Homemade wraps add 15 minutes but are worth it — or just buy them. Leftover wraps from this recipe feed directly into meal 4 (spicy fajita tray bake nachos).",
+  "twin": {
+    "twin_id": "piri-piri-nandos-flatbreads",
+    "twin_reason": "Both are wrap-format meals with a spiced protein, yoghurt dressing and fresh salad. Tofu shawarma vs halloumi piri piri — same structure, great to alternate."
+  },
+  "alternative_proteins": [
+    "chicken thigh (shredded)",
+    "lamb mince",
+    "beef mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "roasted-halloumi-veg-chickpea-couscous-salad",
+  "name": "Roasted Halloumi, Veg & Chickpea Giant Couscous Salad",
+  "source_account": "@sophiethenutritionist",
+  "source_url": "https://www.instagram.com/p/DVHDZTFjI1h/",
+  "image": "images/recipes/roasted-halloumi-veg-chickpea-couscous-salad.jpg",
+  "servings": "2",
+  "time": "35 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "meal-prep",
+    "girl-dinner",
+    "hosting",
+    "budget"
+  ],
+  "scaling_note": "Original makes 3–4. Scaled to 2. Double for meal prep or hosting.",
+  "method_note": null,
+  "alternative_proteins": [
+    "chicken breast (cubed, roasted)",
+    "tofu (extra firm, roasted)",
+    "feta instead of halloumi"
+  ],
+  "ingredients": {
+    "protein": [
+      "225g halloumi (torn into pieces)",
+      "0.5 jar chickpeas (drained and patted dry)"
+    ],
+    "grains_and_carbs": [
+      "just under half a batch giant couscous (approx 65g dry)"
+    ],
+    "vegetables": [
+      "1.5 courgettes (cut into chunks)",
+      "1 red onion (cut into chunks)",
+      "2 peppers (cut into chunks)",
+      "7-8 cherry tomatoes"
+    ],
+    "dairy_and_fats": [
+      "4 tbsp homemade hummus (to make dressing)",
+      "1 tbsp olive oil",
+      "1 tbsp honey",
+      "greek yoghurt (optional to serve)"
+    ],
+    "aromatics": [
+      "juice of 0.5 lemon",
+      "fresh coriander (roughly chopped, to serve)",
+      "1 tbsp extra virgin olive oil (for dressing)"
+    ],
+    "pantry": [
+      "3 tbsp rose harissa paste",
+      "1 tbsp zaatar",
+      "0.25 tsp fine sea salt",
+      "1 tbsp lemon juice (for dressing)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C fan.",
+    "Add courgettes, red onion, peppers, cherry tomatoes, chickpeas and torn halloumi to a large roasting tray.",
+    "Mix the harissa, olive oil, honey, zaatar and salt in a small bowl. Drizzle over the tray and toss well to coat everything.",
+    "Roast for 30 minutes, stirring halfway, until halloumi is golden and veg is tender.",
+    "Cook giant couscous according to packet instructions.",
+    "Stir together hummus, lemon juice and extra virgin olive oil to make a quick dressing.",
+    "Add cooked couscous to the tray, squeeze over lemon and mix well. Divide between containers.",
+    "Finish with a drizzle of hummus dressing and fresh coriander."
+  ],
+  "bulk_up": "Double all quantities for 4 portions.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container up to 3–4 days. Eat cold or reheat without the halloumi (re-pan-fry fresh for best texture).",
+  "notes": "Part of a packed lunch meal prep plan by Sophie Gastman RNutr. Giant couscous (Israeli couscous/pearl couscous) holds up much better than regular couscous in the fridge — won't go soggy. The halloumi carries over from the same shopping list as the kofta bowls.",
+  "twin": {
+    "twin_id": "natures-multivitamin-salad",
+    "twin_reason": "Both are hearty, meal-prep-friendly salads with a grain base and roasted vegetables. Couscous vs quinoa, halloumi vs chickpeas as the hero protein."
+  }
+}

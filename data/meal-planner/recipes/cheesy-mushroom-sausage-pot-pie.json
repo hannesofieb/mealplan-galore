@@ -1,0 +1,79 @@
+{
+  "id": "cheesy-mushroom-sausage-pot-pie",
+  "name": "Cheesy Mushroom & Sausage Pot Pie",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DQl9yBGivt9/",
+  "image": "images/recipes/cheesy-mushroom-sausage-pot-pie.jpg",
+  "servings": "2-4",
+  "time": "30-40 min",
+  "meal_type": "dinner",
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "vegetarian",
+    "comfort",
+    "bake",
+    "meal-prep",
+    "budget"
+  ],
+  "ingredients": {
+    "protein": [
+      "6 sausages"
+    ],
+    "grains_and_carbs": [
+      "1 tiger bread baton",
+      "4-5 white potatoes (optional, for mash)"
+    ],
+    "vegetables": [
+      "1 white onion",
+      "300g mushrooms",
+      "tenderstem broccoli (side)"
+    ],
+    "dairy_and_fats": [
+      "1.5 tbsp crème fraîche",
+      "handful mature cheddar (grated)",
+      "1 tbsp oil",
+      "milk & butter (for mash, optional)"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "fresh parsley"
+    ],
+    "pantry": [
+      "1 veggie stock cube",
+      "2 tsp wholegrain mustard",
+      "1 tsp mixed herbs",
+      "1 tsp cornflour",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 180°C.",
+    "Sweat down diced onion and garlic in oil until soft.",
+    "Remove skins from veggie sausages and roll the meat into balls. Add to the onion mix and brown off.",
+    "Add sliced mushrooms and cook until soft. Season with mixed herbs, salt and pepper.",
+    "Add veggie stock cube with 200–300ml water, wholegrain mustard and crème fraîche. Bring to a simmer.",
+    "Once beginning to thicken, add a handful of grated cheddar. If needed, mix cornflour with a little water and slowly add until desired consistency.",
+    "Transfer to a baking dish. Top with torn tiger bread, a drizzle of olive oil and more cheddar.",
+    "Bake for 15 minutes until golden.",
+    "For the broccoli side: air fry with chilli and salt, or boil and toss with salt and pepper.",
+    "For mash: cube potatoes and boil until soft. Mash with milk, butter, salt and pepper until smooth."
+  ],
+  "bulk_up": "Go bigger on the sides — more mash or broccoli.",
+  "bulk_down": "Fewer sausages, save the rest for a sausage sandwich the next day.",
+  "storage": "Fridge up to 3 days. Reheat topping in air fryer and mushroom mix in microwave to keep the crunch.",
+  "notes": "Cornflour is optional — only needed if the sauce needs thickening quickly.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "alternative_proteins": [
+    "chicken thigh",
+    "bacon lardons",
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

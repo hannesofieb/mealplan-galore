@@ -1,0 +1,72 @@
+{
+  "id": "one-pot-mushroom-lentil-lasagne",
+  "name": "One Pot Mushroom & Lentil Lasagne",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DRwqGVNCphu/",
+  "image": "images/recipes/one-pot-mushroom-lentil-lasagne.jpg",
+  "servings": "2-3",
+  "time": "30-40 min",
+  "meal_type": "dinner",
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "comfort",
+    "one-pot",
+    "meal-prep",
+    "freezer-friendly",
+    "budget"
+  ],
+  "ingredients": {
+    "protein": [
+      "400g lentils (drained and rinsed)"
+    ],
+    "grains_and_carbs": [
+      "6-7 dried lasagne sheets"
+    ],
+    "vegetables": [
+      "4-5 small shallots",
+      "300g mushrooms"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp crème fraîche",
+      "handful mature cheddar (grated)",
+      "1 tbsp oil"
+    ],
+    "aromatics": [
+      "2 tsp minced garlic",
+      "handful fresh parsley"
+    ],
+    "pantry": [
+      "1 veggie stock cube",
+      "1 tsp dried parsley",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Slice shallots and mushrooms and fry in olive oil until soft.",
+    "Season with minced garlic, dried parsley, salt and pepper.",
+    "Add drained and rinsed lentils and fresh parsley. Mix well.",
+    "Add veggie stock cube with 300ml boiling water. Mix well.",
+    "Break up lasagne sheets and add to the pan. Add around 250ml more water to cover the sheets.",
+    "Pop the lid on and cook for 10–12 minutes. Keep mixing with a fork and separate the sheets as they cook — they will stick.",
+    "Stir through crème fraîche and a handful of grated cheddar.",
+    "Top with more cheddar and grill for 5–10 minutes until golden and crisp."
+  ],
+  "bulk_up": "Serve with garlic baguette and veggies to stretch across more portions.",
+  "bulk_down": null,
+  "storage": "Fridge in an airtight container. Can freeze 1–2 portions.",
+  "notes": "Keep a close eye on the lasagne sheets — stir and separate frequently with a fork or they will clump together. One-pot means less washing up.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "alternative_proteins": [
+    "beef mince",
+    "lamb mince",
+    "chicken mince",
+    "pork mince",
+    "turkey mince"
+  ]
+}

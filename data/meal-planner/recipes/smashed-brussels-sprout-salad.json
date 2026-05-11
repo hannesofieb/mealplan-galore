@@ -1,0 +1,74 @@
+{
+  "id": "smashed-brussels-sprout-salad",
+  "name": "Smashed Brussels Sprout Salad",
+  "source_account": "@faithsfresh",
+  "source_url": "https://www.instagram.com/p/DFwWNc5p687/",
+  "image": "images/recipes/smashed-brussels-sprout-salad.jpg",
+  "servings": "2",
+  "time": "45 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "gluten-free",
+    "hosting",
+    "girl-dinner",
+    "budget",
+    "salad",
+    "side"
+  ],
+  "alternative_proteins": [
+    "add crispy bacon lardons on top",
+    "add grilled chicken breast (sliced)",
+    "add a soft-boiled egg",
+    "add crispy chickpeas"
+  ],
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [],
+    "vegetables": [
+      "400g Brussels sprouts (ends cut off, loose leaves removed)"
+    ],
+    "dairy_and_fats": [
+      "60ml mayo",
+      "60ml plain greek yoghurt",
+      "olive oil (for roasting)"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "juice of 0.25 lemon",
+      "60ml red onion (finely diced, about 0.25 of a small onion)",
+      "2 tbsp fresh dill (chopped)",
+      "2 tbsp fresh chives (chopped, plus extra to top)"
+    ],
+    "pantry": [
+      "garlic powder (for roasting)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Bring a large pot of water to the boil. Add Brussels sprouts and boil for 10 minutes or until completely fork-tender.",
+    "Drain and rinse with cold water to stop cooking. Pat thoroughly dry.",
+    "Transfer to an oiled baking sheet. Use the bottom of a jar or cup to firmly smash each sprout.",
+    "Drizzle generously with olive oil, garlic powder, salt and pepper.",
+    "Roast at 220°C for 30 minutes until crispy. Optional: grill for 2–3 minutes at the end for extra crispiness — watch closely.",
+    "Make the dressing: combine mayo, yoghurt, lemon juice, minced garlic, diced red onion, dill and chives. Mix well. Refrigerate for 10 minutes.",
+    "Once sprouts are done, toss with the dressing and serve immediately. Top with extra dill and chives."
+  ],
+  "bulk_up": "Use 600-800g Brussels sprouts for 4 portions.",
+  "bulk_down": null,
+  "storage": "Sprouts lose crispness quickly once dressed — dress just before serving. Dressing keeps in fridge 3 days.",
+  "notes": "The smash technique maximises surface area for crispiness — don't skip patting them dry before smashing. Works as a dinner side or a light dinner with bread. The dressing is essentially a lighter caesar-style — very good.",
+  "twin": {
+    "twin_id": "sticky-cauliflower-wings",
+    "twin_reason": "Both are roasted cruciferous vegetables with a bold, creamy dipping sauce — smashed Brussels vs sticky cauliflower. Great to serve alongside each other for a vegetable-forward dinner or hosting spread."
+  }
+}

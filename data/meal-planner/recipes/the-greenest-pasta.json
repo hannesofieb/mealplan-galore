@@ -1,0 +1,79 @@
+{
+  "id": "the-greenest-pasta",
+  "name": "The Greenest Pasta",
+  "source_account": "@faithsfresh",
+  "source_url": "https://www.instagram.com/p/DEQ9nlxJpaP/",
+  "image": "images/recipes/the-greenest-pasta.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan-adaptable",
+    "high-protein",
+    "pasta",
+    "quick",
+    "girl-dinner",
+    "budget"
+  ],
+  "alternative_proteins": [
+    "add grilled chicken on top",
+    "add crispy chickpeas",
+    "add soft-boiled egg",
+    "use white beans instead of cannellini for variation"
+  ],
+  "ingredients": {
+    "protein": [
+      "120g cannellini beans (drained)"
+    ],
+    "grains_and_carbs": [
+      "200g pasta of choice"
+    ],
+    "vegetables": [
+      "1 head kale (blanched)",
+      "2 large handfuls fresh spinach (blanched)",
+      "1 large handful fresh basil"
+    ],
+    "dairy_and_fats": [
+      "45g parmesan or vegetarian hard cheese (grated, plus extra to serve)",
+      "2 tbsp olive oil (plus extra to serve)"
+    ],
+    "aromatics": [
+      "2 garlic cloves",
+      "juice of 1 lemon (plus extra squeeze to serve)"
+    ],
+    "pantry": [
+      "50g almonds or cashews",
+      "1 tsp salt",
+      "0.5 tsp black pepper",
+      "80ml pasta water (reserved, plus more as needed)",
+      "red pepper flakes (to serve)"
+    ]
+  },
+  "steps": [
+    "Blanch kale and spinach in boiling salted water for 2 minutes. Drain and squeeze out as much water as possible — the drier the better.",
+    "Cook pasta as per packet instructions. Reserve at least 160ml of pasta water before draining.",
+    "Add blanched greens to a blender with almonds or cashews, garlic, salt, pepper, parmesan, lemon juice, olive oil and 80ml of pasta water.",
+    "Blend until completely smooth. Add more pasta water if needed to help blend.",
+    "Add cannellini beans and pulse briefly — you want them mostly blended but with some texture.",
+    "Toss pasta with the green sauce. Add more pasta water if the sauce needs loosening.",
+    "Serve topped with extra parmesan, a squeeze of lemon and red pepper flakes."
+  ],
+  "bulk_up": "More pasta and scale the sauce — add a little more pasta water to stretch it.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Sauce may thicken — loosen with a splash of pasta water when reheating.",
+  "notes": "Blanching the greens before blending removes bitterness and gives the sauce its vibrant green colour. The cannellini beans add protein and creaminess without any dairy. The pasta water is essential — it emulsifies the sauce beautifully. Creator uses chickpea pasta for extra protein.",
+  "twin": {
+    "twin_id": "green-goddess-pistachio-pesto-beans",
+    "twin_reason": "Both are vibrant green dishes built around blended greens and legumes — kale and cannellini pasta vs pistachio pesto white beans. The pasta is a more filling main; the beans are a lighter, scoopable dish."
+  }
+}

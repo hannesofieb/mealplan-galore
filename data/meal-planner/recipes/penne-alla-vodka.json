@@ -1,0 +1,74 @@
+{
+  "id": "penne-alla-vodka",
+  "name": "Penne alla Vodka",
+  "original_title": "Penne alla vodka",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/rask/penne-alla-vodka/",
+  "image": "images/recipes/penne-alla-vodka.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "pasta",
+    "comfort",
+    "quick",
+    "girl-dinner",
+    "hosting"
+  ],
+  "alternative_proteins": [
+    "add crispy pancetta or bacon lardons",
+    "add Italian sausage",
+    "keep vegetarian as is"
+  ],
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [
+      "200g penne"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "100ml double cream",
+      "30g parmesan (grated)",
+      "2 tbsp olive oil",
+      "1 tbsp butter"
+    ],
+    "aromatics": [
+      "3 garlic cloves (minced)",
+      "0.5 tsp chilli flakes"
+    ],
+    "pantry": [
+      "2 tbsp vodka",
+      "2 tbsp tomato paste",
+      "200g passata or crushed tomatoes",
+      "salt & pepper",
+      "fresh basil (to serve)"
+    ]
+  },
+  "steps": [
+    "Cook penne in well-salted water. Reserve a cup of pasta water. Drain.",
+    "Fry garlic and chilli flakes in olive oil and butter for 1–2 minutes.",
+    "Add tomato paste and cook for 1 minute.",
+    "Pour in vodka and let it cook off for 30 seconds.",
+    "Add passata and simmer for 5–7 minutes until slightly reduced.",
+    "Stir in cream and a splash of pasta water. Simmer for 2 more minutes.",
+    "Add pasta and toss to coat. Add parmesan and toss again.",
+    "Serve with fresh basil and extra parmesan."
+  ],
+  "bulk_up": "More pasta and more sauce — easy to scale for hosting.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Add a splash of cream or pasta water when reheating.",
+  "notes": "A TikTok classic now on Matprat. The vodka burns off during cooking — it just helps emulsify the sauce and heighten the tomato flavour. Can omit the vodka and the recipe still works. Add pancetta or bacon lardons to make it non-vegetarian.",
+  "twin": {
+    "twin_id": "hot-honey-harissa-pasta",
+    "twin_reason": "Both are rich, creamy tomato pasta sauces with a quick weeknight method. Vodka sauce is mellow and indulgent; harissa pasta is spicy and bolder. Same comfort format."
+  }
+}

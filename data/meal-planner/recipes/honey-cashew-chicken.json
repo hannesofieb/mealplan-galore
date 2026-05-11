@@ -1,0 +1,84 @@
+{
+  "id": "honey-cashew-chicken",
+  "name": "Honey Cashew Chicken",
+  "source_account": "@emmapetersen",
+  "source_url": "https://www.instagram.com/p/DU5_7YfiLZt/",
+  "image": "images/recipes/honey-cashew-chicken.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "asian-inspired",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "hosting"
+  ],
+  "scaling_note": "Original serves 4 — scaled to 2 portions. Double back to original for hosting.",
+  "alternative_proteins": [
+    "tofu (pressed, sliced thin)",
+    "pork strips",
+    "beef strips",
+    "prawns"
+  ],
+  "ingredients": {
+    "protein": [
+      "325g chicken breast (cut into very thin strips)",
+      "handful cashews"
+    ],
+    "grains_and_carbs": [
+      "rice of choice (to serve)"
+    ],
+    "vegetables": [
+      "0.5 onion (cut into chunks)",
+      "0.5 red bell pepper (cut into chunks)",
+      "0.5 green bell pepper (cut into chunks)",
+      "spring onions (to serve, optional)"
+    ],
+    "dairy_and_fats": [
+      "neutral oil"
+    ],
+    "aromatics": [
+      "0.5 thumb-sized piece ginger (minced)",
+      "1 large garlic clove (minced)"
+    ],
+    "pantry": [
+      "1 tbsp dark soy sauce (for chicken marinade)",
+      "1 tbsp cornflour",
+      "0.5 tsp white pepper",
+      "salt",
+      "1 tbsp dark soy sauce (for glaze)",
+      "1 tbsp light soy sauce (for glaze)",
+      "0.5 tbsp honey (for glaze)",
+      "0.5 tbsp rice vinegar (for glaze)",
+      "0.5 tsp fish sauce (for glaze, optional)",
+      "sesame seeds (to serve, optional)"
+    ]
+  },
+  "steps": [
+    "Mix all glaze ingredients together in a small bowl and set aside.",
+    "Toss chicken strips with dark soy sauce, then coat in cornflour, white pepper and a good pinch of salt.",
+    "Heat a drizzle of oil in a wok or large frying pan over high heat. Toast cashews for 2–3 minutes until golden. Remove and set aside.",
+    "Re-oil the pan and add chicken. Separate any clumps with tongs. Fry for 5–6 minutes until golden and cooked through. Remove from pan.",
+    "Re-oil again. Add onion and cook for 2–3 minutes until softening. Add peppers and ginger, stir-fry for 4–5 minutes. Add garlic and cook for 30 seconds.",
+    "Return chicken and cashews to the pan. Pour over the glaze and toss everything until sticky and glossy.",
+    "Serve over rice with spring onions and sesame seeds."
+  ],
+  "bulk_up": "Double all quantities to serve 4 — the original recipe. Great for hosting.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Reheat in wok or microwave. Works well cold as a lunch.",
+  "notes": "Original recipe claims 52g protein per serving (at 4 servings). Cornflour coating on the chicken is what creates the glossy, restaurant-style finish — don't skip. High heat throughout is essential. Fish sauce in the glaze is optional but adds depth.",
+  "twin": {
+    "twin_id": "teriyaki-tofu-noodle-bowls",
+    "twin_reason": "Both are sticky, glazed Asian-inspired dishes with a soy-based sweet sauce — honey cashew chicken vs teriyaki tofu. Same takeaway energy, different protein."
+  }
+}

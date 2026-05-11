@@ -1,0 +1,90 @@
+{
+  "id": "crunchy-thai-noodle-salad",
+  "name": "Crunchy Creamy Thai Noodle Salad",
+  "source_account": "@eatsmoreplants.no",
+  "source_url": "https://www.instagram.com/p/DOB7dY_jJTl/",
+  "image": "images/recipes/crunchy-thai-noodle-salad.jpg",
+  "servings": "2",
+  "time": "40 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "high-protein",
+    "gluten-free",
+    "salad",
+    "girl-dinner",
+    "hosting",
+    "budget"
+  ],
+  "scaling_note": "Original serves 4-5. Scaled to 2 portions. Double for hosting.",
+  "alternative_proteins": [
+    "chicken breast (grilled, sliced)",
+    "prawns",
+    "shrimp",
+    "salmon (flaked)"
+  ],
+  "ingredients": {
+    "protein": [
+      "150g extra firm tofu (cubed)"
+    ],
+    "grains_and_carbs": [
+      "100g rice noodles"
+    ],
+    "vegetables": [
+      "50g green kale (massaged)",
+      "0.25 red cabbage (shredded)",
+      "1.5 carrots (julienned or grated)",
+      "0.5 yellow bell pepper (sliced)",
+      "0.5 red bell pepper (sliced)",
+      "2 stalks green onion (sliced)",
+      "small handful fresh coriander"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp sesame oil (for massaging kale)",
+      "0.5 tbsp sesame oil (for dressing)"
+    ],
+    "aromatics": [
+      "1.5 garlic cloves (for dressing)",
+      "1.5 tbsp fresh ginger (chopped, for dressing)",
+      "juice of 1.5 limes"
+    ],
+    "pantry": [
+      "0.5 tbsp sriracha (for tofu)",
+      "2 tbsp soy sauce (for tofu)",
+      "3 tbsp maple syrup or honey (for dressing)",
+      "2.5 tbsp peanut butter (for dressing)",
+      "3 tbsp soy sauce (for dressing)",
+      "2.5 tbsp orange juice (fresh, for dressing)",
+      "0.5 tbsp sriracha (for dressing)",
+      "0.25 cup peanuts (roughly chopped)",
+      "lime (to serve)"
+    ]
+  },
+  "steps": [
+    "Cube tofu and toss with soy sauce and sriracha. Bake at 200°C for 30 minutes until golden brown.",
+    "Cook rice noodles according to packet instructions.",
+    "Chop all salad vegetables. Massage kale with lime juice and sesame oil until tender.",
+    "Make the dressing: blend maple syrup, sesame oil, sriracha, ginger, garlic, orange juice, peanut butter, lime juice and soy sauce until smooth.",
+    "Assemble: combine all salad ingredients and noodles in a large bowl.",
+    "Pour half the dressing over the salad and toss. Save the rest for serving.",
+    "Top with baked tofu and peanuts. Serve with extra lime and remaining dressing."
+  ],
+  "bulk_up": "Double back to original quantities for 4-5 portions — great for a sharing dinner.",
+  "bulk_down": null,
+  "storage": "Keep dressing and tofu separate. Dressed salad and noodles keep 1 day.",
+  "notes": "Massaging the kale with lime juice is essential — it tenderises the tough leaves. Blending the dressing gives a much smoother, more emulsified result than whisking. Use only half the dressing when tossing — serve the rest on the side. Inspired by Thai flavours but not traditional.",
+  "twin": {
+    "twin_id": "dumpling-salad-peanut-dressing",
+    "twin_reason": "Both are substantial Asian-inspired noodle or dumpling salads with a creamy peanut-based dressing and lots of fresh crunchy vegetables. Great to alternate week to week."
+  }
+}

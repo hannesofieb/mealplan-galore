@@ -1,0 +1,85 @@
+{
+  "id": "crispy-rice-salad-peanut-dressing",
+  "name": "Crispy Rice Salad with Peanut Dressing",
+  "source_account": "@mydarr",
+  "source_url": "https://www.instagram.com/p/DYAdRC1R4pS/",
+  "image": "images/recipes/crispy-rice-salad-peanut-dressing.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "quick",
+    "girl-dinner",
+    "hosting",
+    "asian-inspired",
+    "summer",
+    "salad"
+  ],
+  "alternative_proteins": [
+    "chicken breast",
+    "tofu (pressed and cubed)",
+    "salmon (flaked)",
+    "tuna",
+    "edamame only (vegan)"
+  ],
+  "ingredients": {
+    "protein": [
+      "240ml cooked shrimp (or protein of choice)"
+    ],
+    "grains_and_carbs": [
+      "240ml cold cooked rice (day-old for best texture)"
+    ],
+    "vegetables": [
+      "240ml cucumber (thinly sliced)",
+      "1 avocado (sliced)",
+      "0.5 cup edamame (cooked, shelled)",
+      "1-2 green onions (thinly sliced)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp chilli oil (for rice)",
+      "0.5 tbsp toasted sesame oil (for dressing)"
+    ],
+    "aromatics": [
+      "2 garlic cloves (finely minced, for dressing)",
+      "fresh coriander or mint (optional)",
+      "lime wedges (to serve)"
+    ],
+    "pantry": [
+      "1 tsp soy sauce (for rice)",
+      "1 tbsp soy sauce (for dressing)",
+      "0.5 cup peanut butter",
+      "1 tbsp rice vinegar",
+      "1 tbsp honey or maple syrup",
+      "1-2 tbsp warm water (to loosen dressing)",
+      "sesame seeds (to serve)"
+    ]
+  },
+  "staple_notes": "The following are assumed pantry/fridge staples you likely already have: soy sauce, chilli oil, sesame oil, garlic, honey. Buy fresh: shrimp (or chosen protein), cucumber, avocado, green onions, edamame, peanut butter (if not stocked), rice vinegar, coriander or mint.",
+  "steps": [
+    "Toss cold cooked rice with chilli oil and soy sauce. Spread in a thin even layer on parchment paper.",
+    "Air fry at 200°C for 14–18 minutes until deep golden and crispy at the edges. (Or oven-bake at 220°C for 20–25 minutes.)",
+    "Make the peanut dressing: whisk peanut butter, rice vinegar, soy sauce, honey, sesame oil and minced garlic. Add warm water slowly until creamy and pourable. Taste — should be salty, sweet, tangy and nutty. Adjust with lime juice or honey.",
+    "Combine all salad ingredients in a large bowl.",
+    "Fold in crispy rice last so it stays crunchy.",
+    "Drizzle dressing over the top. Finish with fresh herbs, sesame seeds and a squeeze of lime."
+  ],
+  "bulk_up": "More rice and more protein — dressing scales easily.",
+  "bulk_down": "Half quantities for 1 portion.",
+  "storage": "Keep crispy rice separate — add just before eating or it goes soggy. Dressed salad keeps in fridge for 1 day.",
+  "notes": "Day-old rice is essential for the crispy texture — fresh rice is too moist. Add the rice last and eat fairly quickly once assembled. Creator's recipe serves 2. Shrimp can be swapped for any protein.",
+  "twin": {
+    "twin_id": "crispy-baked-rice-chicken-salad",
+    "twin_reason": "Both are crispy baked rice salad bowls with bold Asian-inspired dressings and fresh toppings. The gochujang version uses a spicy soy base; this one uses a creamy peanut dressing."
+  }
+}

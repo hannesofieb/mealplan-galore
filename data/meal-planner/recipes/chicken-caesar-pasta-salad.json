@@ -1,0 +1,79 @@
+{
+  "id": "chicken-caesar-pasta-salad",
+  "name": "Chicken Caesar Pasta Salad",
+  "source_account": "@beatthebudget",
+  "source_url": "https://www.instagram.com/p/DN0wj2UULH-/",
+  "image": "images/recipes/chicken-caesar-pasta-salad.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "meal-prep",
+    "quick",
+    "girl-dinner",
+    "budget"
+  ],
+  "scaling_note": "Original makes 4 lunch portions. Scaled to 2 (dinner + 1 leftover lunch). Double for meal prep.",
+  "nutrition_per_portion": {
+    "calories": "568 kcal",
+    "protein": "33g",
+    "fat": "28g",
+    "carbs": "43g"
+  },
+  "alternative_proteins": [
+    "beef mince (meatballs)",
+    "pork mince (meatballs)",
+    "lamb mince (meatballs)",
+    "tofu (crumbled)"
+  ],
+  "ingredients": {
+    "protein": [
+      "250g chicken mince"
+    ],
+    "grains_and_carbs": [
+      "100g pasta"
+    ],
+    "vegetables": [
+      "0.5 red onion (thinly sliced)",
+      "0.5 bag kale",
+      "125g cherry tomatoes (halved)"
+    ],
+    "dairy_and_fats": [
+      "75g caesar salad dressing or caesar dip",
+      "fry spray or oil"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "0.5 tsp garlic granules",
+      "0.5 tsp onion granules",
+      "salt & pepper",
+      "100ml water (to loosen dressing)"
+    ]
+  },
+  "steps": [
+    "Mix garlic granules, onion granules, salt and pepper into the chicken mince. Form into 12 small meatballs.",
+    "Heat a pan over medium-high heat with a little oil. Add meatballs and leave to brown for 3–4 minutes. Stir and continue frying for 5 more minutes. Set aside to cool.",
+    "Add a little oil and a pinch of salt to the kale. Massage with your hands for 1–2 minutes until it softens.",
+    "Cook pasta as per packet instructions, or overcook by 1 minute. Rinse with cold water until cool.",
+    "In a large bowl, loosen the caesar dressing with 50ml water and season with lots of pepper.",
+    "Add kale, pasta, cherry tomatoes, red onion and meatballs. Stir well to combine.",
+    "Serve immediately or divide into containers and eat cold — stores in fridge up to 3 days."
+  ],
+  "bulk_up": "Double back to original 500g mince and 200g pasta for 4 portions.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight containers up to 3 days. Eat cold.",
+  "notes": "Kale is used instead of lettuce to prevent sogginess — massaging is essential. If you prefer lettuce, keep it separate and mix in just before eating. Rinsing the pasta with cold water stops it cooking further and prevents it from sticking.",
+  "twin": {
+    "twin_id": "winter-caesar-slaw-cannellini-beans",
+    "twin_reason": "Both are caesar-style salads with a substantial protein element — chicken meatballs vs cannellini beans. One is a warm-weather pasta salad, the other a hearty winter slaw."
+  }
+}

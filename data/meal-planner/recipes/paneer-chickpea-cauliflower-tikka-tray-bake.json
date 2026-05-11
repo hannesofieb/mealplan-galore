@@ -1,0 +1,87 @@
+{
+  "id": "paneer-chickpea-cauliflower-tikka-tray-bake",
+  "name": "Paneer, Chickpea & Cauliflower Tikka Tray Bake",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DUQS6WsCvla/",
+  "image": "images/recipes/paneer-chickpea-cauliflower-tikka-tray-bake.jpg",
+  "servings": "3",
+  "time": "35 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "gluten-free",
+    "tray-bake",
+    "curry",
+    "meal-prep",
+    "freezer-friendly",
+    "budget",
+    "girl-dinner"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 block paneer (cubed)",
+      "200g chickpeas (drained)"
+    ],
+    "grains_and_carbs": [
+      "1 packet microwave rice (or 100g dry rice)"
+    ],
+    "vegetables": [
+      "0.5 head cauliflower (small florets)",
+      "1 red onion (diced)"
+    ],
+    "dairy_and_fats": [
+      "300-400ml coconut milk",
+      "2 tbsp yoghurt (to serve)"
+    ],
+    "aromatics": [
+      "1 tsp minced ginger",
+      "1 tsp minced garlic",
+      "1 tsp chilli flakes",
+      "1 tsp dried parsley",
+      "2-3 tbsp tikka paste"
+    ],
+    "pantry": [
+      "200g chopped tomatoes",
+      "1 tbsp mango chutney (optional)",
+      "oil"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "Chop cauliflower into small florets — keep them small for even cooking.",
+    "Add to a baking dish along with diced red onion, cubed paneer and chickpeas.",
+    "Drizzle with oil. Add minced ginger and garlic, chilli flakes, tikka paste, coconut milk and chopped tomatoes. Mix well.",
+    "Cover with foil and bake for 15–20 minutes.",
+    "Remove, give everything a mix and add more coconut milk or a splash of water if needed.",
+    "Remove foil and return to the oven for a further 10–15 minutes until cauliflower is soft.",
+    "Stir through cooked rice.",
+    "Serve with yoghurt, mango chutney and dried parsley."
+  ],
+  "bulk_up": "Add extra veggies or more rice.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Add a splash of coconut milk before reheating to keep it saucy. If freezing, keep rice and yoghurt separate.",
+  "notes": "Make the cauliflower pieces smaller than you think — they take longer than expected. Leftover half cauliflower can be used for sticky cauliflower wings. Creator always has mango chutney kicking around — worth keeping as a pantry staple.",
+  "twin": {
+    "twin_id": "harissa-paneer-sweet-potato-tray-bake",
+    "twin_reason": "Both are paneer-led tray bakes with a spiced sauce and a yoghurt-based topping. Different flavour profiles — tikka vs harissa — but the same easy oven method."
+  },
+  "alternative_proteins": [
+    "chicken thigh",
+    "lamb",
+    "prawns",
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

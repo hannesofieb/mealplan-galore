@@ -1,0 +1,81 @@
+{
+  "id": "masala-baked-beans",
+  "name": "Masala Baked Beans on Sourdough",
+  "source_account": "@sophiethenutritionist",
+  "source_url": "https://www.instagram.com/p/DQ4jTIKjLuk/",
+  "image": "images/recipes/masala-baked-beans.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "breakfast",
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "high-protein",
+    "high-fibre",
+    "quick",
+    "one-pot",
+    "girl-dinner",
+    "budget",
+    "breakfast",
+    "ten-minute-baddies"
+  ],
+  "alternative_proteins": [
+    "add a fried egg on top (creator's recommendation)",
+    "add chorizo (non-vegan)",
+    "add crumbled paneer"
+  ],
+  "ingredients": {
+    "protein": [
+      "570g jar white beans (with their liquid)"
+    ],
+    "grains_and_carbs": [
+      "sourdough bread (to serve, buttered)"
+    ],
+    "vegetables": [
+      "1 onion (diced)",
+      "1 green chilli (diced)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp oil"
+    ],
+    "aromatics": [
+      "3 garlic cloves (minced)"
+    ],
+    "pantry": [
+      "0.5 tsp cumin seeds",
+      "0.5 heaped tsp garam masala",
+      "2 tsp tomato paste",
+      "1 tin chopped tomatoes (400g)",
+      "0.5 tsp salt",
+      "0.25 tsp sugar",
+      "splash of water (if needed)"
+    ]
+  },
+  "steps": [
+    "Heat oil in a pan. Fry cumin seeds until fragrant.",
+    "Add diced onion with a pinch of salt. Cook until soft.",
+    "Add minced garlic and green chilli. Cook for another few minutes.",
+    "Add tomato paste and garam masala. Cook out for 1 minute — add a splash of water if it looks dry.",
+    "Add white beans (plus their bean liquid from the jar) and chopped tomatoes. Mix well.",
+    "Add salt and sugar. Simmer for about 5 minutes.",
+    "Taste and adjust seasoning.",
+    "Serve on buttered sourdough. Top with a fried egg if desired."
+  ],
+  "bulk_up": "Use 2 jars of beans for 4 portions — freezes well.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container up to 4 days. Reheat in pan or microwave.",
+  "notes": "Creator serves this on sourdough with a fried egg and their mum's mint chutney — the mint chutney detail is a lovely touch if you have access to it. The bean liquid from the jar adds body and depth — don't drain. Using a jar of beans rather than a tin gives more beans and better liquid. Genuinely 15 minutes.",
+  "twin": {
+    "twin_id": "smoky-red-pepper-butterbean-chilli",
+    "twin_reason": "Both are spiced one-pot bean dishes on toast or grains — masala white beans for brunch/dinner, smoky butterbean chilli for a heartier meal. Great to alternate across the week."
+  }
+}

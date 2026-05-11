@@ -1,0 +1,88 @@
+{
+  "id": "chicken-roasted-squash-chilli",
+  "name": "Chicken & Roasted Squash Chilli",
+  "source_account": "@sophiethenutritionist",
+  "source_url": "https://sophiethenutritionist.substack.com/p/2-packed-lunch",
+  "image": "images/recipes/chicken-roasted-squash-chilli.jpg",
+  "servings": "2",
+  "time": "45 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "comfort",
+    "meal-prep",
+    "freezer-friendly",
+    "girl-dinner",
+    "budget"
+  ],
+  "scaling_note": "Original makes 3–4. Scaled to 2. Double for meal prep or hosting.",
+  "method_note": "Full method is behind a paid Substack subscription. Ingredients sourced from the visible shopping list. Method reconstructed from dish type and standard technique.",
+  "alternative_proteins": [
+    "beef mince",
+    "turkey mince",
+    "plant-based mince",
+    "lentils (vegan version)"
+  ],
+  "ingredients": {
+    "protein": [
+      "250g chicken mince"
+    ],
+    "grains_and_carbs": [
+      "rice or pitta (to serve, optional)"
+    ],
+    "vegetables": [
+      "300g butternut squash (cubed)",
+      "1 pepper (diced)",
+      "0.5 onion (diced)",
+      "1 stick celery (diced)",
+      "1 fresh chilli (optional)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp olive oil",
+      "greek yoghurt (to serve)"
+    ],
+    "aromatics": [
+      "1 garlic clove (minced)",
+      "juice of 0.5 lime",
+      "fresh coriander (to serve)"
+    ],
+    "pantry": [
+      "1 tin chopped tomatoes",
+      "0.5 tin black beans (drained)",
+      "0.5 tin kidney beans (drained)",
+      "1 tbsp tomato paste",
+      "1 tsp smoked paprika",
+      "1 tsp ground cumin",
+      "1 tsp ground coriander",
+      "salt & pepper",
+      "rose harissa (to taste)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C. Cube butternut squash, toss in olive oil and season with salt, pepper and smoked paprika. Roast for 25–30 minutes until golden and soft.",
+    "Meanwhile, fry diced onion, pepper and celery in olive oil until soft. Add garlic and cook for 2 minutes.",
+    "Add chicken mince and cook through, breaking up as it cooks.",
+    "Add tomato paste, rose harissa, cumin and ground coriander. Stir and cook for 1 minute.",
+    "Add chopped tomatoes, drained black beans and kidney beans. Season with salt and pepper. Bring to a boil then simmer for 15–20 minutes.",
+    "Stir in roasted squash and a squeeze of lime.",
+    "Serve with greek yoghurt, fresh coriander and optional rice or pitta."
+  ],
+  "bulk_up": "Double all quantities — freezes very well.",
+  "bulk_down": null,
+  "storage": "Fridge up to 4 days or freeze. Reheats brilliantly in microwave.",
+  "notes": "Part of a packed lunch meal prep plan by Sophie Gastman RNutr. The roasted squash adds a sweet, caramelised element that elevates a standard chilli. Rose harissa adds a complex heat — start with 1 tsp and adjust. Great freezer meal.",
+  "twin": {
+    "twin_id": "mixed-bean-chilli-halloumi-garlic-bread",
+    "twin_reason": "Both are hearty bean chilli dishes with bold spicing. This one adds roasted squash and chicken; the BOAB version uses halloumi and two types of beans. Same comfort food category."
+  }
+}

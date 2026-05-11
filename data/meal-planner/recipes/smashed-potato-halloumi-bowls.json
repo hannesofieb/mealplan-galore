@@ -1,0 +1,84 @@
+{
+  "id": "smashed-potato-halloumi-bowls",
+  "name": "Smashed Potato & Halloumi Bowls",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DW8vANNKA5Z/",
+  "image": "images/recipes/smashed-potato-halloumi-bowls.jpg",
+  "servings": "2",
+  "time": "35-40 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "gluten-free",
+    "comfort",
+    "budget",
+    "girl-dinner",
+    "air-fryer",
+    "spicy"
+  ],
+  "ingredients": {
+    "protein": [
+      "225g halloumi (sliced)"
+    ],
+    "grains_and_carbs": [
+      "2 large potatoes (cubed)"
+    ],
+    "vegetables": [
+      "baby gem lettuce (sliced)",
+      "0.5 cucumber (diced)",
+      "pickled red onions (from meal 2, or shop-bought)"
+    ],
+    "dairy_and_fats": [
+      "2 tbsp yoghurt",
+      "2 tbsp olive oil"
+    ],
+    "aromatics": [
+      "0.5 tsp dried mint"
+    ],
+    "pantry": [
+      "1 tbsp peri peri sauce",
+      "2 tsp garlic granules",
+      "2 tsp smoked paprika",
+      "1 tsp dried parsley",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Cut potatoes into cubes and boil for 15–20 minutes until soft.",
+    "Drain and place on a baking tray. Crush each piece with the back of a glass.",
+    "Drizzle with olive oil and season with garlic granules, salt, pepper, dried parsley and smoked paprika.",
+    "Air fry for around 20 minutes until crispy.",
+    "Pan fry sliced halloumi until golden brown on each side.",
+    "Make tzatziki-style dressing: mix yoghurt, dried mint, grated cucumber and salt and pepper.",
+    "Slice lettuce and remaining cucumber.",
+    "Layer everything into a bowl: smashed potatoes, halloumi, lettuce, cucumber.",
+    "Top with peri peri sauce and pickled red onions."
+  ],
+  "bulk_up": "More potatoes and more salad.",
+  "bulk_down": null,
+  "storage": "Store each element separately. Reheat potatoes and halloumi before assembling with fresh salad.",
+  "notes": "Crushing the boiled potatoes before air frying gives maximum surface area for crispiness — don't skip this step. Pickled red onions carry over from meal 2. Creator describes the halloumi here as tasting like holiday.",
+  "twin": {
+    "twin_id": "piri-piri-nandos-flatbreads",
+    "twin_reason": "Both are halloumi-led bowls with peri peri sauce, a yoghurt dressing and fresh salad. Flatbread format vs smashed potato bowl — same flavour world, different format."
+  },
+  "alternative_proteins": [
+    "chicken thigh",
+    "lamb cutlets",
+    "pulled pork",
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

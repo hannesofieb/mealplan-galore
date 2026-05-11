@@ -1,0 +1,80 @@
+{
+  "id": "pulled-chicken-tomatsalat-mais-paprikasalat",
+  "name": "Pulled Chicken with Tomato Salad and Corn and Pepper Salad",
+  "original_title": "Pulled chicken med tomatsalat og mais- og paprikasalat",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/pulled-chicken-med-tomatsalat-og-mais-og-paprikasalat/",
+  "image": "images/recipes/pulled-chicken-tomatsalat-mais-paprikasalat.jpg",
+  "servings": "4",
+  "time": "2 hours",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "hosting",
+    "meal-prep",
+    "freezer-friendly",
+    "spicy"
+  ],
+  "scaling_note": "Uses a whole chicken — serves 4. Leftover pulled chicken is excellent in rice bowls, tacos or sandwiches all week.",
+  "alternative_proteins": [
+    "chicken thighs only (faster — 1 hr)",
+    "pork shoulder (pulled pork method)"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 whole chicken (approx. 1.5kg)"
+    ],
+    "grains_and_carbs": [
+      "tortillas or flatbreads (to serve)"
+    ],
+    "vegetables": [
+      "200g cherry tomatoes (halved, for tomato salad)",
+      "handful fresh coriander (for tomato salad)",
+      "sweetcorn (tinned or fresh, for corn salad)",
+      "0.5 red pepper (diced, for corn salad)"
+    ],
+    "dairy_and_fats": [
+      "chipotle sauce or BBQ sauce (to mix with pulled chicken)",
+      "sour cream (to serve)",
+      "1 tbsp butter (for corn salad)"
+    ],
+    "aromatics": [
+      "fresh coriander (to serve)",
+      "lime (to serve)"
+    ],
+    "pantry": [
+      "0.5-1 tsp flaked salt",
+      "2 tsp smoked paprika",
+      "1 tsp garlic powder",
+      "1 tsp cumin",
+      "1 tsp chipotle paste or chilli flakes",
+      "juice of 1 lime (for tomato salad)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Rub whole chicken with flaked salt and the spice mix. Place in a deep lidded pot.",
+    "Cook in oven at 170°C with lid on for 90 minutes, then remove lid and cook for 20-30 more minutes until golden and completely tender.",
+    "Remove chicken and shred all the meat with two forks. Mix with the chipotle pan juices from the bottom of the pot.",
+    "Make tomato salad: combine halved cherry tomatoes with chopped coriander and lime juice.",
+    "Make corn and pepper salad: fry sweetcorn and diced red pepper in butter until lightly charred. Season.",
+    "Serve pulled chicken in tortillas with tomato salad, corn salad, sour cream and extra lime."
+  ],
+  "bulk_up": "Already serves 4 from a whole chicken. Freeze leftover pulled chicken in portions.",
+  "bulk_down": "Use 2 chicken thighs (500g) for 2 portions — reduce oven time to 45-60 min.",
+  "storage": "Pulled chicken keeps in fridge 4 days or freeze. Great for multiple meals.",
+  "notes": "The whole chicken cooked in a lidded pot creates incredibly tender, juicy pulled meat. The chipotle sauce that forms in the bottom of the pot is the key flavour element — don't pour it away. Perfect Friday night dinner.",
+  "twin": {
+    "twin_id": "spicy-pulled-pork-syltet-rodlok-chipotlemajones",
+    "twin_reason": "Both are Trine's slow-cooked pulled meat dishes with chipotle-style flavouring and Mexican-inspired accompaniments — pulled chicken vs pulled pork."
+  }
+}

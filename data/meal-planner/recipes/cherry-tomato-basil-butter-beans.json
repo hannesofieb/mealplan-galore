@@ -1,0 +1,79 @@
+{
+  "id": "cherry-tomato-basil-butter-beans",
+  "name": "One-Pot Cherry Tomato & Basil Butter Beans",
+  "source_account": "@minaelles",
+  "source_url": "https://www.instagram.com/p/DBj_c2Bi5Xn/",
+  "image": "images/recipes/cherry-tomato-basil-butter-beans.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "high-protein",
+    "high-fibre",
+    "one-pot",
+    "quick",
+    "girl-dinner",
+    "budget"
+  ],
+  "alternative_proteins": [
+    "add grilled chicken breast on top",
+    "add crispy halloumi",
+    "white beans or chickpeas instead of butter beans"
+  ],
+  "ingredients": {
+    "protein": [
+      "2 tins butter beans (400g each, drained — reserve 160ml for sauce)"
+    ],
+    "grains_and_carbs": [
+      "toasted bread (to serve)"
+    ],
+    "vegetables": [
+      "500g cherry tomatoes",
+      "bunch of fresh basil leaves"
+    ],
+    "dairy_and_fats": [
+      "150g soft tofu (for sauce)",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "5-6 garlic cloves (peeled and minced)"
+    ],
+    "pantry": [
+      "0.25 cup nutritional yeast",
+      "0.5 tsp salt",
+      "1 tbsp lemon juice",
+      "0.5 cup water"
+    ]
+  },
+  "steps": [
+    "Heat olive oil in a non-stick pan over medium-low heat. Add minced garlic, stirring often for a few minutes.",
+    "Add cherry tomatoes. Stir often until they blister.",
+    "Drain butter beans, setting aside 160ml for the sauce.",
+    "Once tomatoes have blistered, gently press with the back of a wooden spoon until they pop.",
+    "Blend approximately 1/3 of the cherry tomatoes, the 160ml of reserved butter beans, nutritional yeast, soft tofu, salt, lemon juice and water until smooth and creamy.",
+    "Add remaining butter beans to the pan with the remaining cherry tomatoes.",
+    "Pour in the blended sauce. Bring to a simmer.",
+    "Roughly chop basil and add to the pan, saving some for the top.",
+    "Remove from heat. Top with remaining basil. Serve with toasted bread."
+  ],
+  "bulk_up": "Use 3 tins of butter beans and more tomatoes for 4 portions.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Reheat in pan or microwave.",
+  "notes": "The blended sauce using soft tofu and butter beans creates a creamy, protein-rich base without any dairy. Nutritional yeast adds a slightly cheesy, umami depth — don't skip it if you have it. Blending part of the beans into the sauce is the key technique. From creator's '10 recipes to make you fall in love with beans' series.",
+  "twin": {
+    "twin_id": "creamy-asparagus-butterbeans",
+    "twin_reason": "Both are creamy one-pot butterbean dishes served with crusty bread — one uses fresh cream and asparagus, this one uses a blended tofu sauce with cherry tomatoes. Vegan vs vegetarian, same cosy format."
+  }
+}

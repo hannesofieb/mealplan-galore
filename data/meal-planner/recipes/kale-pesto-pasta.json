@@ -1,0 +1,76 @@
+{
+  "id": "kale-pesto-pasta",
+  "name": "Kale Pesto Pasta",
+  "source_account": "@faithsfresh",
+  "source_url": "https://www.instagram.com/p/C9vytLWpAM6/",
+  "image": "images/recipes/kale-pesto-pasta.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan-adaptable",
+    "high-protein",
+    "pasta",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "ten-minute-baddies"
+  ],
+  "alternative_proteins": [
+    "add grilled chicken breast (sliced)",
+    "add crispy tofu",
+    "add salmon (flaked)",
+    "add cannellini beans for a vegan protein"
+  ],
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [
+      "200g pasta of choice (chickpea pasta for extra protein)"
+    ],
+    "vegetables": [
+      "1 head kale (blanched)"
+    ],
+    "dairy_and_fats": [
+      "60ml olive oil",
+      "60g parmesan (grated, plus extra to serve)",
+      "60ml silken tofu (about 0.5 block)"
+    ],
+    "aromatics": [
+      "3 garlic cloves",
+      "juice of 1 lemon"
+    ],
+    "pantry": [
+      "65g cashews",
+      "1 tsp salt",
+      "pasta water (reserved, to help blend and loosen)",
+      "drizzle of olive oil (to serve)",
+      "red pepper flakes (to serve)"
+    ]
+  },
+  "steps": [
+    "Blanch kale in boiling water for 2 minutes. Drain and squeeze out as much water as possible.",
+    "Cook pasta as per packet instructions. Reserve a generous cup of pasta water before draining.",
+    "Add 240ml blanched kale to a blender with cashews, garlic, salt, olive oil, lemon juice and silken tofu.",
+    "Blend until smooth. Add pasta water gradually to help blend and loosen.",
+    "Add grated parmesan and season with salt and pepper. Blend once more briefly.",
+    "Toss the cooked pasta with the kale pesto. Add more pasta water if needed.",
+    "Serve topped with a drizzle of olive oil and red pepper flakes."
+  ],
+  "bulk_up": "More pasta — the pesto makes enough for 3-4 portions easily.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Pesto keeps 3 days. Add pasta water when reheating.",
+  "notes": "Very similar to the Greenest Pasta but this version uses silken tofu as the creamy base instead of cannellini beans — gives a slightly silkier result. The kale blanching step is essential for colour and flavour. Works as a great sauce for meal-prepped pasta across the week.",
+  "twin": {
+    "twin_id": "the-greenest-pasta",
+    "twin_reason": "Both are blended kale pasta sauces with nuts and lemon. The Greenest Pasta uses cannellini beans; this uses silken tofu — same concept, slightly different texture and protein source."
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "gochujang-sticky-rice-bowls",
+  "name": "Gochujang Sticky Rice Bowls",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DXZBoI3q37s/",
+  "image": "images/recipes/gochujang-sticky-rice-bowls.jpg",
+  "servings": "1",
+  "time": "10 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "asian-inspired",
+    "ten-minute-baddies"
+  ],
+  "alternative_proteins": [
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince",
+    "tofu (crumbled)",
+    "chicken breast (diced)"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 serving mince (approx 80-100g)"
+    ],
+    "grains_and_carbs": [
+      "1 packet microwave sticky rice"
+    ],
+    "vegetables": [
+      "cucumber (diced)",
+      "0.5 avocado",
+      "1 tbsp kimchi",
+      "tenderstem broccoli (optional)",
+      "peas or edamame (optional)"
+    ],
+    "dairy_and_fats": [
+      "1 tsp oil"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "1 tsp gochujang paste",
+      "1 tsp tomato paste",
+      "1 tsp honey",
+      "kewpie mayo (to serve)",
+      "sriracha mayo (to serve)",
+      "1 tbsp crispy fried onions",
+      "sesame seeds (to serve)"
+    ]
+  },
+  "steps": [
+    "Heat oil in a saucepan. Add gochujang paste and tomato paste. Fry for 1 minute.",
+    "Add mince and a splash of water. Bring to a simmer and cook for 7–8 minutes until mince is cooked and water has cooked off.",
+    "Stir in honey right at the end.",
+    "Microwave sticky rice as per packet instructions.",
+    "Assemble bowl: sticky rice, gochujang mince, diced cucumber, avocado, kimchi.",
+    "Top with kewpie mayo, sriracha mayo, crispy fried onions and sesame seeds."
+  ],
+  "bulk_up": "Double the mince and use 2 rice packets.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh. Mince can be made ahead and reheated.",
+  "notes": "Genuinely 10 minutes if using microwave rice. A great use-up for leftover gochujang paste from BOAB week 7. Kimchi is not optional if you have it — adds a crucial fermented tang. Kewpie mayo is noticeably better than standard mayo here if you can get it. Creator also loves adding tenderstem broccoli and edamame.",
+  "twin": {
+    "twin_id": "sausage-gochujang-pasta",
+    "twin_reason": "Both use gochujang as the base flavour — one a quick rice bowl with mince, one a pasta dish with sausage. Great way to use up a jar of gochujang across two meals."
+  }
+}

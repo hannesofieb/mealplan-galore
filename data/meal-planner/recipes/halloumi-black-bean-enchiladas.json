@@ -1,0 +1,94 @@
+{
+  "id": "halloumi-black-bean-enchiladas",
+  "name": "Halloumi & Black Bean Enchiladas",
+  "source_account": "@emsbalance",
+  "source_url": "https://emsbalance.substack.com/p/ep-1-babe-on-a-budget-hosts",
+  "image": "images/recipes/halloumi-black-bean-enchiladas.jpg",
+  "servings": "4",
+  "time": "40 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "comfort",
+    "hosting",
+    "meal-prep",
+    "budget",
+    "spicy",
+    "bake"
+  ],
+  "series": "Babe on a Budget Hosts — EP 1",
+  "alternative_proteins": [
+    "chicken thigh (shredded)",
+    "pulled pork",
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "2x 225g halloumi blocks (cubed)",
+      "400g black beans (drained)"
+    ],
+    "grains_and_carbs": [
+      "8 plain tortilla wraps"
+    ],
+    "vegetables": [
+      "2 red onions (thinly sliced, reserve some for salsa)",
+      "1 red bell pepper (thinly sliced)",
+      "baby plum tomatoes (for salsa)"
+    ],
+    "dairy_and_fats": [
+      "150g mature cheddar (grated)",
+      "sour cream (to serve)",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "2 tsp minced garlic (split between filling and sauce)",
+      "fresh coriander (to serve)"
+    ],
+    "pantry": [
+      "400g tomato passata",
+      "2 tsp smoked paprika (split)",
+      "1 tsp cayenne pepper",
+      "1 tsp chilli powder (split)",
+      "1 tsp cumin",
+      "1 tsp dried parsley",
+      "2 tbsp BBQ sauce (split)",
+      "chilli flakes (to serve)",
+      "salt & pepper",
+      "jalapeños (to serve, optional)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 180°C.",
+    "Slice red onions and bell pepper into thin strips. Soften in olive oil.",
+    "Add 1 heaped tsp minced garlic, 2 tsp smoked paprika, 1 tsp cayenne, 1 tsp chilli powder, 1 tsp cumin and 1 tsp dried parsley. Fry for 1–2 minutes.",
+    "Add cubed halloumi and drained black beans. Season with salt and pepper.",
+    "Add 100–150ml passata and 1 tbsp BBQ sauce. Bring to a simmer.",
+    "In a separate jug, mix remaining passata with 1 tsp minced garlic, 1 tsp smoked paprika, 1 tsp chilli powder, 1 tbsp BBQ sauce and salt and pepper to make the enchilada sauce.",
+    "Split the halloumi filling between all 8 wraps. Roll tightly and place in a baking dish.",
+    "Pour the enchilada sauce over the top. Cover generously with grated cheddar.",
+    "Bake for 25 minutes.",
+    "Dice baby plum tomatoes and mix with remaining red onion, olive oil, chilli flakes and salt and pepper to make a quick salsa.",
+    "Serve with sour cream, guacamole, salsa, jalapeños and fresh coriander."
+  ],
+  "bulk_up": null,
+  "bulk_down": "Make half the quantity — the filling freezes well before rolling.",
+  "storage": "Fridge in airtight container. Reheat in oven or microwave.",
+  "notes": "Part of the Girls Night Mexican feast — serve alongside creamy charred corn and guac and chips. The enchilada sauce is key — don't skip the separate jug mix, it's what creates the classic baked topping. Do not be shy with the cheddar.",
+  "twin": {
+    "twin_id": "smoky-bbq-bean-halloumi-burritos",
+    "twin_reason": "Both are halloumi and bean dishes wrapped in tortillas with a smoky spice blend. Burritos are pan-fried individually; enchiladas are baked in a dish covered in sauce and cheese — same ingredients, very different result."
+  }
+}

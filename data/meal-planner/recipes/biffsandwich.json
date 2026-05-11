@@ -1,0 +1,67 @@
+{
+  "id": "biffsandwich",
+  "name": "Beef Sandwich",
+  "original_title": "Biffsandwich",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/sunn/biffsandwich/",
+  "image": "images/recipes/biffsandwich.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "hosting"
+  ],
+  "method_note": "Recipe reconstructed from Matprat.no — URL fetch was blocked. Based on recipe name and standard Norwegian home cooking technique.",
+  "alternative_proteins": [
+    "chicken breast (grilled)",
+    "pork fillet"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g beef strips or thin beef steaks"
+    ],
+    "grains_and_carbs": [
+      "4 slices bread (ciabatta, baguette or regular bread)"
+    ],
+    "vegetables": [
+      "lettuce",
+      "tomato (sliced)",
+      "red onion (sliced)"
+    ],
+    "dairy_and_fats": [
+      "butter or mayo"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "salt & pepper",
+      "mustard (optional)",
+      "hot sauce (optional)"
+    ]
+  },
+  "steps": [
+    "Season beef strips with salt and pepper. Pan-fry in butter over high heat for 2–3 minutes until cooked through.",
+    "Toast or warm the bread.",
+    "Assemble: bread, mayo or butter, lettuce, tomato, beef, red onion. Add mustard or hot sauce to taste."
+  ],
+  "bulk_up": "More beef and more bread — easy to scale for hosting.",
+  "bulk_down": null,
+  "storage": "Best assembled fresh.",
+  "notes": "A classic Norwegian-style beef sandwich. Can be made with leftover cooked beef. Good with béarnaise sauce or a garlic aioli if you have it.",
+  "twin": {
+    "twin_id": "reuben-sandwich",
+    "twin_reason": "Both are hearty meat sandwiches from Matprat. The Reuben is more complex with sauerkraut and Russian dressing; the beef sandwich is simpler and quicker."
+  }
+}

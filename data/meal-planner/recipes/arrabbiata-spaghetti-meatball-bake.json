@@ -1,0 +1,84 @@
+{
+  "id": "arrabbiata-spaghetti-meatball-bake",
+  "name": "Arrabbiata Spaghetti & Meatball Bake",
+  "source_account": "@emsbalance",
+  "source_url": "https://emsbalance.substack.com/p/week-8-babe-on-a-budget",
+  "image": "images/recipes/arrabbiata-spaghetti-meatball-bake.jpg",
+  "servings": "3-4",
+  "time": "35 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "pasta",
+    "comfort",
+    "bake",
+    "spicy",
+    "meal-prep",
+    "budget",
+    "girl-dinner"
+  ],
+  "alternative_proteins": [
+    "beef meatballs",
+    "pork meatballs",
+    "lamb meatballs",
+    "chicken meatballs",
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "380g meatballs (frozen, cooked from frozen)"
+    ],
+    "grains_and_carbs": [
+      "250g spaghetti"
+    ],
+    "vegetables": [
+      "1 red onion (diced)",
+      "2 red chillies (diced, adjust to taste)"
+    ],
+    "dairy_and_fats": [
+      "125g mozzarella (torn)",
+      "1 tbsp oil"
+    ],
+    "aromatics": [
+      "2 tsp garlic",
+      "handful fresh basil"
+    ],
+    "pantry": [
+      "400g cherry tomatoes in tomato juice (or chopped tomatoes)",
+      "1 tsp sugar",
+      "salt & pepper",
+      "chilli flakes (to finish)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 180°C.",
+    "Cook spaghetti as per packet instructions. Drain and set aside, reserving 240ml of pasta water.",
+    "Fry diced red onion in oil until soft. Add diced red chilli and garlic. Cook for 2 minutes.",
+    "Add meatballs and cherry tomatoes with around 100ml water. Add sugar and season generously with salt and pepper.",
+    "Bring to a boil and simmer for 5–10 minutes.",
+    "Stir through fresh basil before adding cooked spaghetti and a little pasta water. Mix well.",
+    "Transfer to a baking dish and top with torn mozzarella.",
+    "Bake for 12–15 minutes until cheese is golden and bubbling.",
+    "Finish with black pepper and chilli flakes."
+  ],
+  "bulk_up": null,
+  "bulk_down": "Remove half the meatball mix before adding spaghetti — freeze that half for another meal.",
+  "storage": "Fridge in airtight container. Reheat in microwave until piping hot.",
+  "notes": "Meatballs cook from frozen directly in the sauce — no thawing needed. Use cherry tomatoes in juice rather than passata for a more intense, slightly chunky sauce. Adjust chilli quantity — 2 red chillies makes this genuinely spicy.",
+  "twin": {
+    "twin_id": "meatball-chickpea-curry",
+    "twin_reason": "Both are meatball-led one-pot dishes simmered in a sauce — one Italian-style tomato arrabbiata, one coconut curry. Same protein format, completely different flavour world."
+  }
+}

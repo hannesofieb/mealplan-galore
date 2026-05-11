@@ -1,0 +1,68 @@
+{
+  "id": "spicy-chicken-wrap-tahini-yoghurt",
+  "name": "Spicy Chicken Wrap with Tahini Yoghurt",
+  "source_account": "@sophiethenutritionist",
+  "source_url": "https://sophiethenutritionist.substack.com/p/1-packed-lunch",
+  "image": "images/recipes/spicy-chicken-wrap-tahini-yoghurt.jpg",
+  "servings": "1",
+  "time": "10 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "ten-minute-baddies"
+  ],
+  "notes_on_series": "Uses leftover harissa chicken from the harissa chicken grain salad. Also works great as a standalone wrap using any leftover roasted or grilled chicken.",
+  "alternative_proteins": [
+    "harissa tofu (same recipe, roast at 200°C for 30–35 min)",
+    "grilled chicken breast",
+    "any leftover roasted meat"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 cooked chicken thigh (sliced or chopped — from harissa traybake)"
+    ],
+    "grains_and_carbs": [
+      "1 large wrap"
+    ],
+    "vegetables": [
+      "1 tomato (finely chopped)",
+      "0.25 cucumber (finely chopped)",
+      "lettuce (shredded)",
+      "1 tbsp pickled jalapeños"
+    ],
+    "dairy_and_fats": [
+      "2 heaped tbsp lemon-herb yoghurt (from harissa grain salad recipe)",
+      "2 tsp tahini"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "1-2 tbsp cold water",
+      "hot sauce (optional)"
+    ]
+  },
+  "steps": [
+    "Mix lemon-herb yoghurt with tahini in a small bowl. Gradually add cold water until smooth and spreadable.",
+    "Spread a generous layer of the tahini yoghurt on the wrap.",
+    "Top with shredded lettuce, sliced chicken, chopped tomato and cucumber, pickled jalapeños and hot sauce if using.",
+    "Roll tightly and wrap in baking paper or foil."
+  ],
+  "bulk_up": "Make 2 wraps with double chicken and toppings.",
+  "bulk_down": null,
+  "storage": "Assemble the night before or morning of — this one doesn't keep assembled. Store components separately.",
+  "notes": "Second of three lunches in Sophie Gastman's PACKED LUNCH week 1 series. Best assembled fresh — the tahini yoghurt can make the wrap go soft if left too long. The tahini addition to the lemon-herb yoghurt is what elevates this beyond a regular wrap.",
+  "twin": {
+    "twin_id": "harissa-chicken-grain-salad",
+    "twin_reason": "Same harissa chicken and lemon-herb yoghurt used in both — the grain salad is the meal-prep base, this wrap uses up the remaining chicken. Two very different eating experiences from the same core prep."
+  }
+}

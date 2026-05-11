@@ -1,0 +1,80 @@
+{
+  "id": "gryterett-svinekjott-hoisin-chili",
+  "name": "Pork Mince Stir-Fry with Hoisin and Chilli Sauce",
+  "original_title": "Gryterett med svinekjøtt, grønnsaker og hoisin- og chilisaus",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/gryterett-med-svinekjott-gronnsaker-og-hoisin-og-chilisaus/",
+  "image": "images/recipes/gryterett-svinekjott-hoisin-chili.jpg",
+  "servings": "2",
+  "time": "35 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "quick",
+    "asian-inspired",
+    "girl-dinner",
+    "budget",
+    "hosting"
+  ],
+  "alternative_proteins": [
+    "beef mince",
+    "chicken mince",
+    "turkey mince",
+    "tofu (crumbled)"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g pork mince"
+    ],
+    "grains_and_carbs": [
+      "rice (to serve)",
+      "handful cashew nuts"
+    ],
+    "vegetables": [
+      "0.5 red pepper (sliced)",
+      "0.5 yellow pepper (sliced)",
+      "1 carrot (julienned)",
+      "handful broccoli or sugarsnap peas",
+      "2 spring onions (sliced)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp neutral oil"
+    ],
+    "aromatics": [
+      "2 garlic cloves (minced)",
+      "1 tsp fresh ginger (grated)"
+    ],
+    "pantry": [
+      "100ml hoisin sauce",
+      "100ml chicken stock",
+      "1 tbsp soy sauce",
+      "1 tsp chilli flakes or sambal oelek",
+      "1 tsp sesame oil",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Mix hoisin sauce, chicken stock, soy sauce, chilli and sesame oil together in a small bowl.",
+    "Heat oil in a large pan or wok over high heat. Fry pork mince until browned and cooked through.",
+    "Add garlic and ginger. Fry for 1 minute.",
+    "Add sliced vegetables and stir-fry for 3-4 minutes until just tender but still with bite.",
+    "Pour over the hoisin sauce mixture. Toss everything together and cook for 2 minutes until glossy.",
+    "Serve over rice, topped with spring onions and cashew nuts. Add sambal oelek for extra heat."
+  ],
+  "bulk_up": "Use 400g mince for 4 portions.",
+  "bulk_down": null,
+  "storage": "Fridge 3 days. Reheat in pan or wok.",
+  "notes": "High heat throughout is key — you want the mince to caramelise, not steam. The cashew nuts add crunch and richness. Sambal oelek on the side for those who want it spicier.",
+  "twin": {
+    "twin_id": "korean-chicken-mince-bowl",
+    "twin_reason": "Both are quick Asian-inspired mince bowls served over rice with a bold, sweet-savoury sauce — hoisin vs gochujang. Same 30-minute weeknight energy."
+  }
+}

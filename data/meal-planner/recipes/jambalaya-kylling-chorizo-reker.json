@@ -1,0 +1,82 @@
+{
+  "id": "jambalaya-kylling-chorizo-reker",
+  "name": "Jambalaya with Chicken, Chorizo and Prawns",
+  "original_title": "Jambalaya – med kylling, chorizo og reker",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/jambalaya-med-kylling-chorizo-og-reker/",
+  "image": "images/recipes/jambalaya-kylling-chorizo-reker.jpg",
+  "servings": "2",
+  "time": "45 min",
+  "meal_type": [
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "hosting",
+    "one-pot",
+    "spicy",
+    "girl-dinner"
+  ],
+  "scaling_note": "Original serves 4. Scaled to 2 portions.",
+  "alternative_proteins": [
+    "andouille sausage instead of chorizo",
+    "crayfish instead of prawns",
+    "chicken thighs only"
+  ],
+  "ingredients": {
+    "protein": [
+      "125-150g chicken thigh fillet (in pieces)",
+      "115-150g chorizo (sliced)",
+      "100g raw prawns (peeled)"
+    ],
+    "grains_and_carbs": [
+      "100g long grain rice (dry weight)"
+    ],
+    "vegetables": [
+      "0.5 red pepper (diced)",
+      "0.5 green pepper (diced)",
+      "0.5 celery stalk (sliced)",
+      "0.5 onion (diced)",
+      "400g tinned chopped tomatoes"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp olive oil",
+      "spring onions (to serve)"
+    ],
+    "aromatics": [
+      "2 garlic cloves (minced)",
+      "fresh parsley (to serve)"
+    ],
+    "pantry": [
+      "1 tsp smoked paprika",
+      "0.5 tsp cayenne pepper",
+      "0.5 tsp dried thyme",
+      "0.5 tsp dried oregano",
+      "200ml chicken stock",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Fry chorizo in olive oil until starting to crisp. Add chicken pieces and brown on all sides.",
+    "Add onion, celery and peppers. Cook for 4-5 minutes until softened.",
+    "Add garlic, paprika, cayenne, thyme and oregano. Cook for 1 minute.",
+    "Add chopped tomatoes and stock. Stir in uncooked rice.",
+    "Bring to a boil, then cover and simmer on low heat for 20 minutes until rice is cooked and has absorbed the liquid.",
+    "Stir through raw prawns, replace lid and cook for 3-5 minutes until pink and cooked through.",
+    "Season and serve topped with spring onions and fresh parsley."
+  ],
+  "bulk_up": "Double all quantities for 4 portions.",
+  "bulk_down": null,
+  "storage": "Fridge 3 days. Rice absorbs liquid — add stock when reheating.",
+  "notes": "The Holy Trinity of Creole cooking — celery, onion and pepper — is the base here. Don't rush the chorizo browning step: it releases paprika oils that flavour the whole dish. Add prawns only at the end so they don't overcook.",
+  "twin": {
+    "twin_id": "meksikansk-gryte-med-ris",
+    "twin_reason": "Both are one-pot rice dishes where the rice cooks in the sauce with the protein. The Mexican rice uses mince and beans; the jambalaya uses three proteins and has a more complex Creole flavour base."
+  }
+}

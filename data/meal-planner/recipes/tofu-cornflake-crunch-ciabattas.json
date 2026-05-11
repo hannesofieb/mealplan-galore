@@ -1,0 +1,78 @@
+{
+  "id": "tofu-cornflake-crunch-ciabattas",
+  "name": "Tofu Cornflake Crunch Ciabattas",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DVa-P7tCri_/",
+  "image": "images/recipes/tofu-cornflake-crunch-ciabattas.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "comfort",
+    "budget",
+    "girl-dinner",
+    "air-fryer"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g extra firm tofu (sliced into 4 pieces)"
+    ],
+    "grains_and_carbs": [
+      "3 white potatoes (sliced into chips)",
+      "2 ciabatta rolls",
+      "crushed cornflakes (for crumb coating)"
+    ],
+    "vegetables": [
+      "baby gem lettuce",
+      "2 tbsp pickled red onions"
+    ],
+    "dairy_and_fats": [
+      "2 tbsp mayonnaise",
+      "oil"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "2-3 tbsp plain flour",
+      "1 tsp BBQ seasoning",
+      "1 tsp smoked paprika",
+      "1 tsp hot chilli powder",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Slice potatoes into chips and set aside.",
+    "Make batter: combine flour, BBQ seasoning, smoked paprika, hot chilli powder and salt and pepper. Whisk in water until at desired batter consistency.",
+    "Slice tofu into 4 pieces. Coat each piece in batter then cover with a layer of crushed cornflakes. Repeat until fully crumbed.",
+    "Air fry chips for 5 minutes, then add the crumbed tofu to the same tray. Cook for a further 15–20 minutes until crispy. (20–25 minutes total for thin chips.)",
+    "Mix a little BBQ seasoning into the mayo to make BBQ mayo.",
+    "Lightly toast the ciabattas.",
+    "Assemble: layer BBQ mayo, baby gem lettuce, cornflake crunch tofu, chips and pickled red onion into the ciabatta. Add an extra squeeze of mayo on top."
+  ],
+  "bulk_up": "Buy a second block of tofu — you'll have enough ciabattas, potatoes and sauce already.",
+  "bulk_down": null,
+  "storage": "Store each component separately in airtight containers. Reheat tofu and chips in the air fryer before assembling.",
+  "notes": "Note for week 6: leftover ciabattas can be used as garlic bread alongside the cheesy chilli macaroni (meal 3). Cornflake crumb gives a lighter, crunchier coating than breadcrumbs.",
+  "twin": {
+    "twin_id": "sticky-cauliflower-wings",
+    "twin_reason": "Both use a battered and air-fried technique to get a crispy coating on a vegetarian protein. Different hero ingredient, same satisfying crunch."
+  },
+  "alternative_proteins": [
+    "chicken breast (flattened)",
+    "fish fillet (white fish)",
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

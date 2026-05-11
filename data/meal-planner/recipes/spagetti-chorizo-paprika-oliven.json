@@ -1,0 +1,78 @@
+{
+  "id": "spagetti-chorizo-paprika-oliven",
+  "name": "Spaghetti with Chorizo, Pepper and Olives",
+  "original_title": "Spagetti med chorizo, paprika og oliven",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/spagetti-med-chorizo-paprika-og-oliven/",
+  "image": "images/recipes/spagetti-chorizo-paprika-oliven.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "pasta",
+    "quick",
+    "comfort",
+    "girl-dinner",
+    "spicy",
+    "budget"
+  ],
+  "alternative_proteins": [
+    "regular smoked sausage",
+    "nduja (for extra heat)",
+    "chicken thigh (diced)"
+  ],
+  "ingredients": {
+    "protein": [
+      "100-125g chorizo (cured/speket type, diced)"
+    ],
+    "grains_and_carbs": [
+      "180g spaghetti"
+    ],
+    "vegetables": [
+      "1 red or yellow pepper (sliced)",
+      "handful black olives (pitted)",
+      "1 tbsp capers",
+      "400g tinned chopped tomatoes"
+    ],
+    "dairy_and_fats": [
+      "parmesan (to serve)",
+      "2 tbsp olive oil"
+    ],
+    "aromatics": [
+      "3 garlic cloves (minced)",
+      "fresh basil or parsley (to serve)"
+    ],
+    "pantry": [
+      "0.5 tsp chilli flakes",
+      "1 tsp dried oregano",
+      "salt & pepper",
+      "pasta water (reserved)"
+    ]
+  },
+  "steps": [
+    "Cook spaghetti in well-salted water. Reserve pasta water. Drain.",
+    "Fry chorizo in olive oil until starting to crisp and release its oils.",
+    "Add sliced pepper and fry for 3-4 minutes until softened.",
+    "Add garlic, chilli flakes and oregano. Cook for 1 minute.",
+    "Add chopped tomatoes, olives and capers. Simmer for 8-10 minutes.",
+    "Add cooked spaghetti and a splash of pasta water. Toss well to coat.",
+    "Season and serve with grated parmesan and fresh herbs."
+  ],
+  "bulk_up": "Double all quantities for 4 portions.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Add pasta water when reheating.",
+  "notes": "The cured chorizo releases its paprika oils as it fries — this colours and flavours the whole sauce. Capers add a briny punch that balances the richness of the chorizo.",
+  "twin": {
+    "twin_id": "kremet-pasta-rod-pesto-salsiccia",
+    "twin_reason": "Both are Italian-style sausage pasta dishes — Trine's chorizo version has olives and capers for a bolder, brinier flavour; the salsiccia version is creamier with red pesto."
+  }
+}

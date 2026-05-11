@@ -1,0 +1,74 @@
+{
+  "id": "cobb-salat-kylling-blamuggost",
+  "name": "Cobb Salad with Chicken, Blue Cheese and Vinaigrette",
+  "original_title": "Cobb-salat med kylling, blåmuggost & vinaigrette",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/cobb-salat-med-kylling-blamuggost-og-vinaigrette/",
+  "image": "images/recipes/cobb-salat-kylling-blamuggost.jpg",
+  "servings": "2",
+  "time": "40 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "salad",
+    "hosting",
+    "girl-dinner"
+  ],
+  "alternative_proteins": [
+    "grilled chicken breast (if not using pre-cooked)",
+    "smoked chicken"
+  ],
+  "ingredients": {
+    "protein": [
+      "250g cooked or grilled chicken (shredded or sliced)",
+      "3-4 rashers bacon (crisped)",
+      "2 eggs (soft-boiled or hard-boiled)"
+    ],
+    "grains_and_carbs": [],
+    "vegetables": [
+      "2 handfuls mixed salad leaves or romaine",
+      "1 avocado (sliced)",
+      "handful cherry tomatoes (halved)"
+    ],
+    "dairy_and_fats": [
+      "50g blue cheese (crumbled — gorgonzola or similar)",
+      "6 tbsp extra virgin olive oil (for dressing)",
+      "1 tbsp crème fraîche or mayo (optional, for creamier dressing)"
+    ],
+    "aromatics": [
+      "2 tbsp red wine vinegar",
+      "1 tsp dijon mustard",
+      "1 garlic clove (minced, for dressing)"
+    ],
+    "pantry": [
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Make vinaigrette: whisk together olive oil, red wine vinegar, dijon mustard, garlic, salt and pepper until emulsified.",
+    "Boil eggs to your liking (6-7 minutes for soft yolk, 9 minutes for hard). Cool and halve.",
+    "Fry bacon until crispy. Drain and chop or crumble.",
+    "Arrange salad leaves on a large plate or in bowls.",
+    "Lay ingredients in rows or sections alongside each other: chicken, bacon, eggs, avocado, cherry tomatoes, blue cheese.",
+    "Drizzle vinaigrette over everything just before serving."
+  ],
+  "bulk_up": "Double all quantities — beautiful for hosting served on a large platter.",
+  "bulk_down": null,
+  "storage": "Keep components separate. Dressed salad keeps 1 day.",
+  "notes": "The classic Cobb presentation is everything in rows on a platter — each ingredient gets to shine and guests can choose their own combination. Pre-cooked or rotisserie chicken makes this very fast.",
+  "twin": {
+    "twin_id": "wild-rice-kale-chicken-salad",
+    "twin_reason": "Both are substantial composed chicken salads with bold toppings and a tangy dressing — Cobb is classic American with blue cheese and bacon; the wild rice salad is lighter with apple and cranberry."
+  }
+}

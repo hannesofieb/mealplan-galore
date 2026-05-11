@@ -1,0 +1,88 @@
+{
+  "id": "one-pan-chicken-shawarma-roasted-garlic",
+  "name": "One-Pan Chicken Shawarma with Roasted Garlic Sauce",
+  "source_account": "@recipieincaption",
+  "source_url": "https://www.instagram.com/p/DNBtuR6hLHm/",
+  "image": "images/recipes/one-pan-chicken-shawarma-roasted-garlic.jpg",
+  "servings": "2",
+  "time": "50 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "hosting",
+    "girl-dinner",
+    "spicy",
+    "budget"
+  ],
+  "scaling_note": "Original uses 680g chicken thighs. Scaled to 340g for 2 portions. Scale up to original for hosting 4.",
+  "alternative_proteins": [
+    "lamb thigh",
+    "pork shoulder (diced)",
+    "beef mince (formed into patties)",
+    "tofu (marinated)"
+  ],
+  "ingredients": {
+    "protein": [
+      "340g boneless skinless chicken thighs (cubed)"
+    ],
+    "grains_and_carbs": [
+      "rice or flatbread (to serve)"
+    ],
+    "vegetables": [
+      "0.5 red onion (cut into chunks)",
+      "fresh parsley (to serve)",
+      "lemon slices (to garnish)"
+    ],
+    "dairy_and_fats": [
+      "2 tbsp greek yoghurt (for marinade)",
+      "0.25 cup greek yoghurt (for sauce)",
+      "2 tbsp olive oil (for marinade)",
+      "2 tbsp olive oil (for the pan)",
+      "1.5 tbsp mayo (for sauce)"
+    ],
+    "aromatics": [
+      "2-3 garlic cloves (minced, for marinade)",
+      "0.5 garlic head (roasted, for sauce)",
+      "1 tbsp fresh parsley (for sauce)",
+      "juice of 0.5 lemon (for marinade)",
+      "juice of 0.25 lemon (for sauce)"
+    ],
+    "pantry": [
+      "1.5 tsp cumin",
+      "1 tsp chilli powder",
+      "1 tsp paprika",
+      "0.5 tsp turmeric",
+      "0.5 tsp onion powder",
+      "0.5 tsp black pepper",
+      "0.5 tsp salt",
+      "1 tbsp tomato paste (for marinade)",
+      "0.5 tsp black pepper (for sauce)",
+      "salt (for roasting garlic)"
+    ]
+  },
+  "steps": [
+    "Wrap half a garlic head in foil with a little olive oil and salt. Roast at 220°C for 45–60 minutes until soft and caramelised.",
+    "Meanwhile, cube chicken and mix with yoghurt, tomato paste, minced garlic, lemon juice and all marinade spices. Marinate as long as possible.",
+    "Spread marinated chicken on a sheet pan. Add red onion chunks, drizzle with olive oil.",
+    "Bake at 220°C for 30–40 minutes until browned and cooked through. Baste with pan juices once done.",
+    "Squeeze roasted garlic into a bowl, mash, then mix with yoghurt, mayo, lemon juice, black pepper and parsley.",
+    "Serve over fluffy rice with roasted garlic sauce, a squeeze of lemon and chopped parsley."
+  ],
+  "bulk_up": "Scale back to original 680g chicken for 4 portions — great for hosting.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Reheat chicken in oven or microwave. Store sauce separately.",
+  "notes": "The roasted garlic sauce is what makes this exceptional — don't skip the roasting step. Roast the garlic first as it takes longest. Basting with pan juices at the end adds a lot of extra flavour. Marinating even briefly (15 minutes) makes a noticeable difference.",
+  "twin": {
+    "twin_id": "shredded-tofu-shawarma-kebabs",
+    "twin_reason": "Both are shawarma-spiced dishes with a yoghurt-based dressing. Chicken tray bake vs shredded tofu wraps — same flavour world, different format and protein."
+  }
+}

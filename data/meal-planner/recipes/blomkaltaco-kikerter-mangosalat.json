@@ -1,0 +1,81 @@
+{
+  "id": "blomkaltaco-kikerter-mangosalat",
+  "name": "Cauliflower Tacos with Chickpeas and Mango Salad",
+  "original_title": "Blomkåltaco med kikerter og mangosalat",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/blomkaltaco-med-kikerter-og-mangosalat/",
+  "image": "images/recipes/blomkaltaco-kikerter-mangosalat.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "high-protein",
+    "gluten-free",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "hosting",
+    "spicy"
+  ],
+  "alternative_proteins": [
+    "add chicken thigh for a non-vegan version",
+    "halloumi instead of chickpeas"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g chickpeas (drained)"
+    ],
+    "grains_and_carbs": [
+      "4-6 small taco shells or tortillas"
+    ],
+    "vegetables": [
+      "0.5 large cauliflower (in florets)",
+      "0.5 mango (diced)",
+      "4-5 cherry tomatoes (halved)",
+      "fresh coriander",
+      "lime (to serve)",
+      "avocado (optional)"
+    ],
+    "dairy_and_fats": [
+      "2 tbsp olive oil",
+      "sour cream or vegan yoghurt (to serve)"
+    ],
+    "aromatics": [
+      "juice of 0.5 lime (for salad)"
+    ],
+    "pantry": [
+      "1.5 tsp smoked paprika",
+      "1 tsp cumin",
+      "0.5 tsp chilli powder",
+      "0.5 tsp garlic powder",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 220°C.",
+    "Toss cauliflower florets and chickpeas separately with olive oil and the spice mix (paprika, cumin, chilli, garlic powder, salt and pepper).",
+    "Spread on a lined baking tray. Roast for 20-25 minutes until cauliflower is golden and crispy at the edges and chickpeas are crispy.",
+    "Make mango salad: combine diced mango, cherry tomatoes and fresh coriander. Dress with lime juice.",
+    "Warm taco shells or tortillas.",
+    "Fill with roasted cauliflower and chickpeas. Top with mango tomato salad and sour cream. Finish with a squeeze of lime."
+  ],
+  "bulk_up": "Use a full cauliflower head and double the chickpeas for 4 portions.",
+  "bulk_down": null,
+  "storage": "Keep components separate. Reheat cauliflower and chickpeas in oven or air fryer.",
+  "notes": "Roasting both the cauliflower and chickpeas separately on the same tray gives maximum crispiness. The mango salad is the star — its sweetness and freshness contrasts perfectly with the spiced, crispy vegetables.",
+  "twin": {
+    "twin_id": "sticky-cauliflower-wings",
+    "twin_reason": "Both are roasted spiced cauliflower dishes. The wings use a sweet sticky sauce; the tacos use a dry spice rub and are served in a taco format with a fresh mango salad."
+  }
+}

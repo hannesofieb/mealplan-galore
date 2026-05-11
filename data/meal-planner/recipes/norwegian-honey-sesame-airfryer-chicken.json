@@ -1,0 +1,79 @@
+{
+  "id": "norwegian-honey-sesame-airfryer-chicken",
+  "name": "Honey Sesame Air Fryer Chicken",
+  "source_account": "@jennyhuse1",
+  "source_url": "https://www.instagram.com/p/DGTSp_RMVBY/",
+  "image": "images/recipes/norwegian-honey-sesame-airfryer-chicken.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "asian-inspired",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "air-fryer"
+  ],
+  "original_language": "Norwegian",
+  "alternative_proteins": [
+    "pork strips",
+    "tofu (pressed, cubed)",
+    "beef strips"
+  ],
+  "ingredients": {
+    "protein": [
+      "400g chicken thighs (boneless)"
+    ],
+    "grains_and_carbs": [
+      "rice (to serve)"
+    ],
+    "vegetables": [
+      "spring onions (sliced, to serve)"
+    ],
+    "dairy_and_fats": [
+      "oil spray (for air fryer)"
+    ],
+    "aromatics": [
+      "1 tbsp garlic (finely chopped, for sauce)",
+      "1 tsp ginger (grated, for sauce)"
+    ],
+    "pantry": [
+      "100ml cornstarch (for coating)",
+      "0.5 tsp garlic powder",
+      "salt & pepper",
+      "3 tbsp honey",
+      "a little sugar",
+      "2 tbsp soy sauce",
+      "1 tbsp sesame oil",
+      "1 tbsp rice vinegar",
+      "1 tbsp cornstarch + 2 tbsp water (to thicken sauce)",
+      "sesame seeds (to serve)"
+    ]
+  },
+  "steps": [
+    "Cut chicken thighs into pieces. Season cornstarch with garlic powder, salt and pepper.",
+    "Coat chicken pieces in seasoned cornstarch.",
+    "Spray air fryer basket with oil. Air fry chicken at 200°C for 15–18 minutes, shaking halfway, until crispy and cooked through.",
+    "Meanwhile make the sauce: combine honey, sugar, soy sauce, sesame oil, rice vinegar, garlic and ginger in a small pan. Bring to a simmer.",
+    "Mix cornstarch with water to make a slurry. Add to the sauce and stir until thickened.",
+    "Toss the crispy air-fried chicken in the sticky sauce.",
+    "Serve over rice with sesame seeds and spring onions."
+  ],
+  "bulk_up": "Use 600g chicken — serves 3.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Re-crisp in air fryer before re-saucing if possible.",
+  "notes": "The cornstarch coating is what gives the chicken its crispiness in the air fryer — don't skip. The sauce thickener (cornstarch slurry) creates the glossy, sticky coating. Very similar to honey cashew chicken but air fryer method and thigh-specific.",
+  "twin": {
+    "twin_id": "honey-garlic-chicken-rice-bowl",
+    "twin_reason": "Both are sticky honey-glazed chicken rice bowls with a similar sauce profile. This one uses the air fryer for maximum crispiness; the honey garlic version is pan-fried. Same weeknight energy."
+  }
+}

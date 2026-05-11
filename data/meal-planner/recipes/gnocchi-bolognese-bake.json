@@ -1,0 +1,81 @@
+{
+  "id": "gnocchi-bolognese-bake",
+  "name": "Gnocchi Bolognese Bake",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DQwRrPaChQq/",
+  "image": "images/recipes/gnocchi-bolognese-bake.jpg",
+  "servings": "4",
+  "time": "30-40 min",
+  "meal_type": "dinner",
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "vegetarian",
+    "comfort",
+    "bake",
+    "meal-prep",
+    "freezer-friendly",
+    "budget"
+  ],
+  "ingredients": {
+    "protein": [
+      "150g mince"
+    ],
+    "grains_and_carbs": [
+      "500g gnocchi"
+    ],
+    "vegetables": [
+      "1 white onion",
+      "1 carrot",
+      "1 red pepper",
+      "150g mushrooms"
+    ],
+    "dairy_and_fats": [
+      "handful mature cheddar (grated)",
+      "oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "30g sun-dried tomatoes",
+      "fresh parsley",
+      "fresh basil"
+    ],
+    "pantry": [
+      "400g chopped tomatoes",
+      "1 veggie stock cube",
+      "1 tbsp tomato puree",
+      "2 tsp mixed herbs",
+      "2 tsp smoked paprika",
+      "2 tsp ketchup",
+      "1 tsp marmite (optional)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Fry diced onion, carrot and red pepper in oil until softening. Add diced mushrooms and sun-dried tomatoes and continue to cook.",
+    "Once soft, add veggie mince and season with mixed herbs, parsley, smoked paprika and salt & pepper.",
+    "Add chopped tomatoes, 200–300ml water with veggie stock cube, tomato puree, ketchup and marmite.",
+    "Simmer for as long as possible, then stir through basil and parsley.",
+    "Boil gnocchi briefly then add to the sauce and cook for a further 5 minutes.",
+    "Transfer to a baking dish, cover with grated cheddar and grill until golden and bubbling."
+  ],
+  "bulk_up": null,
+  "bulk_down": "Freezes very well — stock the freezer. Or use leftovers to make shakshuka.",
+  "storage": "Fridge up to 3 days or freeze.",
+  "notes": "Marmite adds umami depth — optional but recommended. Ketchup acts as a sweet-acid balance (can sub sugar). The bolognese sauce works well as a base for shakshuka with leftover portions.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "twin": {
+    "twin_id": "spinach-ricotta-spaghetti-bake",
+    "twin_reason": "Both are pasta bakes from the same week — tomato-based sauces, oven-finished with melted cheese. Great back-to-back if you love a baked pasta."
+  },
+  "alternative_proteins": [
+    "beef mince",
+    "pork mince",
+    "lamb mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

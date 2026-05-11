@@ -1,0 +1,82 @@
+{
+  "id": "winter-caesar-slaw-cannellini-beans",
+  "name": "Winter Caesar Slaw with Cannellini Beans & Croutons",
+  "source_account": "@natsnourishments",
+  "source_url": "https://www.instagram.com/p/DVgxUckiITJ/",
+  "image": "images/recipes/winter-caesar-slaw-cannellini-beans.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "salad",
+    "hosting",
+    "girl-dinner",
+    "budget"
+  ],
+  "scaling_note": "Original appears to serve 2–3 as a side — kept as 2 main portions. Scale up easily for hosting.",
+  "alternative_proteins": [
+    "grilled chicken breast (sliced)",
+    "anchovies already in dressing",
+    "grilled halloumi",
+    "soft-boiled egg on top"
+  ],
+  "ingredients": {
+    "protein": [
+      "400g cannellini beans (drained)"
+    ],
+    "grains_and_carbs": [
+      "2 slices bread (for croutons)"
+    ],
+    "vegetables": [
+      "4-5 cavolo nero stalks (leaves removed, finely chopped)",
+      "4-5 kale stalks (leaves removed, finely chopped)",
+      "0.5 hispi cabbage (shredded)"
+    ],
+    "dairy_and_fats": [
+      "70ml vegetable oil (for dressing)",
+      "70ml olive oil (for dressing + croutons)",
+      "50g parmesan (for dressing + croutons + to serve)"
+    ],
+    "aromatics": [
+      "1 garlic clove (minced, for croutons)",
+      "juice of 0.5 lemon (for dressing)"
+    ],
+    "pantry": [
+      "5 anchovies (for dressing)",
+      "1 tsp dijon mustard (for dressing)",
+      "1 tbsp capers (for dressing)",
+      "2 egg yolks (for dressing)",
+      "cold water (to loosen dressing)",
+      "salt",
+      "2 tbsp grated parmesan (for croutons)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 190°C.",
+    "Make croutons: mince garlic in a roasting tray, cover with salt, olive oil and parmesan. Mix. Add cubed bread and toss well. Roast for 15–20 minutes until golden.",
+    "Remove cavolo nero and kale leaves from stalks, finely chop and massage gently with a little oil — this makes them tender and much more palatable.",
+    "Shred cabbage and add to the bowl with the massaged leaves.",
+    "Make the caesar dressing: blitz anchovies, egg yolks, dijon mustard, lemon juice, capers, salt and parmesan in a food processor. With the motor running, slowly drizzle in both oils until emulsified. Loosen with cold water to a pourable consistency.",
+    "Pour dressing over salad and toss well. Add cannellini beans and croutons.",
+    "Serve with extra parmesan on top."
+  ],
+  "bulk_up": "Double the salad and dressing quantities — perfect for a crowd.",
+  "bulk_down": null,
+  "storage": "Keep dressing and croutons separate. Dressed salad keeps 1 day in the fridge — massaged leaves hold up better than lettuce.",
+  "notes": "Massaging the cavolo nero and kale with oil is the key step — it breaks down the tough fibres and makes them genuinely enjoyable raw. Homemade caesar dressing is a proper emulsion — add the oil very slowly. If you want a shortcut, a good shop-bought caesar dressing works. Serve with bread on the side to make it a meal.",
+  "twin": {
+    "twin_id": "crispy-lentil-salad-bowl",
+    "twin_reason": "Both are hearty, legume-based salads that work as a proper meal rather than a side — cannellini beans vs crispy lentils. Winter caesar vs summer herb bowl."
+  }
+}

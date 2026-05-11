@@ -1,0 +1,76 @@
+{
+  "id": "polsegryte",
+  "name": "Sausage Stew",
+  "original_title": "Pølsegryte",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/familien/polsegryte/",
+  "image": "images/recipes/polsegryte.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "freezer-friendly"
+  ],
+  "alternative_proteins": [
+    "chicken sausages",
+    "chorizo",
+    "vegetarian sausages"
+  ],
+  "ingredients": {
+    "protein": [
+      "4-5 sausages (sliced into rounds)"
+    ],
+    "grains_and_carbs": [
+      "bread or rice (to serve)"
+    ],
+    "vegetables": [
+      "1 onion (diced)",
+      "2 potatoes (cubed)",
+      "1-2 carrots (sliced)",
+      "1 tin chopped tomatoes"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp oil"
+    ],
+    "aromatics": [
+      "1-2 garlic cloves (minced)"
+    ],
+    "pantry": [
+      "1 tsp paprika",
+      "0.5 tsp cumin",
+      "1 veggie or chicken stock cube",
+      "200ml water",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Fry sliced sausages in oil until browned. Remove and set aside.",
+    "Fry diced onion until soft. Add garlic, paprika and cumin. Cook for 1 minute.",
+    "Add cubed potatoes and carrots. Stir to coat in spices.",
+    "Add chopped tomatoes, stock cube and water. Bring to a boil.",
+    "Return sausages, cover and simmer for 15–20 minutes until potatoes are soft.",
+    "Season and serve with crusty bread."
+  ],
+  "bulk_up": "Double everything — freezes very well.",
+  "bulk_down": null,
+  "storage": "Fridge 3 days or freeze. Reheat in pan with a splash of water.",
+  "notes": "A classic Norwegian weeknight comfort dish. Very forgiving — add any vegetables you have. Leftovers taste even better the next day.",
+  "twin": {
+    "twin_id": "cheesy-mushroom-sausage-pot-pie",
+    "twin_reason": "Both are hearty one-pot sausage dishes with a thick, comforting sauce — the pot pie is richer and cheesier; the pølsegryte is a lighter, more vegetable-forward stew."
+  }
+}

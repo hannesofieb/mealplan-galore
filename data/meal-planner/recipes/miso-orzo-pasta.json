@@ -1,0 +1,72 @@
+{
+  "id": "miso-orzo-pasta",
+  "name": "Miso Orzo Pasta",
+  "source_account": "@joe-oxly",
+  "source_url": "https://www.instagram.com/p/DMdIv3ENN6n/",
+  "image": "images/recipes/miso-orzo-pasta.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "comfort",
+    "quick",
+    "girl-dinner",
+    "hosting",
+    "budget"
+  ],
+  "scaling_note": "Original makes 4 portions. Scaled to 2. Double for hosting.",
+  "alternative_proteins": [
+    "chicken breast (poached, shredded in)",
+    "crispy tofu",
+    "soft-boiled egg on top",
+    "beef mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "57g parmesan (finely grated)"
+    ],
+    "grains_and_carbs": [
+      "225g orzo"
+    ],
+    "vegetables": [
+      "40g shiitake mushrooms (stalks removed, sliced medium)"
+    ],
+    "dairy_and_fats": [
+      "42g unsalted butter"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "22g white miso paste",
+      "200ml pasta water (reserved)",
+      "togarashi or furikake (optional, to garnish)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Remove mushroom stalks and slice into medium pieces.",
+    "Melt butter in a pan and fry mushrooms until golden but still soft.",
+    "Boil orzo as per packet instructions. Reserve 400ml pasta water before draining.",
+    "Add miso paste and 250ml of the reserved pasta water to the pan with the mushrooms and butter. Whisk until combined.",
+    "Add parmesan and cooked orzo. Whisk vigorously until silky and creamy — give it elbow grease.",
+    "If too thick, add more pasta water until the desired consistency is reached.",
+    "Optional: garnish with togarashi or furikake."
+  ],
+  "bulk_up": "Scale back to original full quantities (450g orzo) for 4 portions — great hosting dish.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Add a splash of water when reheating to loosen.",
+  "notes": "Only 5 ingredients — the miso and parmesan do all the work. White miso has a milder, sweeter flavour than red — don't substitute. The pasta water is essential for emulsifying the sauce. Togarashi and furikake are Japanese seasonings available in Asian supermarkets — optional but very good. Orzo is preferred but any small pasta works.",
+  "twin": {
+    "twin_id": "michelin-mushroom-orzo-risotto",
+    "twin_reason": "Both are orzo dishes cooked with a rich, umami-forward sauce using the risotto pasta technique with pasta water. Miso-butter vs stock-based — same format, both deeply comforting."
+  }
+}

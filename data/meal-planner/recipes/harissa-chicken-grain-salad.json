@@ -1,0 +1,80 @@
+{
+  "id": "harissa-chicken-grain-salad",
+  "name": "Harissa Chicken & Grain Salad with Lemon-Herb Yoghurt",
+  "source_account": "@sophiethenutritionist",
+  "source_url": "https://www.instagram.com/p/DUEECndDHsN/",
+  "substack_url": "https://sophiethenutritionist.substack.com/p/1-packed-lunch",
+  "image": "images/recipes/harissa-chicken-grain-salad.jpg",
+  "servings": "2",
+  "time": "45 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "meal-prep",
+    "hosting",
+    "girl-dinner",
+    "budget"
+  ],
+  "scaling_note": "Full meal prep batch makes 4 lunches (across 3 dishes). This recipe = 2 portions of the grain salad alone.",
+  "alternative_proteins": [
+    "extra firm tofu (torn into chunks, roasted with same harissa marinade at 200°C for 30–35 min, turning once)",
+    "halloumi",
+    "chickpeas"
+  ],
+  "ingredients": {
+    "protein": [
+      "300g boneless skinless chicken thighs (about 2)"
+    ],
+    "grains_and_carbs": [
+      "120g dry pearled spelt (or any grain — farro, freekeh, brown rice all work)"
+    ],
+    "vegetables": [
+      "1.5 red peppers (sliced into chunks)",
+      "3 spring onions (cut into thirds)",
+      "80g cavolo nero or kale (very finely chopped)"
+    ],
+    "dairy_and_fats": [
+      "125g greek yoghurt",
+      "1.5 tbsp extra virgin olive oil (for yoghurt)",
+      "1 tbsp olive oil (for traybake)"
+    ],
+    "aromatics": [
+      "1 small garlic clove (finely grated, for yoghurt)",
+      "1.5 tbsp lemon juice",
+      "zest of 0.5 lemon",
+      "2 tbsp finely chopped fresh herbs (parsley, coriander and/or mint)"
+    ],
+    "pantry": [
+      "1 tbsp harissa paste",
+      "0.5 tsp fine salt (for traybake)",
+      "0.25 tsp fine salt (for yoghurt)",
+      "black pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C fan.",
+    "Season chicken thighs on both sides with salt. Add peppers and spring onions to a large bowl. Add harissa paste and olive oil and mix well to coat everything.",
+    "Spread onto a baking tray and roast for 25–30 minutes until chicken is cooked through and veg is soft with slightly charred edges. Check at 20 minutes to make sure spring onions don't burn.",
+    "Cook pearled spelt according to packet instructions. Drain.",
+    "Make lemon-herb yoghurt: whisk together yoghurt, herbs, lemon juice, olive oil, grated garlic, salt and lemon zest until smooth.",
+    "Put cavolo nero in a bowl and add a few spoonfuls of the yoghurt dressing. Massage briefly with your hands to soften.",
+    "Add cooked spelt and roasted peppers. Toss well.",
+    "Divide between containers. Top each with sliced chicken and garnish with roasted spring onions, fresh herbs and extra yoghurt dressing on the side."
+  ],
+  "bulk_up": "Double all quantities — serves 4, makes a full week of lunches.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Best eaten cold or at room temperature. Extra yoghurt dressing in a separate pot. Keeps 4 days.",
+  "notes": "Part of Sophie Gastman RNutr's PACKED LUNCH series. The harissa chicken, spelt and lemon-herb yoghurt are core components used across 3 different lunches this week — make a bigger batch and use the extras for the spicy chicken wrap and smoky butterbean chilli. Kale holds up well even with dressing on it.",
+  "twin": {
+    "twin_id": "natures-multivitamin-salad",
+    "twin_reason": "Both are hearty, herb-forward grain salads designed for meal prep — pearled spelt with harissa chicken vs quinoa with chickpeas and feta. Great to alternate week to week."
+  }
+}

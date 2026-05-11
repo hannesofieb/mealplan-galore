@@ -1,0 +1,78 @@
+{
+  "id": "chili-sin-carne-sotpotet",
+  "name": "Chili sin Carne with Sweet Potato",
+  "original_title": "Chili sin carne med søtpotet",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/chili-sin-carne-med-sotpotet/",
+  "image": "images/recipes/chili-sin-carne-sotpotet.jpg",
+  "servings": "2",
+  "time": "40 min",
+  "meal_type": ["dinner", "lunch"],
+  "leftover_lunch": true,
+  "season": ["all"],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": ["vegetarian", "vegan", "gluten-free", "high-protein", "high-fibre", "comfort", "budget", "meal-prep", "freezer-friendly", "spicy", "one-pot"],
+  "scaling_note": "Original serves 4+. Scaled to 2 portions. Double for hosting or meal prep.",
+  "alternative_proteins": [
+    "beef mince (makes it a chili con carne)",
+    "chicken mince",
+    "add extra beans of any type"
+  ],
+  "ingredients": {
+    "protein": [
+      "150g tinned kidney beans (drained and rinsed)",
+      "150g tinned black beans (drained and rinsed)"
+    ],
+    "grains_and_carbs": [
+      "bread, tortilla chips or tortillas (to serve)"
+    ],
+    "vegetables": [
+      "0.5-1 red onion (finely diced)",
+      "2 garlic cloves (finely chopped)",
+      "0.5 red chilli (finely chopped)",
+      "1 bell pepper (diced)",
+      "125g sweet potato (diced)",
+      "0.5 carrot (sliced)"
+    ],
+    "dairy_and_fats": [
+      "sour cream (to serve)",
+      "neutral oil",
+      "avocado or guacamole (to serve)"
+    ],
+    "aromatics": [
+      "lime (to serve)",
+      "fresh coriander (roughly chopped, to serve)"
+    ],
+    "pantry": [
+      "1 tbsp tomato purée",
+      "1 tsp ground cumin",
+      "1 tsp smoked paprika",
+      "0.25 tsp chilli powder (to taste)",
+      "0.5 tsp dried oregano",
+      "0.125 tsp cinnamon",
+      "300g tinned chopped tomatoes",
+      "100ml vegetable stock",
+      "0.5 tsp sugar (to taste)",
+      "1 square dark cooking chocolate (finely chopped) — the secret ingredient",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Prep all vegetables before you start — dice onion, finely chop garlic and chilli, dice pepper, cube sweet potato, slice carrot.",
+    "Fry onion in a little neutral oil until glossy and soft. Add garlic and chilli, cook for a couple of minutes. For extra heat, keep the chilli seeds in.",
+    "Add tomato purée and all spices (cumin, paprika, chilli powder, oregano, cinnamon). Stir well and cook for 2 minutes.",
+    "Add chopped tomatoes, vegetable stock, diced pepper, sweet potato and carrot. Stir well. Simmer for about 20 minutes until sweet potato is tender.",
+    "Season with sugar, salt and pepper. Stir in the finely chopped dark chocolate — this adds a complex, exciting depth. Cocoa powder can be substituted.",
+    "Drain and rinse the beans. Add to the pot and simmer for a few minutes until heated through. Add a squeeze of lime juice.",
+    "Serve topped with fresh coriander, a dollop of sour cream, a wedge of lime, avocado or guacamole and tortilla chips or crusty bread."
+  ],
+  "bulk_up": "Double all quantities — freezes brilliantly. A great batch-cook recipe.",
+  "bulk_down": null,
+  "storage": "Fridge up to 4 days or freeze. Add beans and cook them fresh if making ahead (they lose texture over time). Tastes better the next day.",
+  "notes": "The dark chocolate is the standout secret ingredient — just a small amount adds a deep, almost mole-like flavour. Don't skip it. Sweet potato can take longer than expected to soften — up to 30–40 minutes in some cases. Regular potato can substitute for sweet potato. Full recipe from Trinesmatblogg.no (free post — no paywall).",
+  "twin": {
+    "twin_id": "mixed-bean-chilli-halloumi-garlic-bread",
+    "twin_reason": "Both are hearty one-pot bean chillies with bold spicing and similar base techniques. The Trine version adds sweet potato and the secret dark chocolate; the BOAB version tops with halloumi and garlic bread."
+  }
+}

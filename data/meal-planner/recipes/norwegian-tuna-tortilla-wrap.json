@@ -1,0 +1,68 @@
+{
+  "id": "norwegian-tuna-tortilla-wrap",
+  "name": "Spicy Tuna & Feta Tortilla Wrap",
+  "source_account": "@kayneelagermat",
+  "source_url": "https://www.instagram.com/p/DFfj2aCK9vM/",
+  "image": "images/recipes/norwegian-tuna-tortilla-wrap.jpg",
+  "servings": "1",
+  "time": "5 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "quick",
+    "girl-dinner",
+    "budget",
+    "no-cook",
+    "ten-minute-baddies"
+  ],
+  "original_language": "Norwegian",
+  "alternative_proteins": [
+    "tinned salmon",
+    "grilled chicken",
+    "tinned mackerel"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 tin tuna (preferably spicy flavoured — hot thai chili or similar)"
+    ],
+    "grains_and_carbs": [
+      "1 small tortilla wrap"
+    ],
+    "vegetables": [
+      "cucumber (diced)",
+      "red onion (sliced or diced)",
+      "fresh coriander (optional)"
+    ],
+    "dairy_and_fats": [
+      "feta cheese (crumbled)",
+      "2 tbsp mayo"
+    ],
+    "aromatics": [
+      "1 tsp sriracha (for chili mayo)",
+      "lime (squeeze to serve)"
+    ],
+    "pantry": []
+  },
+  "steps": [
+    "Mix mayo and sriracha together to make a chili mayo.",
+    "Dice cucumber and red onion.",
+    "Lay out the tortilla. Add tuna, cucumber, red onion and feta.",
+    "Add chili mayo and a squeeze of lime.",
+    "Top with coriander if using. Wrap and eat."
+  ],
+  "bulk_up": "Make 2-3 wraps with extra filling ingredients — prep the veg in bulk and keep in the fridge.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh. Prep filling ingredients ahead and assemble when ready.",
+  "notes": "Creator tips to cut up a larger batch of ingredients so you always have it ready in the fridge. The spicy tinned tuna does most of the flavour work — using a plain tin with added sriracha works equally well.",
+  "twin": {
+    "twin_id": "one-bowl-tuna-chilli-crunch-salad",
+    "twin_reason": "Both are quick, no-cook tuna meals with fresh veg and a spicy mayo element — wrap format vs salad bowl. Both genuinely 5 minutes."
+  }
+}

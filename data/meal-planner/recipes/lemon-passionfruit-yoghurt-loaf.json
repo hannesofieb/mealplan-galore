@@ -1,0 +1,72 @@
+{
+  "id": "lemon-passionfruit-yoghurt-loaf",
+  "name": "Lemon Passionfruit Yoghurt Loaf",
+  "source_account": "@by_manuela",
+  "source_url": "https://www.instagram.com/p/DQRSbELDQ-_/",
+  "image": "images/recipes/lemon-passionfruit-yoghurt-loaf.jpg",
+  "servings": "8-10 slices",
+  "time": "60 min",
+  "meal_type": [
+    "breakfast",
+    "snack"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "bake",
+    "sweet",
+    "hosting",
+    "breakfast",
+    "budget"
+  ],
+  "ingredients": {
+    "protein": [
+      "3 medium eggs"
+    ],
+    "grains_and_carbs": [
+      "480ml plain flour",
+      "2 tsp baking powder"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "0.75 cup olive oil",
+      "240ml greek yoghurt",
+      "0.75 cup thick greek yoghurt (to serve, optional)"
+    ],
+    "aromatics": [
+      "zest and juice of 1 lemon",
+      "passionfruit pulp (to serve, optional)",
+      "olive oil (to serve, drizzle, optional)"
+    ],
+    "pantry": [
+      "0.5 cup sugar",
+      "1 tsp vanilla extract",
+      "100g passionfruit pulp",
+      "2 tbsp lemon juice (for sugar coat)",
+      "1-2 tbsp sugar (for sugar coat)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 175°C. Line a loaf tin and set aside.",
+    "Whisk together flour, baking powder and sugar in a large bowl.",
+    "In a separate bowl, whisk together olive oil, greek yoghurt, eggs, vanilla extract, lemon zest, lemon juice and passionfruit pulp until well combined.",
+    "Sift dry ingredients into the wet ingredients and mix until just incorporated — don't overmix.",
+    "Pour into lined loaf tin and bake for 40–50 minutes until golden and a toothpick comes out clean from the centre.",
+    "Set aside to cool slightly.",
+    "Once slightly cool, remove from tin. Mix 2 tbsp lemon juice with 1–2 tbsp sugar and pour over the warm loaf to create a sugar coat.",
+    "Serve sliced with a dollop of thick greek yoghurt, a drizzle of olive oil and extra passionfruit pulp."
+  ],
+  "bulk_up": null,
+  "bulk_down": "Makes a full loaf — freezes well in slices.",
+  "storage": "Wrapped at room temperature up to 3 days. Freezes well — slice before freezing for easy grab-and-go portions.",
+  "notes": "Creator describes it as 'not too sweet — the ultimate compliment'. Olive oil makes the crumb incredibly moist and tender. Don't overmix once the wet and dry are combined. The lemon sugar coat while still warm soaks in and creates a lovely crust. Passionfruit pulp from a tin works perfectly if fresh isn't available.",
+  "twin": {
+    "twin_id": "orange-poppyseed-drizzle-loaf",
+    "twin_reason": "Both are olive oil yoghurt loaf cakes with a citrus drizzle finish — lemon and passionfruit vs orange and poppyseed. Make both for a brunch spread."
+  }
+}

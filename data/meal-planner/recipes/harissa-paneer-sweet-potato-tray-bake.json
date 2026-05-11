@@ -1,0 +1,83 @@
+{
+  "id": "harissa-paneer-sweet-potato-tray-bake",
+  "name": "Harissa Paneer & Sweet Potato Tray Bake",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DTIMZW3iuUr/",
+  "image": "images/recipes/harissa-paneer-sweet-potato-tray-bake.jpg",
+  "servings": "2",
+  "time": "35 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "gluten-free",
+    "tray-bake",
+    "meal-prep",
+    "budget",
+    "girl-dinner",
+    "spicy"
+  ],
+  "ingredients": {
+    "protein": [
+      "100-150g paneer (cubed)",
+      "400g chickpeas (drained)"
+    ],
+    "grains_and_carbs": [
+      "3 sweet potatoes (diced)"
+    ],
+    "vegetables": [
+      "1 bell pepper (diced)",
+      "1 red onion (diced)",
+      "150g baby plum tomatoes"
+    ],
+    "dairy_and_fats": [
+      "3 tbsp natural yoghurt",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "2-3 tsp harissa paste",
+      "1 tsp dried mint",
+      "1 tsp lemon juice"
+    ],
+    "pantry": [
+      "2 tsp smoked paprika",
+      "1 tsp dried parsley",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "Dice sweet potatoes, bell pepper, red onion and paneer into cubes. Add to a baking tray along with baby plum tomatoes and chickpeas.",
+    "Drizzle with olive oil and season with smoked paprika, dried parsley and salt and pepper.",
+    "Add harissa paste and mix thoroughly to coat everything.",
+    "Roast for 30 minutes, shaking the tray halfway through.",
+    "Mix yoghurt with lemon juice and dried mint. Season to taste.",
+    "Remove tray bake from oven once sweet potatoes are soft and cooked through. Top with the yoghurt dressing and serve."
+  ],
+  "bulk_up": "Double the sweet potato and veggies and use the whole block of paneer. Add tenderstem broccoli on the side. Serve with couscous.",
+  "bulk_down": null,
+  "storage": "Store tray bake and leftover yoghurt separately in airtight containers. Reheat thoroughly in microwave.",
+  "notes": "Creator recommends making this towards the end of the week if only making 2 portions, so remaining paneer stays fresh. Leftover paneer works well in a paneer curry the following week.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "twin": {
+    "twin_id": "halloumi-black-bean-tray-bake-tacos",
+    "twin_reason": "Both are tray bakes with a spiced, North African-leaning flavour profile. Similar method, interchangeable as weeknight oven meals."
+  },
+  "alternative_proteins": [
+    "chicken thigh",
+    "lamb chops",
+    "prawns",
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

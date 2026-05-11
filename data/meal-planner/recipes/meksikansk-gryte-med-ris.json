@@ -1,0 +1,81 @@
+{
+  "id": "meksikansk-gryte-med-ris",
+  "name": "Mexican Rice Stew",
+  "original_title": "Meksikansk gryte med ris",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/meksikansk-gryte-med-ris/",
+  "image": "images/recipes/meksikansk-gryte-med-ris.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "quick",
+    "comfort",
+    "one-pot",
+    "girl-dinner",
+    "budget"
+  ],
+  "alternative_proteins": [
+    "chicken mince",
+    "pork mince",
+    "turkey mince",
+    "plant-based mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g lean beef mince (karbonadedeig)"
+    ],
+    "grains_and_carbs": [
+      "100g long grain rice (dry weight)"
+    ],
+    "vegetables": [
+      "0.5 red pepper (diced)",
+      "0.5 tin black beans (drained)",
+      "handful frozen sweetcorn",
+      "400g tinned chopped tomatoes"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp neutral oil",
+      "sour cream (to serve)"
+    ],
+    "aromatics": [
+      "2 garlic cloves (minced)",
+      "0.5 red chilli (sliced, to serve)",
+      "0.5 lime (to serve)",
+      "fresh coriander (to serve)"
+    ],
+    "pantry": [
+      "2 tsp taco seasoning",
+      "1 tsp smoked paprika",
+      "0.5 tsp cumin",
+      "200ml water or stock",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Fry beef mince in neutral oil until browned.",
+    "Add garlic, taco seasoning, paprika and cumin. Cook for 1 minute.",
+    "Add diced pepper, chopped tomatoes and water/stock. Stir well.",
+    "Add uncooked rice. Stir and bring to a boil.",
+    "Cover and simmer on medium-low for 20 minutes, stirring occasionally, until rice is cooked and has absorbed the liquid.",
+    "Add black beans and sweetcorn. Stir through and heat for 2 minutes.",
+    "Serve with sour cream, fresh coriander, sliced chilli and a wedge of lime."
+  ],
+  "bulk_up": "Double all quantities for 4 portions.",
+  "bulk_down": null,
+  "storage": "Fridge 3 days. Rice absorbs liquid — add water when reheating.",
+  "notes": "Trine describes this as 'much better than the packet version'. All-in-one-pot — the rice cooks in the tomato stock with the mince, absorbing all the flavour. Adjust chilli to taste.",
+  "twin": {
+    "twin_id": "chili-sin-carne-sotpotet",
+    "twin_reason": "Both are Tex-Mex one-pot recipes with beans and bold spicing. The chili sin carne is vegetarian with lentils and sweet potato; this is a quick beef and rice version."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "thai-coconut-noodle-soup",
+  "name": "Thai Coconut Noodle Soup",
+  "source_account": "@alfiecooks",
+  "publication": "The Veg Table",
+  "source_url": "https://alfiecooks.substack.com/p/thai-coconut-noodle-soup",
+  "image": "images/recipes/thai-coconut-noodle-soup.jpg",
+  "servings": "2",
+  "time": "35 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "high-protein",
+    "comfort",
+    "quick",
+    "girl-dinner",
+    "hosting",
+    "asian-inspired"
+  ],
+  "scaling_note": "Original serves 4. Scaled to 2 portions. Double for hosting.",
+  "alternative_proteins": [
+    "chicken breast (instead of tofu — poach in the broth)",
+    "prawns",
+    "salmon"
+  ],
+  "ingredients": {
+    "protein": [
+      "150g extra firm tofu (torn into chunks)"
+    ],
+    "grains_and_carbs": [
+      "rice noodles (flat or thin, to serve)"
+    ],
+    "vegetables": [
+      "0.5 large sweet potato (chopped into bite-sized chunks)",
+      "100g tenderstem broccoli",
+      "toasted sesame seeds (to serve)",
+      "fresh coriander (to serve)",
+      "crispy chilli oil (to serve)",
+      "spring onion (to serve)"
+    ],
+    "dairy_and_fats": [
+      "200ml coconut milk",
+      "0.5 tbsp coconut or neutral oil (for tofu)",
+      "0.5 tbsp coconut oil (for broth)"
+    ],
+    "aromatics": [
+      "1 large garlic clove (minced)",
+      "0.5 thumb-sized knob of ginger (minced)",
+      "0.5 tsp lemongrass paste or fresh lemongrass (minced)",
+      "juice of 0.25-0.5 lime"
+    ],
+    "pantry": [
+      "1 tsp Thai red curry paste",
+      "0.5 tbsp peanut butter (optional)",
+      "0.5 tbsp rice wine vinegar",
+      "500ml mushroom stock (mushroom powder or stock cube)",
+      "0.5 tbsp soy sauce",
+      "0.5 tbsp vegan fish sauce (or extra soy sauce)",
+      "0.5 tbsp brown sugar",
+      "0.5 tbsp vegetarian oyster/mushroom sauce (for tofu, or use teriyaki or soy sauce)",
+      "1 tbsp soy sauce (for sweet potato)",
+      "1 tbsp maple syrup (for sweet potato)"
+    ]
+  },
+  "steps": [
+    "Roast sweet potato: toss chunks with soy sauce and maple syrup. Roast at 190°C fan for 15–20 minutes, shaking halfway. Add broccoli for the last 10 minutes until tender and slightly charred.",
+    "Make the broth: heat oil in a saucepan over medium heat. Add garlic, ginger and curry paste. Fry for 2–3 minutes until fragrant. Add peanut butter if using and let melt for 1–2 minutes.",
+    "Add rice vinegar, stir and let cook off for 30 seconds. Slowly pour in stock and coconut milk, whisking as you go. Season with fish sauce, soy sauce and brown sugar. Simmer on medium-low for 10–15 minutes.",
+    "Make crispy tofu: heat oil in a non-stick pan. Add tofu, season with salt and pepper. Fry until crisp on each side, about 3–4 minutes. Toss with mushroom stir fry sauce to finish.",
+    "Squeeze lime juice into broth and check seasoning. Cook or soak noodles as per packet instructions.",
+    "Bowl up: noodles, broth, sweet potato, broccoli, crispy tofu. Garnish with coriander, sesame seeds, chilli oil and spring onion."
+  ],
+  "bulk_up": "Double back to full 4-portion recipe — great for hosting or meal prep.",
+  "bulk_down": null,
+  "storage": "Broth keeps in fridge 3 days — store without noodles. Add fresh noodles when reheating.",
+  "notes": "From Alfie Steiner's 'The Veg Table' Substack. Mushroom stock is the key to the broth's depth — mushroom powder or stock cubes give a richer umami than standard vegetable stock. No pak choi in this recipe — the broccoli is already the green. Peanut butter is optional but recommended.",
+  "twin": {
+    "twin_id": "quick-spicy-coconut-noodles",
+    "twin_reason": "Both are quick coconut milk noodle soups with Thai-inspired spicing. The Alfie version has more elements — roasted sweet potato, crispy tofu, broccoli; the Dished by Kate version is simpler and faster. Same broth direction."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "asiatisk-kyllingsalat-mango-peanott",
+  "name": "Asian Chicken Salad with Mango and Peanut Dressing",
+  "original_title": "Asiatisk kyllingsalat med mango, spisskål og peanøttdressing",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/asiatisk-kyllingsalat-med-mango-spisskaal-og-peanottdressing/",
+  "image": "images/recipes/asiatisk-kyllingsalat-mango-peanott.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "salad",
+    "asian-inspired",
+    "girl-dinner",
+    "hosting",
+    "summer"
+  ],
+  "scaling_note": "Original serves 4+. Scaled to 2 portions.",
+  "method_note": "Full recipe paywalled on Trinesmatblogg.no — visible: 500g kyllinglårfilet/kyllingbryst, peanøttsmør, olivenolje. Method reconstructed from Asian peanut chicken salad technique.",
+  "alternative_proteins": [
+    "prawns",
+    "tofu (pressed, grilled)",
+    "smoked chicken breast"
+  ],
+  "ingredients": {
+    "protein": [
+      "250g chicken thigh fillets or breast"
+    ],
+    "grains_and_carbs": [],
+    "vegetables": [
+      "0.25 red pointed cabbage / hispi (finely shredded)",
+      "2 carrots (julienned)",
+      "0.5 cucumber (sliced)",
+      "4-5 radishes (thinly sliced)",
+      "0.5 mango (diced or sliced)",
+      "2 spring onions (sliced)",
+      "fresh coriander"
+    ],
+    "dairy_and_fats": [
+      "2-3 tbsp peanut butter",
+      "2 tbsp olive oil (for dressing)"
+    ],
+    "aromatics": [
+      "juice of 0.5 lime",
+      "1 garlic clove (minced, for dressing)",
+      "0.5 tsp fresh ginger (grated)"
+    ],
+    "pantry": [
+      "1 tbsp soy sauce",
+      "1 tbsp honey or maple syrup",
+      "1 tsp sesame oil",
+      "1 tsp rice vinegar",
+      "chilli flakes (optional)",
+      "salt & pepper",
+      "sesame seeds (to serve)"
+    ]
+  },
+  "steps": [
+    "Season chicken with salt and pepper. Pan-fry or grill over medium-high heat until golden and cooked through, about 5–6 minutes per side. Rest and slice.",
+    "Make peanut dressing: whisk together peanut butter, olive oil, soy sauce, honey, lime juice, sesame oil, rice vinegar, garlic and ginger. Add a splash of warm water to loosen if needed.",
+    "Prep all salad vegetables and mango.",
+    "Arrange salad base in bowls. Top with sliced chicken and mango.",
+    "Drizzle generously with peanut dressing. Top with fresh coriander, sesame seeds and sliced spring onion."
+  ],
+  "bulk_up": "Double all — great for a hosting salad.",
+  "bulk_down": null,
+  "storage": "Keep dressing and salad separate. Dressed salad keeps 1 day. Chicken keeps 3 days.",
+  "notes": "Pointed cabbage (spisskål) is sweeter and more tender than regular white cabbage — hispi cabbage is the closest UK equivalent. The mango and peanut combination is the defining flavour of this dish.",
+  "twin": {
+    "twin_id": "crunchy-thai-noodle-salad",
+    "twin_reason": "Both are Asian-inspired salads with a creamy peanut dressing and lots of crunchy fresh vegetables. The Thai noodle salad has rice noodles; this is grain-free with mango as the sweet element."
+  }
+}

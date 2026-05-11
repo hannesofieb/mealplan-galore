@@ -1,0 +1,61 @@
+{
+  "id": "crispy-gnocchi-bites",
+  "name": "Crispy Gnocchi Bites",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DXEbOByqLPx/",
+  "image": "images/recipes/crispy-gnocchi-bites.jpg",
+  "servings": "1-2 as snack/side",
+  "time": "15 min",
+  "meal_type": [
+    "snack",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "quick",
+    "girl-dinner",
+    "hosting",
+    "budget",
+    "air-fryer",
+    "ten-minute-baddies",
+    "side"
+  ],
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [
+      "leftover gnocchi (half a pack approx)"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "grated cheese (to top)",
+      "olive oil (drizzle)"
+    ],
+    "aromatics": [
+      "1 tsp garlic",
+      "1 tsp dried parsley"
+    ],
+    "pantry": [
+      "1 tsp smoked paprika",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Place gnocchi in a bowl and drizzle with olive oil.",
+    "Season with smoked paprika, garlic, dried parsley, salt and pepper. Mix well.",
+    "Air fry at 180°C for 12–15 minutes, shaking halfway.",
+    "Top with grated cheese and extra dried parsley."
+  ],
+  "bulk_up": "Use a full pack of gnocchi.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh and crispy.",
+  "notes": "Uses leftover gnocchi from BOAB week 7 meal 1 (creamy sausage and pea gnocchi). Creator used these as croutons on a salad and as a dipping snack with ranch. Great topping for the peri peri tofu rice bake too. Cook from raw gnocchi if no leftovers. Can be made fresh from uncooked gnocchi any time — not just as a leftover use-up.",
+  "twin": {
+    "twin_id": "creamy-sausage-pea-gnocchi",
+    "twin_reason": "This is the leftover use-up recipe for the creamy sausage and pea gnocchi — make both in the same week. Any leftover gnocchi goes straight into the air fryer."
+  }
+}

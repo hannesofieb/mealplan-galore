@@ -1,0 +1,85 @@
+{
+  "id": "crispy-greek-smash-wraps",
+  "name": "Crispy Greek-ish Smash Wraps",
+  "source_account": "@sah.paige",
+  "source_url": "https://www.instagram.com/p/DVJSFk6DSpA/",
+  "image": "images/recipes/crispy-greek-smash-wraps.jpg",
+  "servings": "3",
+  "time": "35 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer",
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "hosting",
+    "girl-dinner",
+    "quick",
+    "spring",
+    "summer"
+  ],
+  "scaling_note": "Original recipe uses 900g (900g) pork — enough for 6+ wraps. Scaled to 3 portions (2 dinner + 1 leftover lunch) using 450g pork. Double back to original quantities for a hosting situation.",
+  "alternative_proteins": [
+    "lamb mince",
+    "beef mince",
+    "chicken mince",
+    "turkey mince",
+    "pork mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "450g ground pork (mince)"
+    ],
+    "grains_and_carbs": [
+      "3-4 flour tortillas"
+    ],
+    "vegetables": [
+      "1 cucumber (cut into wedges)",
+      "2 tomatoes (sliced)",
+      "marinated red onions (see method)"
+    ],
+    "dairy_and_fats": [
+      "1 small pot greek yoghurt (approx 150g)",
+      "olive oil"
+    ],
+    "aromatics": [
+      "2 cloves garlic (grated, for pork)",
+      "1 clove garlic (grated, for yoghurt sauce)",
+      "big handful fresh dill (chopped)",
+      "juice of 1 lemon"
+    ],
+    "pantry": [
+      "1 tbsp Italian seasoning",
+      "0.5 tbsp Greek seasoning (or mix of oregano, garlic powder, onion powder, dried mint)",
+      "1 tsp salt",
+      "plenty of black pepper",
+      "red wine vinegar (for marinated onions)",
+      "sugar (for marinated onions)",
+      "salt (for marinated onions)"
+    ]
+  },
+  "steps": [
+    "Make marinated onions first: thinly slice half a red onion. Mix with red wine vinegar, a pinch of sugar and salt. Toss and leave to marinate for at least 20 minutes, flipping halfway.",
+    "Make dill yoghurt sauce: stir together greek yoghurt, lemon juice, grated garlic, chopped dill, salt and pepper. Refrigerate until ready.",
+    "Mix pork mince with grated garlic, Italian seasoning, Greek seasoning, salt and plenty of black pepper. Mix until well combined.",
+    "Spread a thin layer of the pork mixture directly onto one side of each tortilla — thin and all the way to the edge (pork shrinks when cooking).",
+    "Heat a pan over medium heat with a little olive oil. Place tortilla pork-side down. Press gently so all the meat contacts the pan.",
+    "Cook for 3–4 minutes until pork releases and is browned. Flip tortilla-side down. Cook 1 more minute until tortilla is golden and crispy.",
+    "Top with a generous spoonful of dill yoghurt, cucumber wedges, sliced tomatoes and marinated red onions."
+  ],
+  "bulk_up": "Use original 900g pork — makes 6+ wraps, ideal for hosting 4 people.",
+  "bulk_down": "225g pork for 1–2 wraps as a quick solo meal.",
+  "storage": "Assembled wraps are best fresh. Store pork, yoghurt and toppings separately — reheat pork wraps in a dry pan to re-crisp.",
+  "notes": "The technique of spreading raw mince directly onto the tortilla and pressing into a hot pan is the key to the crispy smash effect. It must be thin — too thick and it won't cook through. Greek seasoning can be subbed with a mix of dried oregano, garlic powder, onion powder and dried mint if you can't find it. Creator's original note: eat over your sink — highly recommended.",
+  "twin": {
+    "twin_id": "chickpea-chicken-caesar-crunch-wraps",
+    "twin_reason": "Both use a pan-crisp wrap technique for a crunchy shell. Pork smash vs crispy chicken — same satisfying crunch, different protein and flavour profile."
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "wild-rice-kale-chicken-salad",
+  "name": "Wild Rice & Kale Salad with Apple, Cranberry & Balsamic Dressing",
+  "source_account": "@faithsfresh",
+  "source_url": "https://www.instagram.com/p/C_em-5qJ-lL/",
+  "image": "images/recipes/wild-rice-kale-chicken-salad.jpg",
+  "servings": "2",
+  "time": "40 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "salad",
+    "meal-prep",
+    "girl-dinner",
+    "hosting",
+    "budget"
+  ],
+  "alternative_proteins": [
+    "grilled halloumi (vegetarian version)",
+    "salmon fillet",
+    "roasted chickpeas (vegan version)",
+    "turkey breast"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 chicken breast (cooked and cut into small cubes)"
+    ],
+    "grains_and_carbs": [
+      "130g (0.75 cup) brown or wild rice (cooked)"
+    ],
+    "vegetables": [
+      "1 bunch kale (about 480ml, stems removed and finely chopped)"
+    ],
+    "dairy_and_fats": [
+      "goat cheese or vegan cheese (to crumble on top)",
+      "60ml olive oil (for dressing)",
+      "little drizzle olive oil (to massage kale)"
+    ],
+    "aromatics": [
+      "2 tbsp lemon juice (for kale massage + dressing)",
+      "fresh coriander or parsley (60ml for dressing)",
+      "juice of additional half lemon (for dressing)"
+    ],
+    "pantry": [
+      "1 apple (finely diced)",
+      "60ml dried cranberries (chopped)",
+      "60ml toasted almonds",
+      "2 tbsp balsamic vinegar",
+      "1 tsp maple syrup",
+      "1 tsp dijon mustard",
+      "0.25 tsp salt",
+      "0.25 tsp black pepper"
+    ]
+  },
+  "steps": [
+    "Cook brown or wild rice as per packet instructions. Cool.",
+    "Remove kale stems and finely chop the leaves. Add to a bowl, drizzle with a little olive oil and lemon juice, and massage firmly with your hands for 1 minute until softened.",
+    "Make the dressing: blend olive oil, balsamic vinegar, lemon juice, maple syrup, dijon mustard, salt, pepper and fresh herbs until smooth.",
+    "Cook chicken breast any way you like — grill, pan-fry or bake. Cut into small cubes.",
+    "Combine massaged kale, cooled rice, diced apple, cranberries, toasted almonds and chicken.",
+    "Pour dressing over the salad and toss until fully coated.",
+    "Top with crumbled goat cheese. Serve with sweet potato fries if desired."
+  ],
+  "bulk_up": "Double the salad quantities — dressing also doubles easily.",
+  "bulk_down": null,
+  "storage": "Keeps well in fridge up to 3 days undressed. Add dressing just before eating. Kale doesn't go soggy like other leaves.",
+  "notes": "Inspired by the Wild Rice & Kale Salad at Cubby's restaurant. Massaging the kale is essential — it breaks down the fibres and makes it genuinely enjoyable to eat raw. The apple and cranberry add sweetness that pairs beautifully with the balsamic. A great meal prep salad since kale holds up well.",
+  "twin": {
+    "twin_id": "winter-caesar-slaw-cannellini-beans",
+    "twin_reason": "Both are hearty kale-based salads designed for meal prep — the kale holds up in the fridge without going soggy. Caesar slaw is richer with croutons; this one is lighter and fruit-forward."
+  }
+}

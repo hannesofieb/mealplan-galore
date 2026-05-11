@@ -1,0 +1,100 @@
+{
+  "id": "emsbalance-pesto-tacos-cottage-pie-week-6",
+  "name": "5 Veggie Dinners: Pesto Bake, Cornflake Tofu, Tacos, Chilli Mac & Cottage Pies",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DVQm4W8CntI/",
+  "substack_url": "https://emsbalance.substack.com/p/week-6-babe-on-a-budget",
+  "image": "images/meal-plans/emsbalance-pesto-tacos-cottage-pie-week-6.jpg",
+  "season": ["all"],
+  "tags": ["vegetarian", "budget", "comfort", "meal-prep", "leftovers-for-lunch", "girl-dinner", "freezer-friendly"],
+  "total_shop_cost": "£36.46 (Sainsbury's, prices vary)",
+  "series": "Babe on a Budget — Episode 6",
+  "notes": "First week published on Substack in long form. Leftover ciabattas from meal 2 feed into meal 3 as garlic bread — a deliberate zero-waste link. Meal 3 (chilli macaroni) makes 4 portions — the largest batch of the week.",
+  "days": {
+    "monday": {
+      "dinner": "sausage-pesto-mozzarella-potato-bake",
+      "lunch": "leftovers"
+    },
+    "tuesday": {
+      "dinner": "tofu-cornflake-crunch-ciabattas",
+      "lunch": "leftovers",
+      "note": "Save leftover ciabattas for garlic bread with meal 3"
+    },
+    "wednesday": {
+      "dinner": "cheesy-chilli-macaroni",
+      "lunch": "leftovers",
+      "note": "Use leftover ciabattas from Tuesday as garlic bread"
+    },
+    "thursday": {
+      "dinner": "hot-honey-halloumi-tacos-charred-corn",
+      "lunch": "leftovers"
+    },
+    "friday": {
+      "dinner": "mini-cheesy-cottage-pies",
+      "lunch": "leftovers"
+    }
+  },
+  "breakfast_options": "emsbalance-budget-week-6-breakfast",
+  "store_cupboard_staples": [
+    "oil",
+    "minced garlic",
+    "chilli flakes",
+    "dried parsley",
+    "plain flour",
+    "smoked paprika",
+    "salt & pepper",
+    "hot chilli powder",
+    "mixed herbs",
+    "cayenne pepper",
+    "veggie stock",
+    "BBQ sauce",
+    "tomato puree",
+    "dried rosemary",
+    "butter (optional)",
+    "marmite (optional)",
+    "frozen peas (optional)"
+  ],
+  "shopping_list": {
+    "protein": [
+      "6-8 veggie sausages",
+      "200g extra firm tofu",
+      "300g veggie mince",
+      "225g halloumi",
+      "12 eggs",
+      "400g kidney beans in chilli sauce"
+    ],
+    "grains_and_carbs": [
+      "2kg white potatoes",
+      "500g macaroni pasta",
+      "4 stonebaked ciabatta rolls",
+      "10 mini taco wraps",
+      "sourdough loaf",
+      "500g cornflakes cereal"
+    ],
+    "vegetables": [
+      "2 red onions",
+      "1 white onion",
+      "1 carrot",
+      "200g tenderstem broccoli",
+      "325g baby plum tomatoes",
+      "1 red pepper",
+      "300g mushrooms",
+      "little gem lettuce",
+      "1 avocado",
+      "157g sweetcorn",
+      "pickled red onions"
+    ],
+    "dairy_and_fats": [
+      "125g mozzarella ball",
+      "220g mature cheddar",
+      "500ml mayonnaise"
+    ],
+    "pantry": [
+      "190g red pesto",
+      "400g chopped tomatoes",
+      "250g hot honey",
+      "mild & smoky BBQ seasoning",
+      "gravy granules"
+    ]
+  }
+}

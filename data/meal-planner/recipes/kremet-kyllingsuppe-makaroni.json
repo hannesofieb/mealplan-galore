@@ -1,0 +1,79 @@
+{
+  "id": "kremet-kyllingsuppe-makaroni",
+  "name": "Creamy Chicken Soup with Macaroni",
+  "original_title": "Kremet kyllingsuppe med makaroni",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/kremet-kyllingsuppe-med-makaroni/",
+  "image": "images/recipes/kremet-kyllingsuppe-makaroni.jpg",
+  "servings": "2",
+  "time": "45 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "meal-prep",
+    "freezer-friendly"
+  ],
+  "alternative_proteins": [
+    "leftover rotisserie chicken",
+    "chicken thighs"
+  ],
+  "ingredients": {
+    "protein": [
+      "250-300g chicken breast or thigh (cut into pieces)"
+    ],
+    "grains_and_carbs": [
+      "125g macaroni (dry weight)"
+    ],
+    "vegetables": [
+      "0.5 red pepper (diced)",
+      "0.5 red onion (diced)",
+      "1 tomato (diced)",
+      "1 celery stalk (sliced)",
+      "1 carrot (sliced)"
+    ],
+    "dairy_and_fats": [
+      "100ml cream",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "2 garlic cloves (minced)",
+      "fresh basil (to serve)"
+    ],
+    "pantry": [
+      "600ml chicken stock",
+      "0.5 tsp chilli flakes",
+      "1 tsp dried oregano",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Heat olive oil in a large pot. Fry red onion, red pepper, carrot and celery until softened, about 5 minutes.",
+    "Add garlic, oregano and chilli flakes. Cook for 1 minute.",
+    "Add chicken pieces and fry until lightly coloured.",
+    "Pour in chicken stock. Bring to a boil, then simmer for 15 minutes.",
+    "Add macaroni and diced tomato. Cook for a further 10 minutes until pasta is cooked.",
+    "Stir in cream and season with salt and pepper.",
+    "Serve topped with fresh basil and a pinch of chilli flakes."
+  ],
+  "bulk_up": "Double all quantities — freezes well.",
+  "bulk_down": null,
+  "storage": "Fridge 3 days or freeze. Pasta absorbs liquid — add stock when reheating.",
+  "notes": "A hearty, warming soup that's more of a minestrone-style stew. The cream adds richness without being heavy.",
+  "twin": {
+    "twin_id": "roasted-tomato-soup",
+    "twin_reason": "Both are warming autumn/winter soups with a creamy element and bold flavour — the chicken soup has more texture with pasta and veg; the tomato soup is blended and smooth."
+  }
+}

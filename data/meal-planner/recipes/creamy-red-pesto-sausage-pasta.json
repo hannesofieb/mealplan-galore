@@ -1,0 +1,65 @@
+{
+  "id": "creamy-red-pesto-sausage-pasta",
+  "name": "Creamy Red Pesto & Sausage Pasta",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DPwdGESiqID/?img_index=1",
+  "image": "images/recipes/creamy-red-pesto-sausage-pasta.jpg",
+  "servings": "2-4",
+  "time": "30 min",
+  "meal_type": "dinner",
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "tags": [
+    "vegetarian",
+    "pasta",
+    "meal-prep",
+    "freezer-friendly",
+    "budget"
+  ],
+  "ingredients": {
+    "protein": [
+      "8 sausages (skins off)"
+    ],
+    "grains_and_carbs": [
+      "250g-300g pasta"
+    ],
+    "vegetables": [
+      "1 red onion",
+      "handful of spinach"
+    ],
+    "dairy_and_fats": [
+      "2 tbsp cream cheese",
+      "1 mozzarella ball",
+      "1 tbsp oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "fresh parsley"
+    ],
+    "pantry": [
+      "3/4 jar of red pesto",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Cook pasta as per packet instructions. Set aside a large mug of pasta water before draining.",
+    "Fry the onion until soft, then add sausages, breaking them down as they cook until browned.",
+    "Add pesto, cream cheese, salt & pepper. Loosen with pasta water.",
+    "Add cooked pasta and continue adding pasta water until silky and at desired consistency.",
+    "Wilt through spinach and add fresh parsley, then top with torn mozzarella.",
+    "Either bake for 20–30 minutes, cover on the hob, or set under the grill until the cheese is melted and bubbling.",
+    "Serve with fresh parsley and black pepper."
+  ],
+  "bulk_up": "Serve with broccoli & peas, add a garlic baguette, or use a little more pasta.",
+  "bulk_down": "Reduce pasta to 150g, use 6 sausages and save 2 for a sausage sandwich. Go lighter on pesto and cream cheese.",
+  "storage": "Fridge up to 3 days in an airtight container.",
+  "notes": "Can scale down with less pasta and pesto.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "alternative_proteins": [
+    "chicken thigh (sliced)",
+    "bacon lardons",
+    "chorizo"
+  ]
+}

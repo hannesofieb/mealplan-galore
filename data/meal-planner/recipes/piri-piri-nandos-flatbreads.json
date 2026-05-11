@@ -1,0 +1,85 @@
+{
+  "id": "piri-piri-nandos-flatbreads",
+  "name": "Piri Piri Nando's Style Flatbreads",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DTP7EI2ipuv/",
+  "image": "images/recipes/piri-piri-nandos-flatbreads.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "summer",
+    "spring"
+  ],
+  "tags": [
+    "vegetarian",
+    "spicy",
+    "quick",
+    "budget",
+    "girl-dinner",
+    "flatbread"
+  ],
+  "ingredients": {
+    "protein": [
+      "100g halloumi (sliced)"
+    ],
+    "grains_and_carbs": [
+      "2-3 sweet potatoes (sliced)",
+      "2 greek style flatbreads"
+    ],
+    "vegetables": [
+      "handful tenderstem broccoli",
+      "0.5 cup frozen peas (optional)",
+      "baby gem lettuce"
+    ],
+    "dairy_and_fats": [
+      "3 tbsp natural yoghurt",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "1 tsp dried mint",
+      "1 tsp chilli flakes"
+    ],
+    "pantry": [
+      "2 tbsp peri peri sauce",
+      "1 tbsp chilli jam (optional)",
+      "1 tsp smoked paprika",
+      "1 tsp hot chilli powder",
+      "1 tsp onion granules",
+      "1 tsp cinnamon",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Slice sweet potato, drizzle with oil and season with salt, pepper, smoked paprika, hot chilli powder, onion granules and cinnamon. Mix well and air fry at 180°C for around 25 minutes until soft.",
+    "Boil tenderstem broccoli (and peas if using) until done. Drain and set aside.",
+    "Slice halloumi and pan fry in a little oil until starting to colour. Drizzle over peri peri sauce, brush across the halloumi, flip and repeat until caramelised.",
+    "Heat flatbreads for about a minute. Spread with yoghurt and optional chilli jam.",
+    "Layer on baby gem lettuce, peri peri halloumi and sweet potato.",
+    "Return veggies to the pan with olive oil, salt, chilli flakes and mint. Heat through and add to the flatbread.",
+    "Finish with an extra drizzle of peri peri sauce and serve."
+  ],
+  "bulk_up": "Use the whole block of halloumi and all 4 flatbreads.",
+  "bulk_down": null,
+  "storage": "Store each element separately in airtight containers. Reheat thoroughly and assemble fresh.",
+  "notes": "Leftover flatbreads from this recipe can be used as garlic flatbreads for meal 5 (hot honey harissa pasta) — brush with olive oil, garlic and parsley and air fry for 5 minutes.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "twin": {
+    "twin_id": "hot-honey-harissa-pasta",
+    "twin_reason": "Meal 4 and 5 from the same week — leftover flatbreads from the piri piri dish become the garlic bread side for this pasta. Make them back to back for zero waste."
+  },
+  "alternative_proteins": [
+    "chicken thigh",
+    "pork tenderloin",
+    "prawns",
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

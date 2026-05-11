@@ -1,0 +1,67 @@
+{
+  "id": "triple-choc-salty-slice",
+  "name": "Triple Choc Salty Slice",
+  "source_account": "@itsmarianova",
+  "source_url": "https://www.instagram.com/p/DNxSWj94tHs/",
+  "image": "images/recipes/triple-choc-salty-slice.jpg",
+  "servings": "8-10 slices",
+  "time": "15 min + fridge time",
+  "meal_type": [
+    "snack",
+    "breakfast"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "no-cook",
+    "sweet",
+    "hosting",
+    "budget"
+  ],
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [
+      "480ml almond flour",
+      "2 tbsp collagen powder (optional)"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "1 tbsp melted coconut oil",
+      "0.5 cup nut butter (almond or peanut)"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "2 tbsp cacao or cocoa powder (for base)",
+      "crack of salt (for base)",
+      "0.25 cup maple syrup (for base, plus extra dashes as needed)",
+      "80ml maple syrup (for caramel layer)",
+      "1-2 tbsp cacao or cocoa powder (for caramel layer)",
+      "salt to taste (for caramel layer)",
+      "dark chocolate (melted, for topping)",
+      "flaky sea salt (to top)"
+    ]
+  },
+  "steps": [
+    "Make the base: combine almond flour, cacao, salt and melted coconut oil. Add maple syrup gradually until the mixture reaches a doughy consistency — keep adding small dashes until right.",
+    "Line a small baking tray or container with baking paper and press the base down firmly.",
+    "Make the choc caramel: mix nut butter, maple syrup and cacao together until emulsified. The more you mix, the more caramel-like the texture becomes.",
+    "Spread the caramel layer over the base.",
+    "Melt dark chocolate and pour over the top.",
+    "Top with flaky sea salt.",
+    "Store in the fridge to set — at least 1 hour."
+  ],
+  "bulk_up": null,
+  "bulk_down": "Halve all quantities for a smaller batch.",
+  "storage": "Fridge in an airtight container. Keeps up to a week. Can also be frozen.",
+  "notes": "Gluten-free and dairy-free. The doughy consistency for the base is achieved gradually — add maple syrup in small dashes rather than all at once. The nut butter caramel sets firm in the fridge. Use peanut butter for a nuttier flavour or almond butter for something milder.",
+  "twin": {
+    "twin_id": "healthy-chickpea-chocolate-spread",
+    "twin_reason": "Both are chocolate-forward, refined-sugar-free, no-bake sweet treats that can be made in advance and stored in the fridge. Great to make both and have a chocolate snack rotation."
+  }
+}

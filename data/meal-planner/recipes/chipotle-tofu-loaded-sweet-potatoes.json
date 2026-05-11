@@ -1,0 +1,72 @@
+{
+  "id": "chipotle-tofu-loaded-sweet-potatoes",
+  "name": "Chipotle Tofu Loaded Sweet Potatoes",
+  "source_account": "@sophiethenutritionist",
+  "source_url": "https://www.instagram.com/p/DXFPVhZDMv9/",
+  "image": "images/recipes/chipotle-tofu-loaded-sweet-potatoes.jpg",
+  "servings": "1",
+  "time": "45 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "high-protein",
+    "gluten-free",
+    "girl-dinner",
+    "budget",
+    "spicy"
+  ],
+  "notes_on_series": "Uses leftover crumbled chipotle tofu and smoky black beans from the chipotle tofu burrito bowl recipe. Also works standalone — just make a small batch of crumbled chipotle tofu fresh.",
+  "alternative_proteins": [
+    "leftover chicken",
+    "tinned tuna with chipotle seasoning",
+    "beef or pork mince (taco-seasoned)"
+  ],
+  "ingredients": {
+    "protein": [
+      "half-batch crumbled chipotle tofu (from burrito bowls — approx 100-110g crumbled tofu in chipotle glaze)",
+      "spoonfuls of smoky black beans (from burrito bowls)"
+    ],
+    "grains_and_carbs": [
+      "1 medium sweet potato"
+    ],
+    "vegetables": [
+      "0.25-0.5 avocado (cubed)",
+      "lime-coriander slaw (on the side — see burrito bowl recipe notes)"
+    ],
+    "dairy_and_fats": [
+      "feta (crumbled, to top)",
+      "olive oil (to drizzle sweet potato)",
+      "pickled red onions"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "Slice sweet potato lengthways. Drizzle cut side with olive oil, salt and pepper.",
+    "Bake flesh side down for 40–45 minutes until completely soft and lightly caramelised on the edges.",
+    "Place sweet potato halves in a container or on a plate.",
+    "Top with a generous spoonful of smoky black beans and crumbled chipotle tofu.",
+    "Add cubed avocado, crumble over feta and finish with pickled red onions.",
+    "Serve with lime-coriander slaw on the side."
+  ],
+  "bulk_up": "Use a full sweet potato and a whole portion of tofu and beans for a more substantial meal.",
+  "bulk_down": null,
+  "storage": "Store sweet potato and toppings separately. Reheat sweet potato in oven or microwave before assembling.",
+  "notes": "Third of three Sophie Gastman packed lunches using chipotle tofu and black beans as the base. Works beautifully as a standalone girl dinner — the sweet potato caramelises on the cut side when baked face-down, creating a naturally sweet, soft base for the spicy tofu and beans.",
+  "twin": {
+    "twin_id": "baked-sweet-potato-mince-cottage-cheese",
+    "twin_reason": "Both are loaded baked sweet potato dinners with a spiced protein topping and fresh garnishes — chipotle tofu and black beans here vs taco mince and cottage cheese. Same format, different protein direction."
+  }
+}

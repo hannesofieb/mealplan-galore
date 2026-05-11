@@ -1,0 +1,66 @@
+{
+  "id": "guacamole-and-chips",
+  "name": "Guacamole & Chips",
+  "source_account": "@emsbalance",
+  "source_url": "https://emsbalance.substack.com/p/ep-1-babe-on-a-budget-hosts",
+  "image": "images/recipes/guacamole-and-chips.jpg",
+  "servings": "4 as a side/starter",
+  "time": "5 min",
+  "meal_type": [
+    "snack",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "quick",
+    "hosting",
+    "budget",
+    "girl-dinner",
+    "ten-minute-baddies",
+    "side"
+  ],
+  "series": "Babe on a Budget Hosts — EP 1",
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [
+      "salted tortilla chips"
+    ],
+    "vegetables": [
+      "2 ripe avocados",
+      "1 tbsp red onion (finely diced)"
+    ],
+    "dairy_and_fats": [
+      "olive oil (drizzle)"
+    ],
+    "aromatics": [
+      "minced garlic (to taste)",
+      "lime juice (generous squeeze)",
+      "fresh coriander",
+      "chilli flakes (to taste)"
+    ],
+    "pantry": [
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Mash 2 ripe avocados in a bowl.",
+    "Add diced red onion, minced garlic, lime juice, chilli flakes, fresh coriander and a drizzle of olive oil.",
+    "Taste and adjust — keep adding lime, salt and chilli until it tastes right to you.",
+    "Serve with salted tortilla chips."
+  ],
+  "bulk_up": "More avocados.",
+  "bulk_down": "1 avocado for a smaller portion.",
+  "storage": "Best made fresh — avocado browns quickly. Press clingfilm directly onto the surface to slow browning.",
+  "notes": "Creator notes the cheapest tortilla chips are always the best ones. Eyeball the measurements — taste as you go. Part of the Girls Night Mexican feast alongside enchiladas and creamy charred corn.",
+  "twin": {
+    "twin_id": "hummus-plates-roasted-potatoes-tofu-crumb",
+    "twin_reason": "Both are dip-based sharing plates — guac vs hummus — designed as a relaxed, load-it-up eating experience. Perfect to serve alongside each other for a mezze/sharing spread."
+  }
+}

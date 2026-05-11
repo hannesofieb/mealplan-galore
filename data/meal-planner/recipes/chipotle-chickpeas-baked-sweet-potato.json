@@ -1,0 +1,80 @@
+{
+  "id": "chipotle-chickpeas-baked-sweet-potato",
+  "name": "Chipotle Chickpeas on Baked Sweet Potato",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DPwdGESiqID/?img_index=1",
+  "image": "images/recipes/chipotle-chickpeas-baked-sweet-potato.jpg",
+  "servings": "2-3",
+  "time": "30 min",
+  "meal_type": "dinner",
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "meal-prep",
+    "freezer-friendly",
+    "budget",
+    "gluten-free"
+  ],
+  "ingredients": {
+    "protein": [
+      "400g chickpeas (drained)"
+    ],
+    "grains_and_carbs": [
+      "3 medium sweet potatoes"
+    ],
+    "vegetables": [
+      "1 red onion",
+      "1/2 head of broccoli",
+      "120ml frozen peas",
+      "2 large handfuls of spinach"
+    ],
+    "dairy_and_fats": [
+      "3 tbsp sour cream",
+      "2 tbsp oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "1 tbsp chipotle paste",
+      "1 tsp chilli flakes",
+      "fresh parsley"
+    ],
+    "pantry": [
+      "400g chopped tomatoes",
+      "0.5 veggie stock cube",
+      "1 tbsp BBQ sauce",
+      "1 tsp paprika",
+      "1 tsp mixed herbs",
+      "0.5 tsp cinnamon",
+      "1 tsp garlic granules",
+      "1 tsp onion powder",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Cut sweet potato in half, oil and season generously. Air fry at 180°C for 30 min, or oven at 200°C. If potatoes are large, microwave first for 5–10 minutes.",
+    "Slice and fry the onion until soft. Add minced garlic and fry for a further 2 minutes.",
+    "Add chipotle paste and cook for 2–3 minutes. Add chickpeas and season with salt, pepper, mixed herbs and paprika.",
+    "Add chopped tomatoes, 100ml water, half a veggie stock cube and BBQ sauce. Bring to a boil then simmer until the sauce thickens.",
+    "Stir in sour cream and wilt through spinach. Add fresh parsley.",
+    "Boil veggies until soft. Drain, oil the pan, fry chilli flakes and salt for 1 minute, then toss cooked veggies back in.",
+    "Serve chickpeas on top of sweet potato with extra sour cream and black pepper."
+  ],
+  "bulk_up": "More chickpeas, more veggies and more sweet potato.",
+  "bulk_down": null,
+  "storage": "Fridge up to 3 days. Freezes well.",
+  "notes": null,
+  "season_note": "Available year-round — season tags are suggestions only",
+  "twin": {
+    "twin_id": "roasted-sweet-potato-paneer-curry",
+    "twin_reason": "Both from the same week plan. Make this first — the leftover sweet potatoes carry over into the paneer curry later in the week, keeping waste to zero."
+  },
+  "alternative_proteins": [
+    "chicken thigh (diced)",
+    "lamb mince",
+    "prawns"
+  ]
+}

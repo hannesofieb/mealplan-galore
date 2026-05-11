@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meal Planner — Recipes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="app-shell">
+
+  <header class="topbar">
+    <span class="topbar-brand">🥗 Meal Planner</span>
+    <nav class="topbar-nav">
+      <a href="index.html" class="nav-link active">Recipes</a>
+      <a href="planner.html" class="nav-link">Week planner</a>
+    </nav>
+    <button class="btn btn-primary btn-sm" onclick="openAddModal()">+ Add recipe</button>
+  </header>
+
+  <main class="page">
+
+    <!-- Filters -->
+    <div class="filters-bar">
+      <input type="search" id="search-input" placeholder="Search recipes…" oninput="renderTable()" />
+      <select id="filter-protein" onchange="renderTable()">
+        <option value="">All proteins</option>
+      </select>
+      <select id="filter-meal-type" onchange="renderTable()">
+        <option value="">All meal types</option>
+      </select>
+      <select id="filter-ingredient" onchange="renderTable()">
+        <option value="">Filter by ingredient</option>
+      </select>
+      <button class="btn btn-sm" onclick="clearFilters()">Clear</button>
+    </div>
+
+    <!-- Recipe table -->
+    <div class="card">
+      <div id="recipe-table-wrap">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- Add / Edit Recipe Modal -->
+<div class="modal-backdrop" id="recipe-modal" onclick="handleBackdropClick(event)">
+  <div class="modal">
+    <div class="modal-header">
+      <h2 id="modal-title">Add recipe</h2>
+      <button class="btn btn-icon" onclick="closeModal()" title="Close">✕</button>
+    </div>
+    <div class="modal-body">
+
+      <!-- URL + AI extract -->
+      <div class="field">
+        <label>Recipe URL (Instagram reel or website)</label>
+        <div class="flex gap-2">
+          <input type="url" id="field-url" placeholder="https://…" />
+          <button class="btn btn-sm" onclick="extractFromUrl()" id="extract-btn" style="white-space:nowrap">
+            ✦ Extract
+          </button>
+        </div>
+        <div id="extract-status" style="margin-top:6px"></div>
+      </div>
+
+      <div class="field">
+        <label>Recipe name</label>
+        <input type="text" id="field-name" placeholder="e.g. Lemon garlic salmon" />
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label>Main protein</label>
+          <select id="field-protein">
+            <option value="">— select —</option>
+            <option>Chicken</option>
+            <option>Beef</option>
+            <option>Pork</option>
+            <option>Salmon</option>
+            <option>White fish</option>
+            <option>Shrimp</option>
+            <option>Tofu</option>
+            <option>Eggs</option>
+            <option>Lentils / beans</option>
+            <option>Vegetarian</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Meal type</label>
+          <select id="field-meal-type">
+            <option value="">— select —</option>
+            <option>Breakfast</option>
+            <option>Lunch</option>
+            <option>Dinner</option>
+            <option>Snack</option>
+            <option>Dessert</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Ingredients</label>
+        <div class="tag-input-wrap" id="ingredient-tag-wrap" onclick="focusTagInput()">
+          <!-- tags rendered here -->
+          <input type="text" id="ingredient-tag-input"
+            placeholder="Type an ingredient and press Enter…"
+            onkeydown="handleTagKey(event)"
+            oninput="showTagSuggestions(this.value)"
+            autocomplete="off" />
+        </div>
+        <div style="position:relative">
+          <div class="tag-dropdown" id="tag-dropdown" style="display:none"></div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Notes (optional)</label>
+        <textarea id="field-notes" placeholder="Any extra notes…"></textarea>
+      </div>
+
+    </div>
+    <div class="modal-footer">
+      <button class="btn" onclick="closeModal()">Cancel</button>
+      <button class="btn btn-primary" onclick="saveRecipe()" id="save-btn">Save recipe</button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+<script src="recipes.js"></script>
+</body>
+</html>

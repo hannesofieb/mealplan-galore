@@ -1,0 +1,75 @@
+{
+  "id": "sweet-potato-taco-bowls-avocado-crema",
+  "name": "Sweet Potato Taco Bowls with Avocado Crema",
+  "source_account": "@kalifornia_kravings",
+  "source_url": "https://www.instagram.com/p/DVOqq9sD3DW/",
+  "image": "images/recipes/sweet-potato-taco-bowls-avocado-crema.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "hosting"
+  ],
+  "alternative_proteins": [
+    "beef mince (taco-seasoned)",
+    "chicken thigh",
+    "black beans",
+    "pork mince",
+    "lamb mince"
+  ],
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [
+      "2 large sweet potatoes (cubed)",
+      "rice or grains of choice (optional base)"
+    ],
+    "vegetables": [
+      "handful grape tomatoes (chopped)",
+      "0.25 red onion (finely diced)",
+      "handful fresh coriander (chopped)"
+    ],
+    "dairy_and_fats": [
+      "1 large avocado (or 2 small)",
+      "0.25 cup plain greek yoghurt",
+      "olive oil or avocado oil"
+    ],
+    "aromatics": [
+      "1 garlic clove (for crema)",
+      "juice of 0.5-1 lime (for salsa)"
+    ],
+    "pantry": [
+      "1 tbsp lemon juice",
+      "0.25 tsp garlic salt",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Toss cubed sweet potatoes in oil. Season generously with salt and pepper.",
+    "Air fry at 200°C for 20 minutes, flipping halfway.",
+    "Make avocado crema: blend avocado, greek yoghurt, garlic clove, lemon juice and garlic salt until smooth.",
+    "Make salsa fresca: combine chopped tomatoes, finely diced red onion and coriander. Squeeze lime juice over and mix. Taste and adjust.",
+    "Assemble bowls: sweet potato base, avocado crema, salsa fresca. Add sour cream if desired."
+  ],
+  "bulk_up": "Add a protein — creator recommends ground beef taco meat. Easy to scale for hosting.",
+  "bulk_down": null,
+  "storage": "Keep components separate. Sweet potatoes reheat well in air fryer. Crema browns — make fresh or store with cling film pressed directly on surface.",
+  "notes": "Very flexible bowl — designed as a base that works with any protein. The avocado crema is the standout element. Creator also recommends adding sour cream and salsa fresca as extras.",
+  "twin": {
+    "twin_id": "harissa-paneer-sweet-potato-tray-bake",
+    "twin_reason": "Both are sweet potato-led bowls with a creamy topping and fresh herbs. Harissa and yoghurt vs avocado crema — same satisfying bowl format, different flavour world."
+  }
+}

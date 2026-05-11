@@ -1,0 +1,76 @@
+{
+  "id": "bifftaco",
+  "name": "Beef Tacos",
+  "original_title": "Bifftaco",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/sunn/bifftaco/",
+  "image": "images/recipes/bifftaco.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "quick",
+    "girl-dinner",
+    "budget",
+    "comfort",
+    "hosting"
+  ],
+  "alternative_proteins": [
+    "chicken breast",
+    "pork mince",
+    "lamb mince",
+    "turkey mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "250g beef strips or beef mince"
+    ],
+    "grains_and_carbs": [
+      "4-6 taco shells or small tortillas"
+    ],
+    "vegetables": [
+      "lettuce (shredded)",
+      "tomato (diced)",
+      "red onion (diced)",
+      "avocado or guacamole"
+    ],
+    "dairy_and_fats": [
+      "sour cream",
+      "grated cheese"
+    ],
+    "aromatics": [
+      "1 garlic clove (minced)",
+      "lime (to serve)"
+    ],
+    "pantry": [
+      "1 tsp cumin",
+      "1 tsp smoked paprika",
+      "0.5 tsp chilli flakes",
+      "salt & pepper",
+      "salsa (shop-bought)"
+    ]
+  },
+  "steps": [
+    "Season beef with cumin, smoked paprika, chilli flakes, garlic, salt and pepper.",
+    "Pan-fry over high heat until cooked through and caramelised.",
+    "Warm taco shells or tortillas.",
+    "Assemble tacos with beef, lettuce, tomato, red onion, avocado, sour cream, grated cheese and salsa. Finish with a squeeze of lime."
+  ],
+  "bulk_up": "More beef and more shells — easy to scale. Great for hosting.",
+  "bulk_down": null,
+  "storage": "Store filling separately. Reheat beef and assemble fresh tacos.",
+  "notes": "Norwegian-style tacos are a Friday night institution. Very flexible — use any protein and whatever toppings you have. Leftovers make great taco bowls or quesadillas the next day.",
+  "twin": {
+    "twin_id": "halloumi-black-bean-tray-bake-tacos",
+    "twin_reason": "Both are taco night dishes — beef strips vs halloumi and black beans. Same format, great to alternate between meat and veggie taco nights."
+  }
+}

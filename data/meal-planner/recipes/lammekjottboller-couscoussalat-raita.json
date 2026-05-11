@@ -1,0 +1,77 @@
+{
+  "id": "lammekjottboller-couscoussalat-raita",
+  "name": "Lamb Meatballs with Couscous Salad and Raita",
+  "original_title": "Lammekjøttboller med couscoussalat og raita",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/lammekjottboller-med-couscoussalat-og-raita/",
+  "image": "images/recipes/lammekjottboller-couscoussalat-raita.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "hosting",
+    "comfort",
+    "quick",
+    "girl-dinner",
+    "moroccan-inspired"
+  ],
+  "alternative_proteins": [
+    "beef mince",
+    "pork mince",
+    "chicken mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g lamb mince"
+    ],
+    "grains_and_carbs": [
+      "150g couscous (dry weight)",
+      "pitta bread (to serve)"
+    ],
+    "vegetables": [
+      "fresh salad leaves or vegetables of choice (e.g. cucumber, tomato, red onion)",
+      "fresh mint or coriander (for raita and to serve)"
+    ],
+    "dairy_and_fats": [
+      "150g greek yoghurt (for raita)",
+      "0.5 tbsp chicken or vegetable stock (to cook couscous)"
+    ],
+    "aromatics": [
+      "1 garlic clove (minced, for raita)",
+      "juice of 0.25 lemon or cucumber (for raita)",
+      "0.25 cucumber (grated, for raita)"
+    ],
+    "pantry": [
+      "0.5 tsp garam masala (for meatballs)",
+      "0.5 tsp cumin",
+      "0.5 tsp smoked paprika",
+      "0.5 tsp cinnamon",
+      "salt & pepper",
+      "boiling water (for couscous)"
+    ]
+  },
+  "steps": [
+    "Mix lamb mince with garam masala, cumin, paprika, cinnamon, salt and pepper. Shape into 10-12 small meatballs.",
+    "Cook couscous: pour boiling stock water over couscous in a bowl (ratio 1:1). Cover and leave for 5 minutes. Fluff with a fork and season.",
+    "Pan-fry or oven-bake meatballs until browned and cooked through (about 10-12 minutes pan, 15 min oven at 200°C).",
+    "Make raita: mix greek yoghurt with grated cucumber (squeezed dry), minced garlic, fresh mint, lemon juice and salt.",
+    "Assemble bowls: couscous salad with fresh herbs and vegetables, topped with lamb meatballs. Serve with raita and warm pitta."
+  ],
+  "bulk_up": "Double mince and couscous quantities for 4 portions.",
+  "bulk_down": null,
+  "storage": "Meatballs keep 3 days in fridge. All elements best kept separately.",
+  "notes": "Lamb and cinnamon is a classic Middle Eastern combination — the cinnamon adds warmth without being obvious. Raita is the cooling counterpart to the spiced meatballs. Stock mixed into the couscous water adds more flavour than plain water.",
+  "twin": {
+    "twin_id": "myke-pannebrod-med-lammeboller",
+    "twin_reason": "Both are lamb meatball dishes with Middle Eastern spicing served with yoghurt sauce. The flatbread version is more of a wrap; this is a composed plated bowl with couscous salad and raita."
+  }
+}

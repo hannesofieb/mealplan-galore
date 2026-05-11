@@ -1,0 +1,86 @@
+{
+  "id": "natures-multivitamin-salad",
+  "name": "Nature's Multivitamin Prepable Salad",
+  "source_account": "@emthenutritionist",
+  "source_url": "https://www.instagram.com/p/DHRfm2YIhe4/",
+  "image": "images/recipes/natures-multivitamin-salad.jpg",
+  "servings": "2",
+  "time": "15 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "gluten-free",
+    "salad",
+    "meal-prep",
+    "hosting",
+    "girl-dinner",
+    "budget"
+  ],
+  "scaling_note": "Original serves 4. Scaled to 2 portions. Double for hosting or full week prep.",
+  "nutrition_per_portion": {
+    "calories": "315 kcal",
+    "protein": "13g"
+  },
+  "alternative_proteins": [
+    "grilled chicken breast",
+    "grilled halloumi",
+    "salmon (flaked)",
+    "tinned tuna"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g chickpeas (drained)",
+      "50g feta cheese (crumbled)"
+    ],
+    "grains_and_carbs": [
+      "125g cooked quinoa (pre-cooked packet works)"
+    ],
+    "vegetables": [
+      "0.25 cucumber (deseeded and diced)",
+      "2-3 pink radishes (thinly sliced)",
+      "0.5 red pepper (diced)",
+      "1 large handful cherry tomatoes (halved)",
+      "1 tbsp capers",
+      "1.5 tbsp kalamata olives (halved)",
+      "0.5 small red onion (finely diced)",
+      "40g pomegranate seeds",
+      "big handful mint leaves (chopped)",
+      "1 big handful parsley leaves (chopped)",
+      "big handful basil (chopped)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp mixed seeds"
+    ],
+    "aromatics": [
+      "juice of 0.5 lemon"
+    ],
+    "pantry": [
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Deseed and dice cucumber — removing seeds prevents the salad going soggy.",
+    "Thinly slice radishes and finely dice red onion.",
+    "Combine cucumber, radishes, red pepper, cherry tomatoes, capers, olives, red onion, pomegranate seeds, mint, parsley and basil in a large bowl.",
+    "Add chickpeas and cooked quinoa. Crumble in feta.",
+    "Sprinkle over mixed seeds. Squeeze over lemon juice.",
+    "Serve with a protein and dressing of your choice. Store undressed in the fridge."
+  ],
+  "bulk_up": "Double all quantities for 4 portions — ideal for a week of lunches.",
+  "bulk_down": null,
+  "storage": "Undressed in airtight container in fridge for 3–4 days. Add dressing just before eating. Will not go soggy.",
+  "notes": "Creator calls this Nature's Multivitamin — designed to hit all essential vitamins, minerals and antioxidants in one bowl. Deseeding the cucumber is key to preventing sogginess. Pre-cooked quinoa pouches work perfectly here. Pair with tzatziki or hummus and Lebanese bread for a more substantial meal.",
+  "twin": {
+    "twin_id": "crispy-lentil-salad-bowl",
+    "twin_reason": "Both are herb-heavy, pomegranate-topped salads built for meal prep — lemony, fresh and packed with legumes. Great to alternate through the week."
+  }
+}

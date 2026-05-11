@@ -1,0 +1,79 @@
+{
+  "id": "kjottdeiggryte-sopp-squash",
+  "name": "Mince Stew with Mushrooms and Courgette",
+  "original_title": "Kjøttdeiggryte med sopp og squash",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/rask/kjottdeiggryte-med-sopp-og-squash/",
+  "image": "images/recipes/kjottdeiggryte-sopp-squash.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "quick",
+    "girl-dinner",
+    "budget",
+    "comfort",
+    "freezer-friendly"
+  ],
+  "alternative_proteins": [
+    "pork mince",
+    "chicken mince",
+    "turkey mince",
+    "plant-based mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "300g beef mince"
+    ],
+    "grains_and_carbs": [
+      "rice or bread (to serve)"
+    ],
+    "vegetables": [
+      "150g mushrooms (sliced)",
+      "1 courgette (diced)",
+      "1 onion (diced)",
+      "1 tin chopped tomatoes"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp oil",
+      "1 tbsp butter"
+    ],
+    "aromatics": [
+      "2 garlic cloves (minced)"
+    ],
+    "pantry": [
+      "1 tsp paprika",
+      "0.5 tsp cumin",
+      "1 stock cube",
+      "100ml water",
+      "salt & pepper",
+      "fresh parsley (to serve)"
+    ]
+  },
+  "steps": [
+    "Fry onion in oil until soft. Add garlic and cook for 1 minute.",
+    "Add beef mince and brown well.",
+    "Add mushrooms and courgette. Fry for 3–4 minutes.",
+    "Add paprika, cumin and seasoning. Stir.",
+    "Add chopped tomatoes, stock cube and water. Simmer for 10–12 minutes until sauce has thickened.",
+    "Serve with rice or bread and fresh parsley."
+  ],
+  "bulk_up": "Double quantities — freezes very well.",
+  "bulk_down": null,
+  "storage": "Fridge 3 days or freeze. Reheat in pan.",
+  "notes": "A simple, flexible one-pan mince stew. Use whatever mushrooms you have. Great for using up a courgette before it goes off. Also works over pasta.",
+  "twin": {
+    "twin_id": "polsegryte",
+    "twin_reason": "Both are hearty Norwegian one-pot stews with a tomato base — pølsegryte uses sausage; this uses beef mince. Same easy weeknight format."
+  }
+}

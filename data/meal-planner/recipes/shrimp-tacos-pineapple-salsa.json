@@ -1,0 +1,78 @@
+{
+  "id": "shrimp-tacos-pineapple-salsa",
+  "name": "Shrimp Tacos with Pineapple Salsa",
+  "source_account": "@faithsfresh",
+  "source_url": "https://www.instagram.com/p/C2bO0f7J3OI/",
+  "image": "images/recipes/shrimp-tacos-pineapple-salsa.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "quick",
+    "girl-dinner",
+    "hosting",
+    "summer",
+    "spicy"
+  ],
+  "alternative_proteins": [
+    "fish fillets (white fish — cod, tilapia, cut into strips)",
+    "chicken breast (strips)",
+    "halloumi (sliced, pan-fried — vegetarian version)"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g raw shrimp / prawns (peeled and deveined)"
+    ],
+    "grains_and_carbs": [
+      "4-6 small flour or corn tortillas"
+    ],
+    "vegetables": [
+      "0.5 cabbage (chopped, for taco base)",
+      "0.5 fresh pineapple (diced, for salsa)",
+      "0.5 avocado (diced, for salsa)",
+      "fresh coriander (chopped, for salsa)"
+    ],
+    "dairy_and_fats": [
+      "2 tbsp mayo",
+      "1-2 tsp sriracha (for spicy mayo)",
+      "1 tbsp oil (for frying)"
+    ],
+    "aromatics": [
+      "juice of 1 lime"
+    ],
+    "pantry": [
+      "garlic powder (for shrimp)",
+      "onion powder (for shrimp)",
+      "smoked paprika (for shrimp)",
+      "pinch of cayenne pepper (for shrimp)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Make the pineapple salsa: combine diced pineapple, diced avocado, chopped coriander and lime juice. Mix and set aside.",
+    "Season prawns with garlic powder, onion powder, smoked paprika, cayenne, salt and pepper.",
+    "Heat oil in a cast iron pan or heavy frying pan over medium-high heat. Sauté prawns for 2–3 minutes per side until they turn pink and start to brown. Don't overcrowd.",
+    "Make spicy mayo: mix mayo and sriracha.",
+    "Warm tortillas.",
+    "Load tortillas with chopped cabbage, cooked prawns and pineapple salsa. Drizzle with spicy mayo."
+  ],
+  "bulk_up": "More prawns and more tortillas — easy to scale for a crowd.",
+  "bulk_down": null,
+  "storage": "Components keep separately. Salsa keeps 1 day (avocado will brown). Prawns best eaten fresh.",
+  "notes": "Use a cast iron pan if you have one — it gets a better caramelised finish on the prawns. Fresh pineapple is noticeably better than tinned here. The pineapple and avocado salsa is what makes this — it could also be served as a starter with chips.",
+  "twin": {
+    "twin_id": "hot-honey-halloumi-tacos-charred-corn",
+    "twin_reason": "Both are fresh, summery tacos with a fruit or corn salsa and a spicy mayo drizzle. Prawns and pineapple vs hot honey halloumi and charred corn — same taco night energy."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "myke-pannebrod-med-lammeboller",
+  "name": "Soft Flatbreads with Lamb Meatballs",
+  "original_title": "Myke pannebrod med lammeboller",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/kos/myke-pannebrod-med-lammeboller/",
+  "image": "images/recipes/myke-pannebrod-med-lammeboller.jpg",
+  "servings": "2",
+  "time": "35 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "girl-dinner",
+    "budget",
+    "hosting"
+  ],
+  "alternative_proteins": [
+    "beef mince",
+    "pork mince",
+    "chicken mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "250g lamb mince (formed into small meatballs)"
+    ],
+    "grains_and_carbs": [
+      "flatbreads (homemade or shop-bought)"
+    ],
+    "vegetables": [
+      "tomato (diced)",
+      "cucumber (diced)",
+      "red onion (sliced)"
+    ],
+    "dairy_and_fats": [
+      "3 tbsp greek yoghurt"
+    ],
+    "aromatics": [
+      "1 garlic clove (minced)",
+      "fresh mint",
+      "lemon juice"
+    ],
+    "pantry": [
+      "1 tsp cumin",
+      "1 tsp smoked paprika",
+      "0.5 tsp cinnamon",
+      "0.5 tsp dried mint",
+      "salt & pepper",
+      "oil for frying"
+    ]
+  },
+  "steps": [
+    "Mix lamb mince with cumin, smoked paprika, cinnamon, dried mint, salt and pepper. Roll into small meatballs.",
+    "Fry in oil over medium-high heat until browned all over and cooked through, about 8–10 minutes.",
+    "Make yoghurt sauce: mix greek yoghurt with garlic, fresh mint, lemon juice and salt.",
+    "Warm the flatbreads.",
+    "Load flatbreads with lamb meatballs, diced tomato, cucumber, red onion and yoghurt sauce."
+  ],
+  "bulk_up": "Double the mince — lamb meatballs freeze well.",
+  "bulk_down": null,
+  "storage": "Meatballs keep in fridge 3 days or freeze. Assemble fresh flatbreads.",
+  "notes": "Lamb mince has a richer, more complex flavour than beef for Middle Eastern-style dishes. Homemade flatbreads are on the Matprat recipe but shop-bought pitta or wraps work perfectly. The yoghurt sauce is essentially a simplified tzatziki.",
+  "twin": {
+    "twin_id": "gyros-med-kjottdeig",
+    "twin_reason": "Both are spiced mince/meatball dishes in flatbread with a yoghurt sauce. Gyros uses beef mince in pitas; this uses lamb meatballs in soft flatbreads — same format, lamb is the key difference."
+  }
+}

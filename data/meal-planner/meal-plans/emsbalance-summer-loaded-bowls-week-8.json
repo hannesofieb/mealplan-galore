@@ -1,0 +1,107 @@
+{
+  "id": "emsbalance-summer-loaded-bowls-week-8",
+  "name": "5 Veggie Dinners: Hummus Plates, Meatball Bake, Tandoori Naans, Traybake & Asparagus Beans",
+  "source_account": "@emsbalance",
+  "source_url": "https://emsbalance.substack.com/p/week-8-babe-on-a-budget",
+  "substack_url": "https://emsbalance.substack.com/p/week-8-babe-on-a-budget",
+  "image": "images/meal-plans/emsbalance-summer-loaded-bowls-week-8.jpg",
+  "season": ["spring", "summer"],
+  "tags": ["vegetarian", "budget", "meal-prep", "leftovers-for-lunch", "girl-dinner", "spicy", "summer"],
+  "total_shop_cost": "£33.59 (Sainsbury's, prices vary)",
+  "series": "Babe on a Budget — Episode 8",
+  "notes": "Creator describes week 8 as summer-coded. Pickled red onions made for meal 1 carry over to meal 4. Creamy charred corn method from the Hosts series also appears in meal 4. Week 9 coming May 31st.",
+  "days": {
+    "monday": {
+      "dinner": "hummus-plates-roasted-potatoes-tofu-crumb",
+      "lunch": "leftovers",
+      "note": "Make pickled red onions here — carry over to meal 4"
+    },
+    "tuesday": {
+      "dinner": "arrabbiata-spaghetti-meatball-bake",
+      "lunch": "leftovers"
+    },
+    "wednesday": {
+      "dinner": "tandoori-paneer-loaded-naans",
+      "lunch": "leftovers"
+    },
+    "thursday": {
+      "dinner": "smoky-sweet-potato-halloumi-black-bean-traybake",
+      "lunch": "leftovers",
+      "note": "Uses pickled red onions from meal 1"
+    },
+    "friday": {
+      "dinner": "creamy-asparagus-butterbeans",
+      "lunch": "leftovers"
+    }
+  },
+  "breakfast_options": "emsbalance-budget-week-8-breakfast",
+  "store_cupboard_staples": [
+    "oil",
+    "garlic",
+    "chilli flakes",
+    "smoked paprika",
+    "dried parsley",
+    "salt & pepper",
+    "cornflour",
+    "cumin",
+    "sugar",
+    "minced ginger & garlic",
+    "dried mint",
+    "BBQ seasoning",
+    "cinnamon",
+    "mayonnaise",
+    "veggie stock",
+    "soy sauce",
+    "icing sugar",
+    "1 egg or milk (for breakfast glaze)",
+    "white wine vinegar (for pickling)"
+  ],
+  "shopping_list": {
+    "protein": [
+      "300g extra firm tofu",
+      "380g meatballs",
+      "200g paneer",
+      "225g halloumi",
+      "400g tin black beans",
+      "400g tin butter beans",
+      "200g hummus"
+    ],
+    "grains_and_carbs": [
+      "1kg baby potatoes",
+      "2 sweet potatoes",
+      "spaghetti",
+      "2 peshwari naans",
+      "small baguette baton",
+      "1 roll puff pastry"
+    ],
+    "vegetables": [
+      "4 red onions",
+      "2 bell peppers",
+      "1 cucumber",
+      "325g baby plum tomatoes",
+      "100g asparagus tips",
+      "150g sweetcorn tin",
+      "1 avocado",
+      "fresh red chilli",
+      "fresh coriander",
+      "frozen peas (optional)"
+    ],
+    "dairy_and_fats": [
+      "feta cheese",
+      "125g mozzarella ball",
+      "500g greek yoghurt",
+      "150ml single cream"
+    ],
+    "pantry": [
+      "400g cherry tomatoes in tomato juice",
+      "fresh basil",
+      "lemon curd",
+      "2 lemons",
+      "1 lime",
+      "tandoori spice mix",
+      "mango chutney",
+      "tajin (optional)",
+      "red food colouring (optional)"
+    ]
+  }
+}

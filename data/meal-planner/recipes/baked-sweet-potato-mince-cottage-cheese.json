@@ -1,0 +1,76 @@
+{
+  "id": "baked-sweet-potato-mince-cottage-cheese",
+  "name": "Baked Sweet Potato with Taco Mince, Cottage Cheese & Avocado",
+  "source_account": "@sandrast0rm",
+  "source_url": "https://www.instagram.com/p/DTdG4oljJ80/",
+  "image": "images/recipes/baked-sweet-potato-mince-cottage-cheese.jpg",
+  "servings": "1",
+  "time": "45 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "quick",
+    "girl-dinner",
+    "budget"
+  ],
+  "original_language": "Norwegian",
+  "alternative_proteins": [
+    "chicken mince",
+    "turkey mince",
+    "beef mince",
+    "lamb mince",
+    "pork mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "approx 100g mince (any)"
+    ],
+    "grains_and_carbs": [
+      "0.5 large sweet potato"
+    ],
+    "vegetables": [
+      "0.5 avocado (diced)",
+      "sweetcorn (tinned, a few tbsp)",
+      "nachochips or tortilla chips (optional, to serve)"
+    ],
+    "dairy_and_fats": [
+      "cottage cheese (generous dollop)",
+      "olive oil",
+      "honey (optional drizzle)"
+    ],
+    "aromatics": [
+      "lemon juice (optional squeeze)"
+    ],
+    "pantry": [
+      "taco seasoning",
+      "chilli flakes (optional)",
+      "salt"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C fan.",
+    "Halve sweet potato lengthways. Place cut-side up on a baking tray with a drizzle of olive oil. Bake for 35–45 minutes until completely soft.",
+    "Sprinkle with a little salt once out of the oven.",
+    "Fry mince in a pan with taco seasoning until cooked through.",
+    "Place sweet potato on a plate. Spread cottage cheese over the top.",
+    "Add the taco mince, diced avocado, sweetcorn and chilli flakes.",
+    "Finish with an optional drizzle of honey and a squeeze of lemon. Serve with nachos if desired."
+  ],
+  "bulk_up": "Use a whole sweet potato and double the mince for 2 portions.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh. Sweet potato can be pre-baked and refrigerated.",
+  "notes": "Cottage cheese melts slightly over the warm sweet potato and acts as a creamy, high-protein base. Honey adds a mild sweetness that works surprisingly well with the taco spice. The nachos or tortilla chips on the side add crunch — use up any open bags.",
+  "twin": {
+    "twin_id": "hot-honey-sweet-potato-veggie-mince-bowls",
+    "twin_reason": "Both are sweet potato-based bowls with spiced mince and a creamy topping — cottage cheese here vs cottage cheese and avocado there. Very similar concept from different creators."
+  }
+}

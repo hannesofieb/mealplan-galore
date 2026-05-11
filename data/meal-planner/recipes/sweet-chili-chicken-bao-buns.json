@@ -1,0 +1,78 @@
+{
+  "id": "sweet-chili-chicken-bao-buns",
+  "name": "Sweet Chili Chicken Bao Buns",
+  "source_account": "@emmaganzarain",
+  "source_url": "https://www.instagram.com/p/DSADSXmABVp/",
+  "image": "images/recipes/sweet-chili-chicken-bao-buns.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "asian-inspired",
+    "quick",
+    "girl-dinner",
+    "hosting",
+    "budget"
+  ],
+  "original_language": "Norwegian",
+  "scaling_note": "Original makes 4 bao buns — kept as 2 portions (2 bao buns each). Double for hosting.",
+  "alternative_proteins": [
+    "pork (sliced thin)",
+    "tofu (pressed, sliced)",
+    "prawns",
+    "beef strips"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 chicken breast (sliced)"
+    ],
+    "grains_and_carbs": [
+      "4 steamed bao buns (frozen packet)"
+    ],
+    "vegetables": [
+      "1 carrot (julienned or grated)",
+      "0.5 cucumber (sliced thin)",
+      "0.5 red onion (sliced thin)",
+      "spring onion (sliced, to serve)"
+    ],
+    "dairy_and_fats": [
+      "olive oil (for frying)"
+    ],
+    "aromatics": [
+      "1 garlic clove (finely chopped)",
+      "fresh chilli (finely chopped, optional)"
+    ],
+    "pantry": [
+      "2 tbsp cornstarch (for coating chicken)",
+      "3 tbsp sweet chili sauce",
+      "sweet chili mayo (to serve)",
+      "1 tbsp water",
+      "1 tbsp sesame seeds",
+      "salt, pepper, paprika (for seasoning chicken)"
+    ]
+  },
+  "steps": [
+    "Steam bao buns: place in a steamer over simmering water for 5 minutes, or microwave for 1 minute.",
+    "Mix chicken slices with cornstarch and season with salt, pepper and paprika.",
+    "Fry chicken in a pan with a little olive oil until cooked through.",
+    "Mix sweet chili sauce with garlic, chilli, water and sesame seeds. Pour over cooked chicken in the pan. Cook until sticky and glossy.",
+    "Fill bao buns with vegetables and the sticky sweet chili chicken.",
+    "Top with spring onion and sweet chili mayo."
+  ],
+  "bulk_up": "Double chicken and use all 4 bao buns for 4 portions — great for hosting.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh — bao buns don't reheat well once filled.",
+  "notes": "Bao buns can be found in Asian supermarkets and most large supermarkets in the freezer section. The cornstarch coating on the chicken gives it a light, crispy texture that absorbs the sticky sauce. Sweet chili mayo is a great finishing touch.",
+  "twin": {
+    "twin_id": "honey-garlic-chicken-rice-bowl",
+    "twin_reason": "Both are sticky glazed chicken dishes with an Asian-inspired sweet sauce. Rice bowl vs bao bun format — same flavour world, different vessel."
+  }
+}

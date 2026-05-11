@@ -1,0 +1,78 @@
+{
+  "id": "one-pot-pasta-kjottboller",
+  "name": "One-Pot Pasta with Italian Meatballs",
+  "original_title": "One pot-pasta med italienske kjøttboller",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/one-pot-pasta-med-italienske-kjottboller/",
+  "image": "images/recipes/one-pot-pasta-kjottboller.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "quick",
+    "one-pot",
+    "girl-dinner",
+    "budget",
+    "freezer-friendly"
+  ],
+  "method_note": "Reconstructed from visible ingredients (400g kjøttboller, 200g fusilli, parmesan, basilikum) and description (paprika, rødløk, tomatsaus).",
+  "alternative_proteins": [
+    "pork mince meatballs",
+    "chicken mince meatballs",
+    "shop-bought frozen meatballs"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g meatballs (frozen or homemade)"
+    ],
+    "grains_and_carbs": [
+      "100g fusilli or other pasta (dry weight)"
+    ],
+    "vegetables": [
+      "0.5 red pepper (diced)",
+      "0.5 red onion (diced)",
+      "400g tinned chopped tomatoes"
+    ],
+    "dairy_and_fats": [
+      "parmesan (grated, to serve)",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "2 garlic cloves (minced)",
+      "fresh basil (to serve)"
+    ],
+    "pantry": [
+      "1 tsp dried oregano",
+      "0.5 tsp chilli flakes",
+      "1 tsp sugar",
+      "salt & pepper",
+      "200ml water or stock"
+    ]
+  },
+  "steps": [
+    "Heat olive oil in a large pot or deep pan. Fry red onion and red pepper until softened, about 5 minutes.",
+    "Add garlic, oregano and chilli flakes. Cook for 1 minute.",
+    "Add chopped tomatoes, water and sugar. Bring to a simmer.",
+    "Add uncooked pasta and meatballs directly to the sauce. Stir well.",
+    "Cover and cook on medium-low heat for 12-15 minutes, stirring occasionally, until pasta is cooked and meatballs are heated through. Add more water if needed.",
+    "Season with salt and pepper. Serve topped with grated parmesan and fresh basil."
+  ],
+  "bulk_up": "Double all quantities — freezes well.",
+  "bulk_down": null,
+  "storage": "Fridge 3 days or freeze. Add a splash of water when reheating.",
+  "notes": "One-pot means the pasta cooks in the tomato sauce, absorbing all the flavour. Add a little extra water if the pasta absorbs too much. Serve with warm baguettes.",
+  "twin": {
+    "twin_id": "arrabbiata-spaghetti-meatball-bake",
+    "twin_reason": "Both are Italian tomato meatball pasta dishes. The bake has a grilled mozzarella topping; this one-pot version is faster with everything cooked together."
+  }
+}

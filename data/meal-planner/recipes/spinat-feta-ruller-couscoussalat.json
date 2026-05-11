@@ -1,0 +1,82 @@
+{
+  "id": "spinat-feta-ruller-couscoussalat",
+  "name": "Spinach and Feta Rolls with Couscous Salad and Tomato Dip",
+  "original_title": "Spinat- og fetaruller med couscoussalat og tomatdipp",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/spinat-og-fetaruller-med-couscoussalat-og-tomatdipp/",
+  "image": "images/recipes/spinat-feta-ruller-couscoussalat.jpg",
+  "servings": "2",
+  "time": "40 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "hosting",
+    "comfort",
+    "bake",
+    "girl-dinner"
+  ],
+  "scaling_note": "Original serves 4. Scaled to 2 portions.",
+  "method_note": "Full recipe paywalled on Trinesmatblogg.no — visible: 250g spinat, rødløk, 150g couscous, blandet grønn salat. Method reconstructed from spanakopita-inspired roll technique.",
+  "alternative_proteins": [
+    "add chicken (diced, mixed with spinach filling)",
+    "add sun-dried tomatoes to filling"
+  ],
+  "ingredients": {
+    "protein": [
+      "100g feta cheese (crumbled)"
+    ],
+    "grains_and_carbs": [
+      "75g couscous",
+      "4-6 sheets filo pastry or spring roll wrappers"
+    ],
+    "vegetables": [
+      "125g fresh spinach (wilted and squeezed dry)",
+      "0.5 red onion (finely chopped, for filling)",
+      "60g mixed green salad leaves",
+      "1 grilled red pepper (from a jar, sliced)",
+      "handful cherry tomatoes (halved, for couscous salad)"
+    ],
+    "dairy_and_fats": [
+      "1 egg (beaten, for sealing rolls)",
+      "2-3 tbsp olive oil",
+      "4 tbsp passata or blended tinned tomatoes (for dip)"
+    ],
+    "aromatics": [
+      "1 garlic clove (minced, for dip)",
+      "fresh herbs — parsley or dill"
+    ],
+    "pantry": [
+      "1 tsp dried oregano",
+      "0.5 tsp chilli flakes (for dip)",
+      "salt & pepper",
+      "boiling water (for couscous)",
+      "lemon juice"
+    ]
+  },
+  "steps": [
+    "Wilt spinach in a pan (or microwave). Squeeze out all moisture — completely dry spinach is essential. Chop roughly.",
+    "Mix spinach with crumbled feta, finely chopped red onion, fresh herbs and oregano. Season.",
+    "Lay out filo/pastry sheets. Place a spoonful of filling on each and roll up, tucking in the sides. Brush with olive oil and seal edge with beaten egg.",
+    "Bake at 200°C for 20–25 minutes until golden and crispy.",
+    "Meanwhile, pour boiling water over couscous (1:1 ratio). Cover and leave for 5 minutes. Fluff with a fork. Mix with olive oil, lemon juice, grilled peppers, cherry tomatoes and salad leaves.",
+    "Make tomato dip: heat passata with minced garlic and chilli flakes. Simmer 5 minutes. Season.",
+    "Serve rolls with couscous salad and tomato dip."
+  ],
+  "bulk_up": "Double quantities for 4 portions — an impressive vegetarian hosting dish.",
+  "bulk_down": null,
+  "storage": "Rolls keep in fridge 2 days. Re-crisp in oven or air fryer. Couscous salad keeps 2 days.",
+  "notes": "Squeezing all moisture from the spinach is the single most important step — wet spinach makes the rolls soggy. Filo pastry gives the most authentic result. Spring roll wrappers also work well.",
+  "twin": {
+    "twin_id": "festive-veggie-sausage-rolls",
+    "twin_reason": "Both are crispy baked rolls with a savory filling — spinach and feta vs sausage. Served in similar circumstances (hosting, sharing). Great to serve alongside each other."
+  }
+}

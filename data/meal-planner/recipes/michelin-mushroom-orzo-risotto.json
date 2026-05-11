@@ -1,0 +1,77 @@
+{
+  "id": "michelin-mushroom-orzo-risotto",
+  "name": "Michelin-Style Mushroom Orzo Risotto",
+  "source_account": "@reidstestkitchen",
+  "source_url": "https://www.instagram.com/p/DOMk3LVEggG/",
+  "image": "images/recipes/michelin-mushroom-orzo-risotto.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "quick",
+    "girl-dinner",
+    "hosting",
+    "budget"
+  ],
+  "scaling_note": "Original makes 2-4 servings. Scaled to 2. Double for hosting.",
+  "original_note": "Adapted from a recipe by chef Clare Smyth (3 Michelin stars). Great topped with leftover rotisserie chicken or grilled chicken breast.",
+  "alternative_proteins": [
+    "chicken breast (grilled, sliced on top)",
+    "rotisserie chicken (shredded)",
+    "crispy pancetta",
+    "poached egg on top",
+    "beef mince",
+    "pork mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "40g parmesan (finely grated)"
+    ],
+    "grains_and_carbs": [
+      "115g orecchiette or small pasta"
+    ],
+    "vegetables": [
+      "0.25 red onion (finely chopped)",
+      "0.5 carrot (finely chopped)",
+      "1-2 celery stalks (finely chopped)",
+      "240ml mushrooms (chopped)"
+    ],
+    "dairy_and_fats": [
+      "1-1.5 tbsp cold butter",
+      "olive oil"
+    ],
+    "aromatics": [
+      "splash of red or white wine vinegar"
+    ],
+    "pantry": [
+      "chicken or vegetable stock (enough to cover pasta by ~2cm, plus extra)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Sauté finely chopped onion, carrot and celery in olive oil with salt and pepper in a large pot until softened, about 5 minutes.",
+    "Add pasta and toast for 1–2 minutes until lightly golden.",
+    "Add chopped mushrooms and toss.",
+    "Pour in stock to cover by about 2cm. Simmer like a risotto, adding more stock or water as needed and stirring regularly.",
+    "When pasta is just shy of al dente, stir in cold butter, spinach (if using) and a splash of vinegar.",
+    "Serve topped with finely grated parmesan. Add protein of choice if desired."
+  ],
+  "bulk_up": "Scale up to 225g pasta and more stock for 4 portions — elegant hosting dish.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Reheat in pan with a splash of stock to loosen.",
+  "notes": "The risotto technique applied to pasta is the key concept — toasting the pasta first then cooking it in stock rather than water creates a much more flavourful, starchy, creamy result. Cold butter stirred in at the end is essential for glossiness. Based on chef Clare Smyth's technique.",
+  "twin": {
+    "twin_id": "creamy-roasted-tomato-basil-orzo",
+    "twin_reason": "Both are orzo/small pasta dishes cooked to a creamy, risotto-like consistency. Tomato and basil vs mushroom and parmesan — same format, different flavour world."
+  }
+}

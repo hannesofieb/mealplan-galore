@@ -1,0 +1,80 @@
+{
+  "id": "smoky-red-pepper-butterbean-chilli",
+  "name": "Smoky Red Pepper & Butterbean Chilli",
+  "source_account": "@sophiethenutritionist",
+  "source_url": "https://sophiethenutritionist.substack.com/p/1-packed-lunch",
+  "image": "images/recipes/smoky-red-pepper-butterbean-chilli.jpg",
+  "servings": "2",
+  "time": "25 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter",
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "high-protein",
+    "high-fibre",
+    "one-pot",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "meal-prep",
+    "freezer-friendly"
+  ],
+  "alternative_proteins": [
+    "add leftover chicken from harissa traybake",
+    "add chorizo (non-vegan version)",
+    "add chickpeas alongside the butterbeans"
+  ],
+  "ingredients": {
+    "protein": [
+      "570g jar butterbeans (beans plus their liquid)"
+    ],
+    "grains_and_carbs": [
+      "cooked pearled spelt or rice (to serve)"
+    ],
+    "vegetables": [
+      "1 small onion (finely chopped)",
+      "1 small red pepper — roasted (leftover from harissa traybake, or roast fresh)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp olive oil",
+      "lemon-herb yoghurt or crumbled feta (to serve, optional)"
+    ],
+    "aromatics": [
+      "2 garlic cloves (minced)"
+    ],
+    "pantry": [
+      "200g tinned chopped tomatoes",
+      "1 tsp ground cumin",
+      "1.5 tsp smoked paprika",
+      "0.75 tsp fine sea salt",
+      "black pepper",
+      "chilli flakes (optional)"
+    ]
+  },
+  "steps": [
+    "Heat olive oil in a pan over medium heat.",
+    "Add onion with a pinch of salt. Cook for 5–7 minutes until soft.",
+    "Add garlic, cumin and smoked paprika. Cook for 30 seconds.",
+    "Stir in tinned tomatoes, butterbeans (plus their liquid from the jar) and roasted red peppers.",
+    "Simmer for 10–15 minutes until thick and rich. Taste and adjust seasoning.",
+    "Serve with spelt or rice. Top with lemon-herb yoghurt and/or crumbled feta if using."
+  ],
+  "bulk_up": "Use a second jar of butterbeans and more tomatoes — scales easily.",
+  "bulk_down": null,
+  "storage": "Fridge up to 4–5 days — improves as it sits. Freezes well. Store chilli and grains separately, assemble before eating.",
+  "notes": "Third of three lunches in Sophie Gastman's PACKED LUNCH week 1 series. Uses leftover roasted red peppers from the harissa traybake — also works if you roast a fresh pepper specifically for this. The butterbean liquid (aquafaba) adds body to the sauce — use the jar liquid rather than draining. Tastes better after a day or two.",
+  "twin": {
+    "twin_id": "cherry-tomato-basil-butter-beans",
+    "twin_reason": "Both are creamy one-pot butterbean dishes with a rich tomato base — the red pepper chilli is smokier and heartier; the cherry tomato version is lighter and more summery."
+  }
+}

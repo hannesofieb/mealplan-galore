@@ -1,0 +1,78 @@
+{
+  "id": "spicy-pulled-pork-syltet-rodlok-chipotlemajones",
+  "name": "Spicy Pulled Pork with Pickled Red Onion and Chipotle Mayo",
+  "original_title": "Spicy pulled pork med syltet rødløk og chipotlemajones",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/spicy-pulled-pork-med-syltet-rodlok-og-chipotlemajones/",
+  "image": "images/recipes/spicy-pulled-pork-syltet-rodlok-chipotlemajones.jpg",
+  "servings": "4",
+  "time": "4-5 hours (mostly oven time)",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "hosting",
+    "meal-prep",
+    "freezer-friendly",
+    "spicy"
+  ],
+  "scaling_note": "Makes 4+ portions — great for hosting or batch cooking. Freeze leftovers.",
+  "alternative_proteins": [
+    "pulled chicken thighs (much faster — 1.5 hrs)",
+    "pulled jackfruit (vegan)"
+  ],
+  "ingredients": {
+    "protein": [
+      "550g pork neck/shoulder (boneless, scaled to 2 portions — or use full 1100g for 4+)"
+    ],
+    "grains_and_carbs": [
+      "burger buns, flatbreads or tortillas (to serve)"
+    ],
+    "vegetables": [
+      "1 red onion (for pickling)",
+      "coleslaw or salad (to serve)"
+    ],
+    "dairy_and_fats": [
+      "3 tbsp mayo (for chipotle mayo)"
+    ],
+    "aromatics": [
+      "juice of 0.5 lime (for chipotle mayo)"
+    ],
+    "pantry": [
+      "2 tsp mustard (for rub)",
+      "2 tsp smoked paprika",
+      "1 tsp garlic powder",
+      "1 tsp cumin",
+      "1 tsp brown sugar",
+      "1 tsp salt",
+      "100ml apple cider vinegar or 7% vinegar (for pickling)",
+      "pinch of salt (for pickling)",
+      "1-2 chipotle peppers in adobo (finely chopped, for mayo)",
+      "1 tsp adobo sauce (for mayo)"
+    ]
+  },
+  "steps": [
+    "Rub pork neck with mustard, then coat in the spice rub (paprika, garlic powder, cumin, sugar, salt).",
+    "Place in a covered ovenproof dish with a little water in the bottom. Cook at 140°C for 4-5 hours until completely fall-apart tender.",
+    "Make pickled red onions: thinly slice red onion, cover with vinegar and a pinch of salt. Leave for at least 1 hour.",
+    "Make chipotle mayo: mix mayo with finely chopped chipotle pepper, adobo sauce and lime juice.",
+    "Shred pork with two forks. Mix with any pan juices.",
+    "Serve in buns or flatbreads with pickled red onions and chipotle mayo."
+  ],
+  "bulk_up": "Use the full 1100g for 4+ portions — pulled pork freezes brilliantly.",
+  "bulk_down": null,
+  "storage": "Fridge 4 days. Freezes very well. Great for tacos, rice bowls or sandwiches all week.",
+  "notes": "Low and slow is non-negotiable — minimum 4 hours at 140°C. The mustard rub might sound unusual but it creates a great crust and disappears into the flavour. Chipotle mayo is also great as a burger sauce.",
+  "twin": {
+    "twin_id": "pulled-pork-coleslaw",
+    "twin_reason": "Both are slow-roasted pulled pork recipes — Trine's version adds chipotle spice and pickled red onions; the Matprat version serves with coleslaw. Make both for a proper pulled pork feast."
+  }
+}

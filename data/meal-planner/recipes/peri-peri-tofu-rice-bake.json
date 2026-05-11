@@ -1,0 +1,83 @@
+{
+  "id": "peri-peri-tofu-rice-bake",
+  "name": "Peri Peri Tofu Rice Bake",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DW6Ihw2KIWJ/",
+  "image": "images/recipes/peri-peri-tofu-rice-bake.jpg",
+  "servings": "2-3",
+  "time": "60 min (20 min with microwave rice)",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "gluten-free",
+    "spicy",
+    "meal-prep",
+    "freezer-friendly",
+    "budget",
+    "girl-dinner",
+    "one-pot"
+  ],
+  "ingredients": {
+    "protein": [
+      "200g extra firm tofu (broken into chunks)"
+    ],
+    "grains_and_carbs": [
+      "240ml basmati rice (dry weight)"
+    ],
+    "vegetables": [
+      "1 small red onion (diced)",
+      "1 bell pepper (diced)",
+      "240ml frozen peas",
+      "240ml frozen sweetcorn (optional)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp olive oil",
+      "3 tbsp spicy mayo"
+    ],
+    "aromatics": [
+      "fresh parsley (to serve)"
+    ],
+    "pantry": [
+      "3 tbsp peri peri sauce",
+      "3-4 tsp peri peri seasoning",
+      "500-600ml veggie stock",
+      "2 tsp garlic granules",
+      "2 tsp smoked paprika",
+      "1 tsp dried parsley",
+      "2 tsp chilli jam (optional)",
+      "handful crispy fried onions",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "Break tofu into chunks. Add to a lidded container with 2 tbsp peri peri sauce and 1 tsp peri peri seasoning. Shake to coat and set aside.",
+    "Dice red onion and bell pepper. Add to a baking dish along with frozen peas and sweetcorn.",
+    "Drizzle with oil and season with garlic granules, smoked paprika, dried parsley and more peri peri seasoning.",
+    "Add rice and 500–600ml veggie stock, ensuring everything is covered. Add the marinated tofu on top.",
+    "Cover tightly with foil and bake for 45 minutes, stirring halfway through. Check rice is soft — cook for another 15 minutes if needed.",
+    "Serve topped with spicy mayo, crispy fried onions, chilli jam (if using) and fresh parsley."
+  ],
+  "bulk_up": "More tofu, more rice and more veg. Add tenderstem broccoli on the side.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Freezer-friendly. Add a drizzle of oil or butter when reheating if it has dried out.",
+  "notes": "Peri peri seasoning is quite spicy — adjust quantity to taste. Can be made on the hob for a shorter cooking time. Microwave rice added after 20 minutes of baking cuts the total time significantly. Leftover crispy gnocchi from meal 1 would make a great topping or side here.",
+  "twin": {
+    "twin_id": "tofu-fried-rice",
+    "twin_reason": "Both are tofu-led rice dishes with bold seasoning. Fried rice is quicker on the hob; this is a hands-off oven bake. Same protein, very different method and flavour profile."
+  },
+  "alternative_proteins": [
+    "chicken thigh (marinated)",
+    "prawns",
+    "pork belly"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "sausage-pesto-mozzarella-potato-bake",
+  "name": "Sausage, Pesto & Mozzarella Potato Bake",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DVYZQ_3CmP-/",
+  "image": "images/recipes/sausage-pesto-mozzarella-potato-bake.jpg",
+  "servings": "3",
+  "time": "40 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "tray-bake",
+    "comfort",
+    "meal-prep",
+    "budget",
+    "girl-dinner"
+  ],
+  "ingredients": {
+    "protein": [
+      "6 sausages (broken up)"
+    ],
+    "grains_and_carbs": [
+      "3-4 white potatoes (diced)"
+    ],
+    "vegetables": [
+      "1 red onion (diced)",
+      "handful tenderstem broccoli",
+      "handful baby plum tomatoes"
+    ],
+    "dairy_and_fats": [
+      "1 mozzarella ball (torn into chunks)",
+      "0.5 tbsp olive oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic"
+    ],
+    "pantry": [
+      "100g red pesto",
+      "1 tsp chilli flakes",
+      "1 tsp mixed herbs",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "Dice potatoes and place on a baking tray. Drizzle with olive oil and season with minced garlic, salt, pepper, chilli flakes and mixed herbs.",
+    "Roast for 20 minutes.",
+    "Remove from oven and add diced red onion, tenderstem broccoli and baby plum tomatoes.",
+    "Break up veggie sausages and add to the tray. Spoon over red pesto and mix everything well.",
+    "Return to the oven for 15 minutes.",
+    "Check potatoes are soft, then top with torn mozzarella chunks.",
+    "Return to the oven for 5 minutes until cheese has melted.",
+    "Plate up and enjoy."
+  ],
+  "bulk_up": "Add the 2 remaining sausages, a few extra potatoes and a little more red pesto — all already in the weekly shop.",
+  "bulk_down": null,
+  "storage": "Airtight container in fridge. Reheat in air fryer, oven or microwave until piping hot.",
+  "notes": "Only about 5 minutes of active cooking time despite the 40-minute total. Leftover ciabattas from meal 2 make great garlic bread on the side.",
+  "twin": {
+    "twin_id": "creamy-red-pesto-sausage-pasta",
+    "twin_reason": "Both are sausage and red pesto dishes — one a tray bake, one a pasta. Same core flavour combination, different format. Great to alternate week to week."
+  },
+  "alternative_proteins": [
+    "chicken thigh",
+    "chorizo",
+    "bacon lardons",
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

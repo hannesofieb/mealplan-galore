@@ -1,0 +1,85 @@
+{
+  "id": "marry-me-butterbean-lasagne",
+  "name": "Marry Me Butterbean Lasagne",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DUVb8_Lijmu/",
+  "image": "images/recipes/marry-me-butterbean-lasagne.jpg",
+  "servings": "3",
+  "time": "35 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "comfort",
+    "one-pot",
+    "meal-prep",
+    "freezer-friendly",
+    "budget",
+    "girl-dinner"
+  ],
+  "ingredients": {
+    "protein": [
+      "400g butter beans (drained)"
+    ],
+    "grains_and_carbs": [
+      "6-8 lasagne sheets",
+      "1 garlic baguette"
+    ],
+    "vegetables": [
+      "handful baby leaf spinach"
+    ],
+    "dairy_and_fats": [
+      "1-2 tbsp crème fraîche",
+      "handful mature cheddar (grated)",
+      "oil from sun-dried tomatoes jar"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "70g sun-dried tomatoes (diced fine)",
+      "handful fresh basil"
+    ],
+    "pantry": [
+      "1 tbsp tomato purée",
+      "1 veggie stock cube (500-600ml stock)",
+      "1 tsp smoked paprika",
+      "1 tsp mixed herbs",
+      "1 tsp cayenne pepper",
+      "1 red onion (diced)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Fry diced red onion in the oil from the sun-dried tomatoes jar until soft. Add minced garlic and cook for 2 minutes.",
+    "Add finely diced sun-dried tomatoes and tomato purée. Mix well.",
+    "Add drained butter beans and season with smoked paprika, mixed herbs, cayenne pepper, salt and pepper. Mix well.",
+    "Add 500–600ml veggie stock and bring to a simmer.",
+    "Break in lasagne sheets, making sure they're covered — add more stock if needed.",
+    "Bring to the boil, cover and simmer for 10–12 minutes, regularly separating sheets with a fork.",
+    "Stir through spinach, crème fraîche and fresh basil.",
+    "Top with a generous handful of cheddar and grill for 5 minutes until golden.",
+    "Serve with garlic bread straight from the oven."
+  ],
+  "bulk_up": "Add more lasagne sheets.",
+  "bulk_down": null,
+  "storage": "Fridge in an airtight container. Reheat until piping hot. Freezer-friendly.",
+  "notes": "Use the oil from the sun-dried tomato jar instead of regular oil — adds a lot of extra flavour. Keep separating the lasagne sheets throughout cooking or they will clump. A spiritual successor to the Marry Me Butterbean Potato Bowls — same flavour base, different format.",
+  "twin": {
+    "twin_id": "marry-me-butterbean-potato-bowls",
+    "twin_reason": "Same sun-dried tomato and butterbean base — the potato bowls version is quicker and lighter, the lasagne version is heartier and more of a proper bake. Two ways to use the same core ingredients."
+  },
+  "alternative_proteins": [
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

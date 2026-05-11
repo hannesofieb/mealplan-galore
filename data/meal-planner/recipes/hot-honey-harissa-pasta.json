@@ -1,0 +1,82 @@
+{
+  "id": "hot-honey-harissa-pasta",
+  "name": "Hot Honey & Harissa Pasta",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DTSgKLiiiY8/",
+  "image": "images/recipes/hot-honey-harissa-pasta.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "tags": [
+    "vegetarian",
+    "pasta",
+    "spicy",
+    "quick",
+    "meal-prep",
+    "budget",
+    "girl-dinner"
+  ],
+  "ingredients": {
+    "protein": [
+      "100g halloumi (cubed)"
+    ],
+    "grains_and_carbs": [
+      "150g pasta",
+      "2 flatbreads (optional, as garlic bread side)"
+    ],
+    "vegetables": [
+      "150g baby plum tomatoes",
+      "1 bell pepper (sliced)",
+      "1 red onion (sliced)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp soft cream cheese",
+      "handful mature cheddar (grated)",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "2 tsp minced garlic",
+      "1 tsp dried parsley"
+    ],
+    "pantry": [
+      "1 tbsp tomato paste",
+      "1 tbsp harissa paste",
+      "2 tsp runny honey",
+      "1 tsp smoked paprika",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Cook pasta as per packet instructions. Reserve a mug of pasta water before draining and setting aside.",
+    "Slice tomatoes, pepper and red onion. Fry in olive oil until soft.",
+    "Add minced garlic and cook for 2 more minutes.",
+    "Add tomato paste, harissa paste, smoked paprika, dried parsley and salt and pepper. Mix well.",
+    "Add cubed halloumi and cook for a few more minutes.",
+    "Drizzle in honey and mix well.",
+    "Stir through cream cheese and a little pasta water.",
+    "Add cooked pasta and pasta water as needed to reach desired consistency.",
+    "Top with finely grated cheddar.",
+    "Optional garlic flatbreads: brush leftover flatbreads with olive oil, minced garlic and dried parsley. Air fry for 5 minutes."
+  ],
+  "bulk_up": "Double the pasta and grab more veggies. Try with veggie chicken for extra protein.",
+  "bulk_down": null,
+  "storage": "Airtight container in fridge. Reheat thoroughly in microwave.",
+  "notes": "Uses leftover flatbreads from meal 4 (piri piri flatbreads) as a garlic bread side — great zero-waste link between the two recipes. The honey-harissa combination is the star here.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "twin": {
+    "twin_id": "piri-piri-nandos-flatbreads",
+    "twin_reason": "Meal 4 and 5 from the same week — make the flatbreads first and use any leftovers as garlic bread for this pasta the next day."
+  },
+  "alternative_proteins": [
+    "chicken thigh (diced)",
+    "chorizo",
+    "lamb mince"
+  ]
+}

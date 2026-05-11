@@ -1,0 +1,341 @@
+/* ============================================================
+   INDEX.CSS — homepage styles
+   ============================================================ */
+
+/*
+   NEW TOKENS — add these to the :root block in branding.css:
+
+   --coral-dark:  #c94a1a;   (slightly darker coral for ingredient text)
+   --ink-mid:     #5a5a5a;   (mid-tone for dividers and dimmed text)
+*/
+
+/* lock page height to hero until recipes section is revealed */
+body.pantry-empty {
+    overflow: hidden;
+    height: 100vh;
+}
+
+
+
+/* ============================================================
+   HERO SECTION
+   Full viewport height, content aligned left, illustrations
+   floating behind everything via z-index.
+   ============================================================ */
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: baseline;
+    padding: 5vw 5vw;
+    /* remove overflow: hidden from here — it was clipping the scroll prompt */
+}
+
+.hero__bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden; /* ADD THIS — clips the canvas so it never causes scroll */
+}
+
+
+/* ============================================================
+   HERO IMAGE GRID
+   
+   Canvas is LARGER than the viewport to allow parallax panning.
+   It starts centred and shifts on mouse move, revealing
+   the overhang at the edges.
+   
+   OVERSCAN controls how much larger than viewport the grid is.
+   More overscan = more parallax travel room.
+   Current: 120vw × 120vh (10% overhang each side)
+   
+   Grid is 5 cols × 3 rows stretched across the full canvas.
+   ============================================================ */
+
+.hero__bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden; /* clips the oversized canvas */
+}
+
+.hero__canvas {
+    position: absolute;
+    width:  130vw;
+    height: 110vh;  /* taller — bottom row now has room to pan into view */
+    top:  30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+}
+
+.hero__grid-cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15%;
+    pointer-events: all;
+    cursor: pointer;
+    position: relative;
+    transform: rotate(var(--cell-rotate, 0deg));
+    transition: transform 0.25s ease;
+    will-change: transform, opacity; /* hint to browser for GPU acceleration */
+}
+
+.hero__grid-cell--empty {
+    pointer-events: none;
+    cursor: default;
+}
+
+.hero__grid-cell:not(.hero__grid-cell--empty):hover {
+    transform: rotate(var(--cell-rotate, 0deg)) scale(1.15);
+    z-index: 10 !important;
+}
+
+.hero__img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    opacity: 0.88;
+    transition: opacity 0.2s ease;
+    pointer-events: none;
+}
+
+.hero__grid-cell:hover .hero__img {
+    opacity: 1;
+}
+
+
+/* ============================================================
+   HEADLINE
+   The h1 wraps across lines freely. The input-wrap sits
+   inline within the h1 so typed ingredients flow naturally
+   after "Let's make something with".
+   ============================================================ */
+
+.hero__content {
+    position: relative;
+    z-index: 1;
+    max-width: 90vw;
+}
+
+.hero__h1 {
+    font-size: clamp(3rem, 8vw, 9rem);
+    line-height: 1.05;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.2em;
+    text-shadow: 0 0 10px var(--cream);
+}
+
+/* the inline zone where ingredients and typed text appear */
+.hero__input-wrap {
+    display: inline-flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.05em;
+}
+
+
+/* ============================================================
+   INGREDIENT ITEMS
+   Confirmed ingredients sit inline, slightly smaller than
+   the h1 to create a visual hierarchy between the static
+   heading text and the user-added ingredients.
+   
+   On hover OR when selected via arrow keys, the ingredient
+   scales up to match the full h1 size and bolds slightly —
+   signalling it's the active target for deletion.
+   ============================================================ */
+
+.ingredient-item {
+    display: inline;
+    font-style: italic;
+    
+    cursor: pointer;
+    font-size: 0.75em;        /* slightly smaller than h1 */
+    transition: font-size 0.15s ease, font-weight 0.15s ease;
+}
+
+/* hover and selected share identical styling —
+   scale up to full h1 size, bold slightly */
+.ingredient-item:hover,
+.ingredient-item.selected {
+    font-size: 1em;           /* matches the h1 */
+    font-style: italic;       /* always stays italic */
+}
+
+/* superscript category label — (pr), (v), (gr), (d), (h) */
+.ingredient-item__cat {
+    font-size: 0.42em;
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-style: normal;
+    vertical-align: super;
+    margin-left: 0.15em;
+    opacity: 0.7;
+    transition: font-weight 0.15s ease;
+}
+
+.ingredient-item:hover .ingredient-item__cat,
+.ingredient-item.selected .ingredient-item__cat {
+    font-weight: 700;
+}
+
+/* the ' / ' between ingredients */
+.ingredient-divider {
+    display: inline;
+    
+    margin: 0 0.1em;
+    font-style: normal;
+    opacity: 0.5;
+    font-size: 0.75em;        /* matches resting ingredient size */
+}
+
+/* ============================================================
+   TYPED TEXT AND CURSOR
+   The in-progress text (before Enter is pressed) appears
+   dimmed and italic to distinguish it from confirmed items.
+   The cursor blinks via a step animation (instant on/off,
+   not a fade — matches a real text cursor feel).
+   ============================================================ */
+
+.hero__typed {
+    font-style: italic;
+    
+    opacity: 0.5;
+}
+
+.hero__cursor {
+    display: inline-block;
+    
+    font-style: normal;
+    margin-left: 1px;
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: 0; }
+}
+
+
+/* ============================================================
+   UNKNOWN INGREDIENT FEEDBACK
+   Shake animation plays on the typed text when the user
+   tries to confirm something not in the ingredient database.
+   A small popup appears briefly then fades out.
+   ============================================================ */
+
+@keyframes shake {
+    0%        { transform: translateX(0); }
+    15%       { transform: translateX(-8px); }
+    30%       { transform: translateX(7px); }
+    45%       { transform: translateX(-6px); }
+    60%       { transform: translateX(5px); }
+    75%       { transform: translateX(-3px); }
+    90%       { transform: translateX(2px); }
+    100%      { transform: translateX(0); }
+}
+
+.hero__typed.shake {
+    animation: shake 0.5s ease forwards;
+}
+
+/* popup tooltip */
+.unknown-popup {
+    position: fixed;
+    bottom: 120px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--ink);
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    padding: 10px 18px;
+    border-radius: 999px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+    z-index: 10;
+}
+
+.unknown-popup.visible {
+    opacity: 1;
+}
+
+
+/* ============================================================
+   SCROLL PROMPT
+   Hidden by default, fades in + slides up once the first
+   ingredient is confirmed. The chevron bounces on a loop
+   to draw the eye downward.
+   Controlled by JS: scrollPrompt.classList.add('visible')
+   ============================================================ */
+
+.scroll-prompt {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%) translateY(8px);
+    opacity: 0;
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 1;
+    width: max-content; /* shrinks to fit content, never wraps */
+}
+
+.scroll-prompt.visible {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+    pointer-events: all;
+}
+
+.scroll-prompt__text {
+    font-family: var(--font-body);
+    font-style: italic;
+    font-size: 1.6rem;
+    
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+/* ingredient names inside the prompt are highlighted coral */
+.scroll-prompt__text em {
+    
+    font-weight: 700;
+}
+
+.scroll-prompt__chevron {
+    display: flex;
+}
+
+.scroll-prompt__chevron svg {
+    display: block;
+}
+
+/* inner div bounces freely — completely separate from the centering transform */
+.scroll-prompt__inner {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    animation: bounce 3s ease-in-out infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50%       { transform: translateY(6px); }
+}

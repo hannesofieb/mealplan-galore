@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meal Planner — Week Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="app-shell">
+
+  <header class="topbar">
+    <span class="topbar-brand">🥗 Meal Planner</span>
+    <nav class="topbar-nav">
+      <a href="index.html" class="nav-link">Recipes</a>
+      <a href="planner.html" class="nav-link active">Week planner</a>
+    </nav>
+    <div style="display:flex;gap:8px;align-items:center">
+      <button class="btn btn-sm" onclick="clearWeek()">Clear week</button>
+      <button class="btn btn-sm" onclick="copyGroceryList()">Copy grocery list</button>
+    </div>
+  </header>
+
+  <main class="page">
+    <div style="display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:start">
+
+      <!-- Left: week grid + suggestions -->
+      <div>
+        <div class="flex justify-between items-center" style="margin-bottom:14px">
+          <h2>This week</h2>
+          <div class="flex gap-2">
+            <button class="btn btn-sm" onclick="openIngredientFilter()">Filter by ingredient / protein</button>
+          </div>
+        </div>
+
+        <!-- Week grid (Mon–Sun) -->
+        <div class="week-grid" id="week-grid">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Suggestions -->
+        <div class="suggestions-section" id="suggestions-section">
+          <div class="flex justify-between items-center">
+            <h2>Suggested recipes</h2>
+            <span class="text-sm text-muted" id="suggestions-hint">Based on ingredient overlap with your week</span>
+          </div>
+          <div id="suggestions-output">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: grocery list -->
+      <div>
+        <div class="card" style="position:sticky;top:72px">
+          <div class="card-header">
+            <h2>Grocery list</h2>
+            <button class="btn btn-sm btn-danger" onclick="clearCheckedGroceries()">Remove checked</button>
+          </div>
+          <div class="card-body">
+            <div class="grocery-section" id="grocery-list">
+              <!-- Rendered by JS -->
+            </div>
+
+            <!-- Manual add -->
+            <div class="grocery-add-row mt-2">
+              <input type="text" id="manual-grocery-input"
+                placeholder="Add item manually…"
+                onkeydown="if(event.key==='Enter')addManualGrocery()" />
+              <button class="btn btn-sm" onclick="addManualGrocery()">Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- Recipe picker modal -->
+<div class="modal-backdrop" id="picker-modal" onclick="handlePickerBackdrop(event)">
+  <div class="modal">
+    <div class="modal-header">
+      <h2 id="picker-title">Pick a recipe</h2>
+      <button class="btn btn-icon" onclick="closePicker()">✕</button>
+    </div>
+    <div class="modal-body">
+      <input type="search" id="picker-search" placeholder="Search…"
+        oninput="renderPickerList(this.value)"
+        style="margin-bottom:12px" />
+      <div id="picker-list" style="max-height:340px;overflow-y:auto">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Ingredient / protein filter modal -->
+<div class="modal-backdrop" id="filter-modal" onclick="handleFilterBackdrop(event)">
+  <div class="modal" style="max-width:400px">
+    <div class="modal-header">
+      <h2>Start from ingredients</h2>
+      <button class="btn btn-icon" onclick="closeFilterModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <p class="text-muted text-sm" style="margin-bottom:14px">
+        Select ingredients or proteins you have on hand — suggestions will filter to recipes that include them.
+      </p>
+      <div class="field">
+        <label>Proteins</label>
+        <div class="tags" id="protein-filter-tags"></div>
+      </div>
+      <div class="field mt-2">
+        <label>Ingredients</label>
+        <div class="tags" id="ingredient-filter-tags"></div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn" onclick="clearIngredientFilter()">Clear</button>
+      <button class="btn btn-primary" onclick="applyIngredientFilter()">Apply</button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+<script src="suggestions.js"></script>
+<script src="planner.js"></script>
+</body>
+</html>

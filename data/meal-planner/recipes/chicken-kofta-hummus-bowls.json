@@ -1,0 +1,88 @@
+{
+  "id": "chicken-kofta-hummus-bowls",
+  "name": "Chicken Kofta Hummus Bowls",
+  "source_account": "@sophiethenutritionist",
+  "source_url": "https://www.instagram.com/p/DU8zIrbjF8d/",
+  "image": "images/recipes/chicken-kofta-hummus-bowls.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "hosting",
+    "girl-dinner",
+    "meal-prep",
+    "budget"
+  ],
+  "method_note": null,
+  "alternative_proteins": [
+    "lamb mince (more traditional kofta)",
+    "beef mince",
+    "pork mince",
+    "tofu (crumbled, for plant-based)"
+  ],
+  "ingredients": {
+    "protein": [
+      "500g chicken mince (makes 12-14 koftas — freeze extras or halve the recipe)"
+    ],
+    "grains_and_carbs": [
+      "mini pittas (to serve)"
+    ],
+    "vegetables": [
+      "0.5 courgette (grated, moisture squeezed out)",
+      "7-8 cherry tomatoes (halved, for salad)",
+      "0.5 cucumber (diced, for salad)"
+    ],
+    "dairy_and_fats": [
+      "greek yoghurt (to serve)",
+      "3 tbsp tahini",
+      "2 tbsp olive oil"
+    ],
+    "aromatics": [
+      "0.5 onion (grated, moisture squeezed out)",
+      "3 garlic cloves (crushed)",
+      "zest of 0.5 lemon",
+      "20g mixed fresh herbs (parsley, coriander and/or mint, chopped)",
+      "juice of 0.5 lemon (for hummus)"
+    ],
+    "pantry": [
+      "2 tsp smoked paprika",
+      "1 tsp cumin",
+      "0.5 tsp ground coriander",
+      "1 heaped tsp fine salt",
+      "0.5 tsp black pepper",
+      "pinch of chilli flakes (optional)",
+      "1 tbsp oil",
+      "0.5 x 570g jar chickpeas (drained, for hummus)",
+      "1 garlic clove (for hummus)",
+      "0.5 tsp salt (for hummus)",
+      "3-4 ice cubes or 4-5 tbsp very cold water (for hummus)",
+      "pickled red onions (to serve)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C fan. Line a tray.",
+    "Mix all kofta ingredients in a bowl: chicken mince, grated onion, grated courgette, crushed garlic, lemon zest, oil, herbs, paprika, cumin, ground coriander, salt, pepper and optional chilli flakes. Cover and chill for 15 minutes.",
+    "Shape into 12-14 koftas. Place on lined tray, spray with oil and bake for 20 minutes flipping halfway — or air-fry at 190°C for 10-12 minutes flipping halfway.",
+    "Make hummus: blend lemon juice, garlic and salt first. Add tahini and blend to a rough paste. Add chickpeas and blend until chunky. Gradually add ice cubes or cold water, keep blending until smooth. Taste and adjust.",
+    "Make tomato and cucumber salad: mix halved cherry tomatoes with diced cucumber, a squeeze of lemon and fresh coriander.",
+    "Assemble: dollop hummus into containers, top with koftas, salad and pickled red onions. Serve with pittas."
+  ],
+  "bulk_up": "Double all quantities — makes 4 for hosting.",
+  "bulk_down": null,
+  "storage": "Store koftas, hummus and salad separately. Koftas reheat well in the oven or air fryer. Hummus keeps 4 days in fridge.",
+  "notes": "Part of a packed lunch meal prep plan by Sophie Gastman RNutr. Quick pickled onions from this recipe carry over through the week. The hummus also serves the halloumi couscous salad. Rosé harissa and honey drizzle makes it feel restaurant-quality.",
+  "twin": {
+    "twin_id": "one-pan-chicken-shawarma-roasted-garlic",
+    "twin_reason": "Both are Middle Eastern-spiced chicken dishes served with hummus, fresh salad and yoghurt. Kofta balls vs tray-baked chunks — same flavour profile, different format."
+  },
+  "scaling_note": "Full kofta batch makes 12-14 (using 500g mince). Halve for 2 portions. Extras freeze well raw or cooked."
+}

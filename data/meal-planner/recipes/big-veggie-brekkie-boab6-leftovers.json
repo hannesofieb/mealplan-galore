@@ -1,0 +1,65 @@
+{
+  "id": "big-veggie-brekkie-boab6-leftovers",
+  "name": "Big Veggie Brekkie",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DVqcc-4CgJY/",
+  "image": "images/recipes/big-veggie-brekkie-boab6-leftovers.jpg",
+  "servings": "1",
+  "time": "20 min",
+  "meal_type": [
+    "breakfast",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "ten-minute-baddies"
+  ],
+  "flexibility_note": "Designed as a fridge-clear-out brekkie using BOAB6 leftovers — use whatever you have. Any sausage, any mushroom, any pesto.",
+  "ingredients": {
+    "protein": [
+      "2 sausages",
+      "2 eggs"
+    ],
+    "grains_and_carbs": [
+      "bread (from freezer or whatever you have)",
+      "baked beans (tinned)"
+    ],
+    "vegetables": [
+      "handful baby plum tomatoes",
+      "handful mushrooms"
+    ],
+    "dairy_and_fats": [],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "1 tsp dried parsley"
+    ],
+    "pantry": [
+      "2-3 tbsp red pesto",
+      "chilli flakes",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Place sausages, baby plum tomatoes and mushrooms on a tray. Season with garlic, chilli flakes, salt, pepper and dried parsley.",
+    "Air fry at 180°C for 20 minutes.",
+    "Heat red pesto in a frying pan. Crack eggs into the pesto and fry, flipping once.",
+    "Serve with bread and baked beans."
+  ],
+  "bulk_up": "More eggs, more sausages, more veg.",
+  "bulk_down": null,
+  "storage": "Best made fresh.",
+  "notes": "Uses leftovers from BOAB week 6 — sausages and tomatoes from meal 1, mushrooms from meal 5. Eggs from brekkie stock. The pesto-fried eggs are the standout element — also appears in the red pesto baked eggs recipe. Works as a standalone girl dinner or weekend brekkie — not just a leftovers dish.",
+  "twin": {
+    "twin_id": "red-pesto-baked-eggs-sourdough",
+    "twin_reason": "Both fry or bake eggs in red pesto as the core technique. The brekkie is a quick fry-up version; the baked eggs are a more composed brunch dish."
+  }
+}

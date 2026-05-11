@@ -1,0 +1,87 @@
+{
+  "id": "nourish-bowl-chickpeas-cauliflower-tabouli",
+  "name": "Nourish Bowl — Crunchy Chickpeas, Roast Cauliflower & Tabouli on Hummus",
+  "source_account": "@tessbegg",
+  "source_url": "https://www.instagram.com/p/DVDrmGQEiYP/",
+  "image": "images/recipes/nourish-bowl-chickpeas-cauliflower-tabouli.jpg",
+  "servings": "2",
+  "time": "40 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "high-protein",
+    "high-fibre",
+    "hosting",
+    "girl-dinner",
+    "budget",
+    "salad",
+    "meal-prep"
+  ],
+  "alternative_proteins": [
+    "grilled halloumi on top",
+    "grilled chicken breast",
+    "soft-boiled egg"
+  ],
+  "ingredients": {
+    "protein": [
+      "420g tin chickpeas (drained and rinsed)"
+    ],
+    "grains_and_carbs": [
+      "flatbread (optional, to serve)"
+    ],
+    "vegetables": [
+      "1 small head cauliflower (cut into florets)",
+      "1 bunch curly parsley (finely chopped, approx 480ml)",
+      "0.5 red onion (finely diced)",
+      "1 large tomato (finely diced)",
+      "1 medium cucumber (finely diced)"
+    ],
+    "dairy_and_fats": [
+      "200g hummus (shop-bought)",
+      "0.5 tbsp olive oil (for chickpeas)",
+      "0.5 tbsp olive oil (for cauliflower)"
+    ],
+    "aromatics": [
+      "juice of 1 lemon (for tabouli)",
+      "pinch of salt"
+    ],
+    "pantry": [
+      "1 tsp onion powder (for chickpeas)",
+      "1 tsp garlic powder (for chickpeas)",
+      "1 tsp cumin (for chickpeas)",
+      "1 tsp smoked paprika (for chickpeas)",
+      "1 tsp onion powder (for cauliflower)",
+      "1 tsp cumin (for cauliflower)",
+      "2 tsp smoked paprika (for cauliflower)",
+      "80ml pomegranate seeds",
+      "1 tbsp sesame seeds",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "Toss cauliflower florets with olive oil, onion powder, cumin, smoked paprika, salt and pepper. Spread on a lined baking tray.",
+    "Toss chickpeas with olive oil, onion powder, garlic powder, cumin, smoked paprika, salt and pepper. Spread on a separate lined baking tray.",
+    "Place cauliflower on top rack and chickpeas below. Bake for 35 minutes.",
+    "Make tabouli: combine finely chopped parsley, red onion, tomato and cucumber. Dress with lemon juice and a pinch of salt.",
+    "Assemble bowls: spread hummus as a base. Top with tabouli, then cauliflower and chickpeas. Scatter pomegranate seeds and sesame seeds on top."
+  ],
+  "bulk_up": "Double all quantities — scales easily for hosting.",
+  "bulk_down": null,
+  "storage": "Keep all elements separate. Chickpeas and cauliflower re-crisp in the air fryer. Assembled bowl keeps 1 day.",
+  "notes": "Creator's most popular nourish bowl. The two separate trays for chickpeas and cauliflower are important — different roasting needs. Pomegranate seeds add a crucial burst of freshness. Very similar method to the crispy lentil salad bowl from the same creator.",
+  "twin": {
+    "twin_id": "crispy-lentil-salad-bowl",
+    "twin_reason": "Both are @tessbegg hummus-base bowls with roasted crispy legumes, a fresh herb salad and pomegranate seeds. Lentils vs chickpeas and cauliflower — same creator, same format."
+  }
+}

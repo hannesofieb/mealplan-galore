@@ -1,0 +1,67 @@
+{
+  "id": "festive-veggie-sausage-rolls",
+  "name": "Festive Veggie Sausage Rolls",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DRHIcdECn9_/",
+  "image": "images/recipes/festive-veggie-sausage-rolls.jpg",
+  "servings": "10-12 rolls",
+  "time": "30 min",
+  "meal_type": "snack",
+  "leftover_lunch": false,
+  "season": [
+    "winter"
+  ],
+  "tags": [
+    "vegetarian",
+    "bake",
+    "festive",
+    "entertaining",
+    "snack",
+    "freezer-friendly"
+  ],
+  "ingredients": {
+    "protein": [
+      "6-8 sausages"
+    ],
+    "grains_and_carbs": [
+      "1 roll puff pastry",
+      "100g stuffing mix"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "1 egg (for egg wash)",
+      "knob of butter (for stuffing, optional)"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "4 tbsp cranberry sauce",
+      "1 tsp onion powder",
+      "0.5 tsp rosemary",
+      "0.5 tsp dried parsley",
+      "sesame seeds",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 180°C.",
+    "Remove skins from sausages and mash the meat with onion powder, rosemary, parsley, salt and pepper.",
+    "Make up stuffing mix with boiling water (and optional knob of butter). Set aside.",
+    "Roll out puff pastry and cut in half lengthways.",
+    "Smother the middle of each half with cranberry sauce.",
+    "Layer sausage meat over the cranberry sauce, then press stuffing on top.",
+    "Pull the pastry over the filling and seal. Don't worry if it looks messy.",
+    "Cut into desired sizes and score 2 lines across the top of each roll.",
+    "Place on a lined baking tray. Egg wash and top with sesame seeds and dried parsley.",
+    "Bake for 30 minutes or until golden brown.",
+    "Best served warm."
+  ],
+  "bulk_up": null,
+  "bulk_down": null,
+  "storage": "Best eaten fresh and warm. Can be reheated in air fryer or oven.",
+  "notes": "Seasoning can be swapped — garlic or sage work well too. Creator's most requested bake. Scraps of pastry can be twisted up and baked alongside.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "alternative_proteins": [
+    "pork sausage meat",
+    "pork & apple sausage meat"
+  ]
+}

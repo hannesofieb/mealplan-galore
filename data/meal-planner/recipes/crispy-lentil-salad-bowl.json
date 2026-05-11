@@ -1,0 +1,88 @@
+{
+  "id": "crispy-lentil-salad-bowl",
+  "name": "Crispy Lentil Salad Bowl",
+  "source_account": "@tessbegg",
+  "source_url": "https://www.instagram.com/p/DVhzqork144/",
+  "image": "images/recipes/crispy-lentil-salad-bowl.jpg",
+  "servings": "2",
+  "time": "40 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "high-protein",
+    "hosting",
+    "girl-dinner",
+    "summer",
+    "salad",
+    "budget"
+  ],
+  "alternative_proteins": [
+    "crispy chickpeas (same method)",
+    "grilled halloumi on top",
+    "chicken breast (grilled, sliced)"
+  ],
+  "ingredients": {
+    "protein": [
+      "420g tin lentils (drained, rinsed and patted dry)",
+      "400g tin chickpeas (for hummus, or use 200g shop-bought hummus)"
+    ],
+    "grains_and_carbs": [
+      "flatbread or Lebanese bread (to serve)"
+    ],
+    "vegetables": [
+      "1 small red onion (finely diced)",
+      "1 large bunch fresh parsley (finely chopped, approx 2-720ml)",
+      "handful fresh mint (finely chopped)",
+      "1 cucumber (finely diced)",
+      "1 large tomato (finely diced)",
+      "80ml fresh pomegranate seeds"
+    ],
+    "dairy_and_fats": [
+      "1.5 tbsp olive oil (for hummus)",
+      "2-3 tsp olive oil (for salad)",
+      "drizzle olive oil (for lentils)"
+    ],
+    "aromatics": [
+      "1 small garlic clove (for hummus)",
+      "juice of 2 lemons (split between hummus and salad)"
+    ],
+    "pantry": [
+      "1 tsp paprika",
+      "1 tsp ground cumin",
+      "1 tsp garlic powder",
+      "1 tsp onion powder",
+      "60ml tahini",
+      "water (to thin hummus)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "Drain, rinse and pat lentils completely dry — this is essential for crispiness.",
+    "Toss lentils with a drizzle of olive oil, paprika, cumin, garlic powder, onion powder, salt and pepper.",
+    "Spread in a single layer on a parchment-lined baking tray. Roast for 30 minutes until crispy, tossing halfway.",
+    "For the hummus: blend drained chickpeas, olive oil, tahini, lemon juice, garlic and salt until creamy. Add water to thin to desired consistency.",
+    "For the salad: combine finely chopped parsley, mint, red onion, cucumber, tomato and pomegranate seeds in a bowl. Dress with olive oil, lemon juice, salt and pepper.",
+    "To assemble: spread hummus on the base of a bowl. Top with salad. Add crispy lentils on top.",
+    "If prepping ahead: keep lentils separate until ready to serve to prevent going soggy."
+  ],
+  "bulk_up": "Use 2 tins of lentils and double the salad — scales easily for a group.",
+  "bulk_down": "Half quantities for 1 portion.",
+  "storage": "Keep all elements separate in the fridge. Lentils re-crisp in the air fryer for 5 minutes. Assembled bowl keeps 1 day but lentils will soften.",
+  "notes": "Drying the lentils completely before roasting is the most important step — any moisture prevents crisping. Shop-bought hummus works perfectly and saves 10 minutes. Pomegranate seeds are the key texture contrast — don't skip. Great served with flatbread or Lebanese bread for scooping. Excellent for hosting — impressive to look at, mostly prep-ahead.",
+  "twin": {
+    "twin_id": "hummus-plates-roasted-potatoes-tofu-crumb",
+    "twin_reason": "Both are hummus-based assembled bowls with a crispy element on top — tofu crumb vs crispy lentils. Similar format, different flavour world. Great to alternate for summer lunches."
+  }
+}

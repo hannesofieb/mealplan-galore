@@ -1,0 +1,79 @@
+{
+  "id": "caramelised-onion-sundried-tomato-pasta",
+  "name": "Caramelised Onion, Sun-Dried Tomato & Brown Butter Pasta",
+  "source_account": "@alfiecooks",
+  "publication": "The Veg Table",
+  "source_url": "https://alfiecooks.substack.com/p/caramelised-onion-sun-dried-tomato",
+  "image": "images/recipes/caramelised-onion-sundried-tomato-pasta.jpg",
+  "servings": "2",
+  "time": "45 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan-adaptable",
+    "pasta",
+    "comfort",
+    "girl-dinner",
+    "hosting",
+    "budget"
+  ],
+  "alternative_proteins": [
+    "add crispy pancetta or bacon lardons",
+    "add Italian sausage",
+    "add grilled chicken (non-veg version)"
+  ],
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [
+      "200g pasta (mafaldine, linguine, fusilli or penne)"
+    ],
+    "vegetables": [
+      "2 white onions (sliced into half-moons)"
+    ],
+    "dairy_and_fats": [
+      "approximately 2 tbsp butter (plant-based or regular)",
+      "2 tbsp olive oil",
+      "150ml cream"
+    ],
+    "aromatics": [
+      "4 garlic cloves (minced)",
+      "large handful fresh parsley (finely chopped)",
+      "squeeze of lemon juice"
+    ],
+    "pantry": [
+      "100g sun-dried tomatoes (about half a jar, finely chopped)",
+      "0.5 tsp chilli flakes",
+      "2 tbsp nutritional yeast (or vegetarian hard cheese / parmesan)",
+      "salt & pepper",
+      "pasta water (reserved)",
+      "chilli oil or garlic oil (to finish)",
+      "fresh chives (optional, to garnish)"
+    ]
+  },
+  "steps": [
+    "Warm olive oil in a large saucepan over medium-high heat. Add butter and stir until foaming, then browned and smelling nutty (2–3 minutes).",
+    "Add sliced onions with a large pinch of salt. Cook on medium heat, stirring regularly, for at least 20–30 minutes until deeply golden and caramelised. Add splashes of water if sticking — the longer you go, the better.",
+    "Mince garlic and finely chop sun-dried tomatoes. Once onions are caramelised, add garlic, sun-dried tomatoes and chilli flakes. Stir and cook for 2 minutes. Season with black pepper.",
+    "Cook pasta in well-salted water until just al dente. Reserve a bowl of pasta water.",
+    "Briefly remove sauce from heat. Pour in cream and add nutritional yeast. Stir well, then let bubble on low heat, adding a splash of pasta water to loosen.",
+    "Add drained pasta and a ladle of pasta water. Toss well to finish cooking the pasta, adding more pasta water to create a creamy, emulsified sauce.",
+    "Add chopped parsley and a squeeze of lemon. Bowl up, spoon over any leftover sauce and finish with chilli oil and chives."
+  ],
+  "bulk_up": "Add a little more cream and pasta water if scaling for 3–4. Mix some sauce through pasta then reserve the rest to spoon over.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Add a splash of cream or pasta water when reheating.",
+  "notes": "The onion caramelisation is the whole point — do not rush it. Low and slow for 30+ minutes turns them deeply sweet and sticky. Brown butter adds a nutty depth that regular butter doesn't give. Nutritional yeast gives a cheesy, savoury richness without cheese — parmesan also works. From Alfie Steiner's 'The Veg Table' Substack.",
+  "twin": {
+    "twin_id": "creamy-roasted-tomato-basil-orzo",
+    "twin_reason": "Both are deeply flavoured, slow-cooked tomato pasta dishes where patience with the base is the key — roasted tomatoes vs caramelised onions. Both hit the same cosy, comforting note."
+  }
+}

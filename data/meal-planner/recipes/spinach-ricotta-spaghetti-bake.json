@@ -1,0 +1,76 @@
+{
+  "id": "spinach-ricotta-spaghetti-bake",
+  "name": "Spinach & Ricotta Spaghetti Bake",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DQttRWrCeJZ/",
+  "image": "images/recipes/spinach-ricotta-spaghetti-bake.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": "dinner",
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "all"
+  ],
+  "tags": [
+    "vegetarian",
+    "pasta",
+    "bake",
+    "meal-prep",
+    "budget"
+  ],
+  "ingredients": {
+    "protein": [
+      "250g ricotta cheese"
+    ],
+    "grains_and_carbs": [
+      "120g spaghetti"
+    ],
+    "vegetables": [
+      "100-150g baby leaf spinach"
+    ],
+    "dairy_and_fats": [
+      "handful mature cheddar (grated)",
+      "1 tbsp oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "fresh parsley",
+      "fresh basil",
+      "1 lemon (juice)"
+    ],
+    "pantry": [
+      "400g chopped tomatoes",
+      "2 tsp mixed herbs",
+      "1 tsp sugar",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 180°C.",
+    "Boil spaghetti as per packet instructions. With 2 minutes left, add spinach to the boiling water. Save 240ml of pasta water then drain.",
+    "Meanwhile, add chopped tomatoes, mixed herbs and sugar to a pan. Simmer and season with salt and pepper. Stir through fresh parsley and basil and cook until thickened.",
+    "To the drained spaghetti pan, add oil, ricotta, minced garlic, salt, pepper and lemon juice. Stir well. Add cooked spaghetti, spinach and a little pasta water until silky and smooth.",
+    "Transfer to a baking dish. Layer the tomato sauce on top and cover with grated cheddar.",
+    "Bake for 15 minutes until golden and bubbling."
+  ],
+  "bulk_up": "Stretches to 3 portions with more pasta — add more ricotta and spinach for 3+ portions.",
+  "bulk_down": "Reduce pasta to around 80g.",
+  "storage": "Fridge up to 3 days in an airtight container.",
+  "notes": "Cook spinach directly in the pasta water in the last 2 minutes — saves washing up and wilts it perfectly.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "twin": {
+    "twin_id": "gnocchi-bolognese-bake",
+    "twin_reason": "Both are pasta bakes from the same week — one creamy and cheese-led, one rich and bolognese-style. Natural pair if you want to batch two bakes in one cooking session."
+  },
+  "alternative_proteins": [
+    "chicken breast (shredded)",
+    "bacon lardons",
+    "salmon (flaked)",
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

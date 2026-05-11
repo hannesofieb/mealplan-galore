@@ -1,0 +1,117 @@
+{
+  "id": "chipotle-tofu-burrito-bowls",
+  "name": "Chipotle Tofu Burrito Bowls",
+  "source_account": "@sophiethenutritionist",
+  "source_url": "https://www.instagram.com/p/DW63wGWDCPH/",
+  "image": "images/recipes/chipotle-tofu-burrito-bowls.jpg",
+  "servings": "2",
+  "time": "40 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "high-protein",
+    "gluten-free",
+    "girl-dinner",
+    "meal-prep",
+    "budget",
+    "spicy"
+  ],
+  "scaling_note": "Full Sophie batch makes 450g tofu + full bean recipe (4+ portions). Scaled to 2 here — half the tofu is cubed for this bowl, half crumbled for the loaded sweet potato.",
+  "alternative_proteins": [
+    "chicken breast (cubed, marinated in same chipotle glaze)",
+    "pork mince",
+    "beef mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "225g extra firm tofu (cubed — use the other half crumbled for loaded sweet potato)"
+    ],
+    "grains_and_carbs": [
+      "rice (to serve)",
+      "frozen corn (to serve)"
+    ],
+    "vegetables": [
+      "0.5 avocado (to serve)",
+      "lime (to serve)",
+      "pickled red onions (to serve)",
+      "lime-coriander slaw (to serve — see notes)"
+    ],
+    "dairy_and_fats": [
+      "0.5 tbsp olive oil (for tofu)"
+    ],
+    "aromatics": [
+      "1 tbsp lime juice (for glaze)"
+    ],
+    "pantry": [
+      "0.5 tbsp cornflour",
+      "0.25 tsp fine sea salt",
+      "0.25 tsp garlic powder",
+      "0.125 tsp smoked paprika",
+      "1 chipotle pepper in adobo (finely chopped)",
+      "1 tsp adobo sauce",
+      "0.75 tbsp tomato purée",
+      "0.75 tbsp maple syrup or honey",
+      "0.25 tsp fine sea salt (for glaze)",
+      "0.5 tbsp olive oil (for glaze)",
+      "1-2 tbsp warm water (to loosen glaze)"
+    ]
+  },
+  "steps_for_tofu": [
+    "Preheat oven to 220°C fan. Line a baking tray.",
+    "Cube the tofu. Toss with cornflour, garlic powder, smoked paprika, salt and olive oil.",
+    "Spread on tray and bake for 18–22 minutes until golden.",
+    "Mix all chipotle glaze ingredients together.",
+    "Toss baked tofu in the chipotle glaze, return to oven for 5–7 minutes until sticky."
+  ],
+  "steps_for_black_beans": [
+    "Fry onion in oil with a pinch of salt until lightly golden.",
+    "Add garlic, then spices. Cook briefly until fragrant.",
+    "Stir in black beans with their liquid. Simmer for 8–10 minutes, stirring occasionally.",
+    "Lightly mash some beans to thicken. Add water if needed.",
+    "Finish with lime juice, apple cider vinegar, honey and coriander. Season to taste."
+  ],
+  "steps": [
+    "Make chipotle tofu (see tofu steps above).",
+    "Make smoky black beans: fry 0.5 small onion with a pinch of salt until lightly golden. Add 1 garlic clove and spices (0.5 tsp cumin, 0.25 tsp smoked paprika, 0.25 tsp oregano, optional chilli flakes). Cook briefly. Stir in half the jar of black beans plus liquid. Simmer 8–10 min. Mash some beans. Finish with lime juice, 0.5 tsp apple cider vinegar, honey and coriander.",
+    "Cook rice.",
+    "Assemble bowls: rice, lime-coriander slaw, black beans, chipotle tofu, pickled red onions, corn and avocado. Squeeze lime over everything."
+  ],
+  "black_bean_ingredients": {
+    "protein": [
+      "0.5 jar black beans (285g with liquid)"
+    ],
+    "aromatics": [
+      "0.5 small onion (finely diced)",
+      "1 garlic clove (minced)",
+      "small handful coriander (chopped)",
+      "1 tbsp lime juice"
+    ],
+    "pantry": [
+      "0.5 tsp cumin",
+      "0.25 tsp smoked paprika",
+      "0.25 tsp dried oregano",
+      "chilli flakes (optional)",
+      "0.25 tsp honey or maple syrup",
+      "0.5 tsp apple cider vinegar",
+      "salt to taste",
+      "0.5 tbsp oil"
+    ]
+  },
+  "bulk_up": "Use full 450g tofu and full jar of beans — serves 4. The crumbled half of the tofu goes into the loaded sweet potato recipe.",
+  "bulk_down": null,
+  "storage": "Fridge up to 3 days. Keep tofu and beans separate from fresh toppings. Re-crisp tofu in air fryer.",
+  "notes": "Chipotle peppers in adobo are available in most supermarkets in the world foods aisle or online — buy a tin and freeze the rest individually. The crumbled half of the tofu is used in the loaded sweet potato version of this recipe. Slaw recipe: shred cabbage, dress with lime juice, coriander, salt and a little olive oil.",
+  "twin": {
+    "twin_id": "spicy-fajita-tray-bake",
+    "twin_reason": "Both are spiced Mexican-inspired rice bowls with a beans and tofu or veggie protein combination. Fajita spice vs chipotle — same bowl format, different heat style."
+  }
+}

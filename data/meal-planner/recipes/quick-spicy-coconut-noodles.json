@@ -1,0 +1,80 @@
+{
+  "id": "quick-spicy-coconut-noodles",
+  "name": "Quick Spicy Coconut Noodles",
+  "source_account": "@dishedbykate",
+  "source_url": "https://www.instagram.com/p/DGYtq7KyPsM/",
+  "recipe_url": "https://dishedbykate.com/quick-spicy-coconut-noodles/",
+  "image": "images/recipes/quick-spicy-coconut-noodles.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan-adaptable",
+    "quick",
+    "comfort",
+    "one-pot",
+    "girl-dinner",
+    "asian-inspired",
+    "budget"
+  ],
+  "note_on_pak_choi": "Original recipe uses pak choi — swap with broccoli, spinach, peas, green beans or edamame if you dislike pak choi.",
+  "alternative_proteins": [
+    "crispy tofu",
+    "shredded chicken",
+    "prawns",
+    "frozen dumplings cooked in the broth"
+  ],
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [
+      "2 nests ramen, egg or rice noodles"
+    ],
+    "vegetables": [
+      "broccoli, spinach, peas or any green veg (to replace pak choi)",
+      "2 spring onions (sliced, to serve)",
+      "fresh coriander (to serve)"
+    ],
+    "dairy_and_fats": [
+      "400ml tin coconut milk",
+      "1 tsp chilli crisp (to serve)"
+    ],
+    "aromatics": [
+      "2 garlic cloves (minced)",
+      "1 thumb-sized piece ginger (minced or paste)",
+      "1 lemongrass stalk (optional but recommended)",
+      "juice of 1 lime (to serve)"
+    ],
+    "pantry": [
+      "1.5 tbsp light soy sauce",
+      "1 tbsp gochujang paste (or sriracha or red curry paste)",
+      "1 tsp fish sauce (or extra soy for vegan)",
+      "200ml vegetable stock",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Add garlic, ginger and lemongrass (if using) to a large pot. Cook for 1–2 minutes until fragrant.",
+    "Add soy sauce, gochujang paste, fish sauce and coconut milk. Stir to combine and bring to a simmer.",
+    "Pour in the vegetable stock. Stir well.",
+    "Add noodles directly to the broth. Simmer for a few minutes until nearly cooked through.",
+    "Add your chosen green vegetables. Stir through the sauce and noodles.",
+    "Divide between bowls. Drizzle with chilli crisp, scatter with spring onions and coriander, and finish with a squeeze of lime."
+  ],
+  "bulk_up": "More noodles and veg — add a protein of choice.",
+  "bulk_down": "Half quantities for 1 bowl.",
+  "storage": "Broth keeps in fridge up to 5 days without noodles. Add noodles fresh when reheating — they absorb broth and thicken as they sit. Add a splash of water when reheating.",
+  "notes": "You specifically mentioned disliking pak choi — swapped for any green veg (broccoli, spinach, peas all work great). For soupier noodles add more stock; for thick saucy noodles reduce stock and simmer longer. The gochujang is the key flavour — sriracha works as a substitute. Recipe fetched from dishedbykate.com as Instagram reel doesn't contain full recipe details.",
+  "twin": {
+    "twin_id": "red-thai-noodle-soup",
+    "twin_reason": "Both are quick coconut-based noodle soups with a spicy Asian broth. The red thai soup is even faster (10 min); this one has a more developed flavour base from the aromatics."
+  }
+}

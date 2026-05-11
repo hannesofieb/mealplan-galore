@@ -1,0 +1,80 @@
+{
+  "id": "thai-coconut-curry-ramen",
+  "name": "Thai Coconut Curry Ramen",
+  "source_account": "@faithsfresh",
+  "source_url": "https://www.instagram.com/p/DEjB5IlvZdy/",
+  "image": "images/recipes/thai-coconut-curry-ramen.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "quick",
+    "comfort",
+    "one-pot",
+    "girl-dinner",
+    "budget",
+    "asian-inspired",
+    "ten-minute-baddies"
+  ],
+  "alternative_proteins": [
+    "chicken breast (sliced, added when cooking broth — simmer 10 min)",
+    "prawns (add last 3 minutes)",
+    "beef strips",
+    "no protein — veg only works well"
+  ],
+  "ingredients": {
+    "protein": [
+      "150g firm tofu (sliced, optional)"
+    ],
+    "grains_and_carbs": [
+      "2 packs instant ramen noodles (discard seasoning packet)"
+    ],
+    "vegetables": [
+      "cucumber (sliced, to serve)",
+      "fresh coriander (to serve)",
+      "2 spring onions (sliced, to serve)",
+      "sesame seeds (to serve)"
+    ],
+    "dairy_and_fats": [
+      "400ml tin coconut cream",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "2 garlic cloves (minced)",
+      "juice of 0.5 lime"
+    ],
+    "pantry": [
+      "2 tbsp Thai red curry paste",
+      "1 tsp smoked paprika",
+      "0.5 tsp ground ginger",
+      "0.5 tsp ground coriander",
+      "soy sauce (for tofu, a brush-over)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "If using tofu: slice, pat dry with paper towel, brush with soy sauce. Air fry at 215°C for 10 minutes until crispy.",
+    "Heat olive oil in a pan over medium heat. Add minced garlic, Thai red curry paste, paprika, ground ginger and ground coriander. Stir and cook for 1–2 minutes until fragrant.",
+    "Pour in coconut cream and lime juice. Stir continuously until starting to boil.",
+    "Add ramen noodles and cook according to packet instructions (usually 2–3 minutes), stirring and separating noodles. Add a splash more coconut milk or water if the sauce becomes too thick.",
+    "Divide between bowls. Top with crispy tofu (if using), sliced cucumber, fresh coriander, spring onion and sesame seeds."
+  ],
+  "bulk_up": "Double ingredients and use 4 packs of ramen.",
+  "bulk_down": "1 pack of ramen + half the sauce for 1 portion.",
+  "storage": "Noodles absorb broth quickly — best eaten fresh. Broth keeps 2 days without noodles.",
+  "notes": "One of the fastest proper comfort meals in the dataset. Coconut cream rather than milk makes a much richer broth — use cream if you can find it. Discard the ramen seasoning packet and make your own broth. The cucumber on top adds a refreshing crunch contrast to the rich, spicy broth.",
+  "twin": {
+    "twin_id": "thai-coconut-noodle-soup",
+    "twin_reason": "Both are Thai-inspired coconut broth noodle dishes. The Alfie version has roasted sweet potato, crispy tofu and a more developed broth; this is the 20-minute shortcut version with the same soul."
+  }
+}

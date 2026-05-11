@@ -1,0 +1,67 @@
+/* ============================================================
+   BRANDING.CSS — colours and typography only
+   ============================================================ */
+
+/* --- Fonts --- */
+@font-face {
+    font-family: 'ZTBrosOskon90s';
+    src: url('assets/fonts/ZTBrosOskon90s-Regular.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'ZTBrosOskon90s';
+    src: url('assets/fonts/ZTBrosOskon90s-Italic.otf') format('opentype');
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'ZTBrosOskon90s';
+    src: url('assets/fonts/ZTBrosOskon90s-Light.otf') format('opentype');
+    font-weight: 400;
+    font-style: light;
+    font-display: swap;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&display=swap');
+
+/* --- Colour tokens --- */
+:root {
+    --cream:      #fffaee;
+    --coral:      #ea5a21;
+    --blue:       #4a90e2;
+    --orange:     #f5a623;
+    --green:      #6daf22;
+    --green-dark: #2e713d;
+    --brown:      #2a1f16;
+    --ink:        #1a1a1a;
+    --ink-mid:    #5a5a5a; 
+    --ink-light:  #6b6b6b;
+    --ink-lighter:#a8a8a8;
+    --border:     #e8e0d0;
+}
+
+/* --- Typography tokens --- */
+:root {
+    --font-display: 'ZTBrosOskon90s', 'Instrument Serif', serif;
+    --font-body:    'Inter', system-ui, sans-serif;
+}
+
+/* --- Base type rules --- */
+h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-style: italic;
+    color: var(--ink);
+    line-height: 1.05;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--cream);
+    color: var(--ink);
+}

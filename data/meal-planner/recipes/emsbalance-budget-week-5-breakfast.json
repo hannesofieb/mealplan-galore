@@ -1,0 +1,53 @@
+{
+  "id": "emsbalance-budget-week-5-breakfast",
+  "name": "Dark Chocolate & Raspberry Chia Pudding",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DUc92fTCo8_/?img_index=5",
+  "image": "images/recipes/emsbalance-budget-week-5-breakfast.jpg",
+  "servings": "1",
+  "time": "5 min + overnight",
+  "meal_type": [
+    "breakfast"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "no-cook",
+    "high-protein",
+    "meal-prep",
+    "budget",
+    "girl-dinner"
+  ],
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "200g yoghurt",
+      "splash of milk (if using thick yoghurt)"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "2 tsp honey",
+      "1-2 tbsp chia seeds",
+      "handful raspberries",
+      "2 squares dark chocolate (melted)"
+    ]
+  },
+  "steps": [
+    "Pop yoghurt into a lidded container.",
+    "Stir through honey and chia seeds.",
+    "Crush raspberries into the yoghurt using the back of a spoon.",
+    "Melt dark chocolate and spoon over the top to create a chocolate layer.",
+    "Refrigerate overnight.",
+    "Enjoy straight from the fridge."
+  ],
+  "bulk_up": null,
+  "bulk_down": null,
+  "storage": "Make the night before. Keeps in the fridge for up to 2 days.",
+  "notes": "If using thick yoghurt like skyr or Greek yoghurt, stir through a splash of milk first to loosen the consistency before adding chia seeds. The chocolate sets into a layer on top overnight."
+}

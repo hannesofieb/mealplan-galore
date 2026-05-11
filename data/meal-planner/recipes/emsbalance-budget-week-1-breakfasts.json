@@ -1,0 +1,99 @@
+{
+  "id": "emsbalance-budget-week-1-breakfasts",
+  "name": "Brekkie options — Budget Week 1",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DPwdGESiqID/?img_index=1",
+  "image": "images/recipes/emsbalance-budget-week-1-breakfasts.jpg",
+  "meal_type": "breakfast",
+  "tags": [
+    "vegetarian",
+    "budget",
+    "uses-week-ingredients"
+  ],
+  "note": "All options use ingredients already in the weekly shopping list — no extras needed.",
+  "options": [
+    {
+      "name": "Eggs on Toast",
+      "description": "Classic. As it says on the tin.",
+      "ingredients": {
+        "protein": [
+          "eggs"
+        ],
+        "grains_and_carbs": [
+          "bread"
+        ],
+        "dairy_and_fats": [],
+        "aromatics": [],
+        "pantry": []
+      }
+    },
+    {
+      "name": "Pesto & Cream Cheese Eggs on Toast",
+      "description": "Fry eggs in red pesto, or boil until jammy. Layer onto toast with cream cheese.",
+      "ingredients": {
+        "protein": [
+          "eggs"
+        ],
+        "grains_and_carbs": [
+          "bread"
+        ],
+        "dairy_and_fats": [
+          "cream cheese"
+        ],
+        "aromatics": [],
+        "pantry": [
+          "red pesto"
+        ]
+      }
+    },
+    {
+      "name": "Garlic Mushrooms on Toast",
+      "description": "Fry leftover mushrooms with garlic. Layer onto bread with cream cheese. Optional egg. Leftover fresh parsley works great here too.",
+      "ingredients": {
+        "protein": [
+          "eggs (optional)"
+        ],
+        "grains_and_carbs": [
+          "bread"
+        ],
+        "vegetables": [
+          "mushrooms (leftover)"
+        ],
+        "dairy_and_fats": [
+          "cream cheese"
+        ],
+        "aromatics": [
+          "minced garlic",
+          "fresh parsley (leftover)"
+        ],
+        "pantry": []
+      }
+    },
+    {
+      "name": "Crushed Peas on Toast with Jammy Eggs",
+      "description": "Boil frozen peas until soft. Season generously, mix with oil or butter and crush onto toast. Top with jammy boiled eggs.",
+      "ingredients": {
+        "protein": [
+          "eggs"
+        ],
+        "grains_and_carbs": [
+          "bread"
+        ],
+        "vegetables": [
+          "frozen peas"
+        ],
+        "dairy_and_fats": [
+          "oil or butter"
+        ],
+        "aromatics": [],
+        "pantry": [
+          "salt & pepper"
+        ]
+      }
+    }
+  ],
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only"
+}

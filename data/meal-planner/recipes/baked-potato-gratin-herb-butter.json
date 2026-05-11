@@ -1,0 +1,78 @@
+{
+  "id": "baked-potato-gratin-herb-butter",
+  "name": "Baked Potato Gratin with Herb Butter, Cheese & Toppings",
+  "source_account": "@baregodt",
+  "source_url": "https://www.instagram.com/p/DL5MPeqCmbu/",
+  "image": "images/recipes/baked-potato-gratin-herb-butter.jpg",
+  "servings": "2",
+  "time": "50 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "hosting",
+    "girl-dinner",
+    "budget"
+  ],
+  "scaling_note": "Original uses 1kg potatoes and includes bacon — scaled to 500g for 2 portions. Not vegetarian due to bacon.",
+  "original_language": "Norwegian",
+  "original_title": "Bakt Potet-Form med Kryddersmør, Ost og Alt Godt",
+  "alternative_proteins": [
+    "beef mince (seasoned)",
+    "chicken (shredded)",
+    "keep vegetarian — skip the bacon"
+  ],
+  "ingredients": {
+    "protein": [
+      "2-3 rashers bacon (crisped and chopped)"
+    ],
+    "grains_and_carbs": [
+      "500g baby potatoes or regular potatoes (in rough chunks)"
+    ],
+    "vegetables": [
+      "handful cherry tomatoes (halved)",
+      "0.5 red onion (thinly sliced)",
+      "fresh herbs — parsley and/or chives"
+    ],
+    "dairy_and_fats": [
+      "50g herb butter or garlic butter",
+      "grated cheese (cheddar, mozzarella or whatever you have)",
+      "150g sour cream",
+      "olive oil"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "1 tbsp mayonnaise",
+      "1.5-2 tbsp ketchup",
+      "sweetcorn (tinned, a few tbsp)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 220°C.",
+    "Place potatoes in an ovenproof dish with olive oil and salt. Roast for 30 minutes until golden and soft.",
+    "Remove from oven. Lightly crush potatoes with a fork.",
+    "Add herb butter or garlic butter and mix gently through the potatoes.",
+    "Top with grated cheese and return to oven for 10–15 minutes until golden and bubbling.",
+    "Meanwhile mix the dressing: stir together sour cream, mayo and ketchup. Season.",
+    "Make tomato salad: halve cherry tomatoes, thinly slice red onion, add herbs, salt and pepper.",
+    "Crisp the bacon in a pan and chop.",
+    "Once the potato gratin is done, top with sweetcorn, bacon, some dressing and the tomato salad.",
+    "Serve with extra toppings on the side."
+  ],
+  "bulk_up": "Use full 1kg potatoes — serves 4 easily. Great for hosting.",
+  "bulk_down": null,
+  "storage": "Fridge in an airtight container. Reheat in oven or air fryer for best results.",
+  "notes": "Creator made this because they were impatient waiting for a traditional baked potato but wanted all the toppings. The smashing step after first roasting creates more surface area for the herb butter and cheese to crisp into. Not vegetarian as written — skip the bacon or sub with something else for a veggie version.",
+  "twin": {
+    "twin_id": "smashed-potato-halloumi-bowls",
+    "twin_reason": "Both use the smash-after-boiling/roasting potato technique for maximum crispiness. Halloumi bowls are lighter and Greek-inspired; this is a loaded cheesy comfort version."
+  }
+}

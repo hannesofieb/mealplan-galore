@@ -1,0 +1,67 @@
+{
+  "id": "red-pesto-chickpeas-jammy-eggs-feta",
+  "name": "Creamy Red Pesto Chickpeas, Jammy Eggs & Feta on Sourdough",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DXMKlHTKQVM/",
+  "image": "images/recipes/red-pesto-chickpeas-jammy-eggs-feta.jpg",
+  "servings": "1",
+  "time": "10 min",
+  "meal_type": [
+    "breakfast",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "ten-minute-baddies"
+  ],
+  "alternative_proteins": [
+    "white beans",
+    "butter beans",
+    "lentils"
+  ],
+  "ingredients": {
+    "protein": [
+      "2 eggs",
+      "2-3 tbsp chickpeas (drained)"
+    ],
+    "grains_and_carbs": [
+      "sourdough bread (toasted)"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "1 tbsp crème fraîche (or soft cheese or cream)",
+      "feta (crumbled, to top)"
+    ],
+    "aromatics": [
+      "0.5 tsp garlic",
+      "1 tsp dried parsley"
+    ],
+    "pantry": [
+      "1 tbsp red pesto",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Boil eggs for 6 minutes 30 seconds. Immediately run under cold water and leave to cool before peeling.",
+    "Heat red pesto in a frying pan. Add chickpeas and season with black pepper, garlic and dried parsley.",
+    "Bring to a simmer and stir through crème fraîche until at desired consistency.",
+    "Spoon onto toasted sourdough. Top with halved jammy eggs and crumbled feta."
+  ],
+  "bulk_up": "More chickpeas and more eggs.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh.",
+  "notes": "Genuinely 10 minutes. The chickpea and red pesto combination is a recurring theme across the creator's recipes — simple but very effective. Crème fraîche, soft cheese or cream all work equally well. Creator suggests this might rival the hot honey jammy eggs as a favourite.",
+  "twin": {
+    "twin_id": "emsbalance-budget-week-6-breakfast",
+    "twin_reason": "Both are jammy boiled egg dishes on toast — hot honey vs red pesto chickpeas. Same 6-minute-30-second egg method, completely different flavour direction."
+  }
+}

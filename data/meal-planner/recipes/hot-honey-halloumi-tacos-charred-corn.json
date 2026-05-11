@@ -1,0 +1,83 @@
+{
+  "id": "hot-honey-halloumi-tacos-charred-corn",
+  "name": "Hot Honey Halloumi Tacos with Charred Corn",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/reel/DVgHr5XirlL/",
+  "image": "images/recipes/hot-honey-halloumi-tacos-charred-corn.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "summer",
+    "spring"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "quick",
+    "spicy",
+    "comfort",
+    "budget",
+    "girl-dinner",
+    "hosting"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 block halloumi (diced)"
+    ],
+    "grains_and_carbs": [
+      "mini taco wraps"
+    ],
+    "vegetables": [
+      "150g sweetcorn",
+      "1 avocado (sliced)",
+      "2 tbsp pickled red onion"
+    ],
+    "dairy_and_fats": [
+      "2 tbsp mayonnaise",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "1 tsp chilli flakes"
+    ],
+    "pantry": [
+      "1 tbsp hot honey",
+      "1 tbsp tomato puree",
+      "1 tsp smoked paprika",
+      "1 tsp BBQ seasoning",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Heat olive oil in a pan. Add sweetcorn, season with salt, pepper and smoked paprika. Cook for 15–20 minutes until charred.",
+    "Make the glaze: mix hot honey and tomato paste with a small splash of hot water until combined.",
+    "Dice halloumi into cubes and coat with the glaze.",
+    "Add glazed halloumi to the sweetcorn pan. Cook until brown and sticky.",
+    "Remove halloumi and sweetcorn from the pan.",
+    "In the same hot pan, fry the taco wraps for a few seconds each side.",
+    "Make BBQ mayo: mix mayo with BBQ seasoning.",
+    "Assemble tacos: BBQ mayo, avocado, hot honey halloumi, charred corn and pickled red onion. Finish with chilli flakes."
+  ],
+  "bulk_up": "Make spicy potatoes as a side.",
+  "bulk_down": null,
+  "storage": "Store halloumi and corn separately in airtight containers. Reheat in microwave or on the hob before assembling.",
+  "notes": "The hot honey and tomato paste glaze is the key to the sticky caramelised halloumi — make sure the pan is hot before adding. Makes 4–6 tacos, enough for 2 portions.",
+  "twin": {
+    "twin_id": "halloumi-black-bean-tray-bake-tacos",
+    "twin_reason": "Both are halloumi taco dishes with a sweet-spicy glaze. The tray bake version uses black beans; this one uses charred sweetcorn. Same format, great to alternate."
+  },
+  "alternative_proteins": [
+    "chicken thigh",
+    "pulled pork",
+    "prawns",
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

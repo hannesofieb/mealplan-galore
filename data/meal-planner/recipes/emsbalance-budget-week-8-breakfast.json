@@ -1,0 +1,59 @@
+{
+  "id": "emsbalance-budget-week-8-breakfast",
+  "name": "Lemon Curd Knots",
+  "source_account": "@emsbalance",
+  "source_url": "https://emsbalance.substack.com/p/week-8-babe-on-a-budget",
+  "image": "images/recipes/emsbalance-budget-week-8-breakfast.jpg",
+  "servings": "makes a batch",
+  "time": "20 min",
+  "meal_type": [
+    "breakfast",
+    "snack"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "bake",
+    "sweet",
+    "budget",
+    "hosting",
+    "quick"
+  ],
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [
+      "1 roll puff pastry"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "1 egg or splash of milk (for glaze)"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "lemon curd (generous amount)",
+      "icing sugar (to dust)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 180°C.",
+    "Roll out puff pastry and fold in half to create a crease. Unfold.",
+    "Spread lemon curd generously over one half of the pastry.",
+    "Fold the pastry back over to enclose the curd.",
+    "Cut into strips and twist each strip before wrapping the ends around each other to create a knot shape.",
+    "Lay on a lined baking tray. Brush with beaten egg or a splash of milk.",
+    "Bake for 15–20 minutes until golden brown.",
+    "Dust with icing sugar and serve."
+  ],
+  "bulk_up": null,
+  "bulk_down": null,
+  "storage": "Best eaten fresh and warm.",
+  "notes": "Creator makes these weekly — very simple but very good. Any jam or curd works as a filling. Pastry scraps can be twisted and baked separately. Also great for hosting — looks impressive for very little effort.",
+  "twin": {
+    "twin_id": "emsbalance-budget-week-3-breakfast",
+    "twin_reason": "Both are puff pastry bakes with a sweet filling — hazelnut crème vs lemon curd. Same method, same 15-minute bake time. Make both in the same session for a brunch spread."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "cheesy-chilli-macaroni",
+  "name": "Cheesy Chilli Macaroni",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DVdjC82CsIa/",
+  "image": "images/recipes/cheesy-chilli-macaroni.jpg",
+  "servings": "4",
+  "time": "30-60 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "comfort",
+    "pasta",
+    "meal-prep",
+    "freezer-friendly",
+    "budget",
+    "girl-dinner",
+    "spicy"
+  ],
+  "ingredients": {
+    "protein": [
+      "170g mince",
+      "400g kidney beans in chilli sauce (include the sauce)"
+    ],
+    "grains_and_carbs": [
+      "200g macaroni (dried weight)"
+    ],
+    "vegetables": [
+      "1 red onion (diced)",
+      "1 red pepper (diced)"
+    ],
+    "dairy_and_fats": [
+      "150g mature cheddar (grated)",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic"
+    ],
+    "pantry": [
+      "400g chopped tomatoes",
+      "2 tsp BBQ seasoning",
+      "2 tsp smoked paprika",
+      "1 tsp hot chilli powder",
+      "0.5 tsp cayenne pepper",
+      "1 tbsp BBQ sauce",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Cook macaroni as per packet instructions. Drain and set aside.",
+    "Fry diced red onion and red pepper in olive oil until soft.",
+    "Add minced garlic, BBQ seasoning, smoked paprika, hot chilli powder and cayenne pepper. Cook for 1–2 minutes.",
+    "Add veggie mince and cook through.",
+    "Add chopped tomatoes, kidney beans with all the chilli sauce, and around 100ml water.",
+    "Season with salt, pepper and BBQ sauce. Simmer for 15 minutes, stirring regularly.",
+    "Combine with cooked pasta. Top with a generous layer of grated cheddar.",
+    "Either bake in the oven at 180°C for 20 minutes, or grill for 5 minutes until cheese is golden and bubbling."
+  ],
+  "bulk_up": null,
+  "bulk_down": "Halve all ingredients easily. Freeze the chilli before adding pasta — use leftover kidney beans in quesadillas.",
+  "storage": "Airtight container in fridge. Reheat in microwave until piping hot. Freezer-friendly — freeze the chilli before adding pasta.",
+  "notes": "Include the full chilli sauce from the kidney bean tin — don't drain it. Leftover ciabattas from meal 2 make great garlic bread alongside this. Creator cross-references this with the quesadilla recipe for leftover kidney beans.",
+  "twin": {
+    "twin_id": "gnocchi-bolognese-bake",
+    "twin_reason": "Both are veggie mince-based bakes with a rich tomato sauce, pasta and a melted cheese top. Macaroni chilli vs gnocchi bolognese — same comfort food category, different flavour profile."
+  },
+  "alternative_proteins": [
+    "beef mince",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

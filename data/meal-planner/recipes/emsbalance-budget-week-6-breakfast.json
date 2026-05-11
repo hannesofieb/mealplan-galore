@@ -1,0 +1,53 @@
+{
+  "id": "emsbalance-budget-week-6-breakfast",
+  "name": "Jammy Boiled Eggs & Hot Honey on Sourdough",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DVQm4W8CntI/",
+  "image": "images/recipes/emsbalance-budget-week-6-breakfast.jpg",
+  "servings": "1",
+  "time": "10 min",
+  "meal_type": [
+    "breakfast"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "quick",
+    "budget",
+    "girl-dinner",
+    "ten-minute-baddies"
+  ],
+  "ingredients": {
+    "protein": [
+      "2 eggs"
+    ],
+    "grains_and_carbs": [
+      "sourdough bread (sliced and toasted)"
+    ],
+    "vegetables": [],
+    "dairy_and_fats": [
+      "butter or olive oil (for toast)"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "hot honey (generous drizzle)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Bring water to a boil. Lower eggs in gently and boil for exactly 6 minutes 30 seconds.",
+    "Immediately run under cold water for 30 seconds to 1 minute before peeling.",
+    "Slice and toast sourdough.",
+    "Butter or drizzle with olive oil.",
+    "Place jammy eggs on top, season with salt and pepper and drizzle generously with hot honey."
+  ],
+  "bulk_up": null,
+  "bulk_down": null,
+  "storage": "Best made fresh.",
+  "notes": "6 minutes 30 seconds is the exact timing for a jammy (not gloopy) yolk. Cold water immediately after boiling is essential — stops the cooking and makes peeling much easier. The hot honey and egg combination is the star."
+}

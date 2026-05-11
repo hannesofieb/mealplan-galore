@@ -1,0 +1,74 @@
+{
+  "id": "sausage-gochujang-pasta",
+  "name": "Sausage & Gochujang Pasta",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DW3gDZNK8di/",
+  "image": "images/recipes/sausage-gochujang-pasta.jpg",
+  "servings": "2",
+  "time": "20 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "pasta",
+    "quick",
+    "spicy",
+    "comfort",
+    "budget",
+    "girl-dinner",
+    "ten-minute-baddies"
+  ],
+  "ingredients": {
+    "protein": [
+      "4 sausages (skins removed)"
+    ],
+    "grains_and_carbs": [
+      "150g pasta (dry weight — rigatoni, linguine or spaghetti)"
+    ],
+    "vegetables": [
+      "1 small red onion (diced)"
+    ],
+    "dairy_and_fats": [
+      "1-2 tbsp crème fraîche",
+      "handful mature cheddar (grated)",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "1 tsp chilli flakes"
+    ],
+    "pantry": [
+      "1.5 tbsp gochujang paste",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Cook pasta as per packet instructions. Drain once done, reserving a cup of pasta water.",
+    "Fry diced red onion in olive oil until soft.",
+    "Add de-skinned veggie sausages, breaking down as they cook. Once browned, add minced garlic, chilli flakes and gochujang paste. Mix well.",
+    "Add cooked pasta and a generous splash of pasta water. Turn heat down.",
+    "Stir through crème fraîche, adding more pasta water until at desired consistency.",
+    "Season with salt and black pepper.",
+    "Top with lots of grated cheddar and serve."
+  ],
+  "bulk_up": "More pasta plus garlic bread and tenderstem broccoli on the side.",
+  "bulk_down": null,
+  "storage": "Airtight container in fridge. Reheat in microwave until piping hot.",
+  "notes": "20-minute meal — one of the fastest proper dinners in the dataset. Gochujang gives a deep fermented heat that's different from regular chilli — don't substitute with sriracha if you can avoid it. Creator recommends rigatoni but says linguine or spaghetti would also work well.",
+  "twin": {
+    "twin_id": "creamy-red-pesto-sausage-pasta",
+    "twin_reason": "Both are quick sausage pasta dishes with a creamy element and pasta water sauce method — one pesto-based, one gochujang-based. Same 20–30 minute weeknight energy."
+  },
+  "alternative_proteins": [
+    "bacon lardons",
+    "chicken thigh",
+    "chorizo"
+  ]
+}

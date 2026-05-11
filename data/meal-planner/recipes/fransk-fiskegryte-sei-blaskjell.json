@@ -1,0 +1,84 @@
+{
+  "id": "fransk-fiskegryte-sei-blaskjell",
+  "name": "French Fish Stew with Pollock and Mussels",
+  "original_title": "Fransk fiskegryte med sei og blåskjell",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/fransk-fiskegryte-med-sei-og-blaskjell/",
+  "image": "images/recipes/fransk-fiskegryte-sei-blaskjell.jpg",
+  "servings": "2",
+  "time": "45 min",
+  "meal_type": [
+    "dinner"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "hosting",
+    "french",
+    "gluten-free"
+  ],
+  "scaling_note": "Original serves 4. Scaled to 2 portions. Easily scaled up for hosting.",
+  "method_note": "Full recipe paywalled on Trinesmatblogg.no — visible: 500g seifilet/torskefilet, 500g blåskjell, poteter, godt brød. Method reconstructed from French fish stew / bouillabaisse technique.",
+  "alternative_proteins": [
+    "cod instead of pollock",
+    "salmon",
+    "prawns",
+    "scallops"
+  ],
+  "ingredients": {
+    "protein": [
+      "250g pollock or cod fillet (cut into chunks)",
+      "250g mussels (cleaned, beards removed)"
+    ],
+    "grains_and_carbs": [
+      "2 portions potatoes (optional)",
+      "crusty bread (to serve)"
+    ],
+    "vegetables": [
+      "1 onion (diced)",
+      "2 garlic cloves (minced)",
+      "1 fennel bulb (sliced, optional)",
+      "2 tomatoes (chopped) or 200g tinned",
+      "1 carrot (sliced)",
+      "1 celery stick (sliced)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp olive oil",
+      "aioli (to serve)"
+    ],
+    "aromatics": [
+      "fresh parsley (chopped, to serve)",
+      "juice of 0.5 lemon"
+    ],
+    "pantry": [
+      "200ml fish or vegetable stock",
+      "100ml white wine (or extra stock)",
+      "1 tsp smoked paprika",
+      "0.5 tsp saffron (optional)",
+      "1 bay leaf",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Fry onion in olive oil until soft. Add garlic, carrot and celery. Cook for 3–4 minutes.",
+    "Add paprika, saffron (if using) and bay leaf. Stir for 1 minute.",
+    "Add wine, let it reduce for 1 minute. Add tomatoes, stock and potatoes if using. Simmer for 15 minutes.",
+    "Add fish chunks and cook for 5 minutes. Add mussels and cover. Cook for 3–4 minutes until mussels are open — discard any that don't open.",
+    "Add lemon juice and adjust seasoning.",
+    "Serve in deep bowls with fresh parsley, aioli and crusty bread for dipping."
+  ],
+  "bulk_up": "Double quantities — an impressive hosting dish.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh — seafood doesn't reheat well.",
+  "notes": "Discard any mussels that are cracked before cooking, or that don't open after cooking. Pollock (sei) is a sustainable Norwegian white fish — cod is the closest substitute. Saffron is optional but gives the stew a beautiful golden colour.",
+  "twin": {
+    "twin_id": "roasted-tomato-soup",
+    "twin_reason": "Both are warming, comforting bowls best eaten in autumn and winter with crusty bread for dipping. The fish stew is more complex and seafood-forward; the tomato soup is simpler and vegetarian."
+  }
+}

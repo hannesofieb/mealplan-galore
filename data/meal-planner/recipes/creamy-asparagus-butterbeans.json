@@ -1,0 +1,83 @@
+{
+  "id": "creamy-asparagus-butterbeans",
+  "name": "Creamy Asparagus Butterbeans",
+  "source_account": "@emsbalance",
+  "source_url": "https://emsbalance.substack.com/p/week-8-babe-on-a-budget",
+  "image": "images/recipes/creamy-asparagus-butterbeans.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "gluten-free",
+    "quick",
+    "comfort",
+    "budget",
+    "girl-dinner"
+  ],
+  "alternative_proteins": [
+    "chicken thigh (sliced)",
+    "bacon lardons",
+    "pancetta",
+    "prawns",
+    "beef mince",
+    "lamb mince",
+    "chicken mince"
+  ],
+  "ingredients": {
+    "protein": [
+      "400g butter beans (drained)"
+    ],
+    "grains_and_carbs": [
+      "small baguette baton (to serve)"
+    ],
+    "vegetables": [
+      "100g asparagus tips (cut into thirds)",
+      "handful baby plum tomatoes",
+      "0.5 cup frozen peas (optional)"
+    ],
+    "dairy_and_fats": [
+      "100ml single cream (or double cream or crème fraîche)",
+      "handful feta (to serve)",
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "1 tsp garlic",
+      "juice of 0.5 lemon"
+    ],
+    "pantry": [
+      "150ml veggie stock",
+      "1 tsp dried parsley",
+      "1 red onion (diced)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C. Place baby plum tomatoes in a roasting dish, drizzle with olive oil, season with salt and pepper and roast for 15–20 minutes.",
+    "Fry diced red onion in olive oil until beginning to soften. Add garlic.",
+    "Add drained butter beans and 150ml veggie stock. Mix well.",
+    "Add cream and season with salt, pepper and dried parsley.",
+    "Bring to a simmer. Mash a couple of butterbeans with the back of a fork to help thicken the sauce.",
+    "Add peas (if using) and asparagus. Simmer until veggies are just cooked.",
+    "Stir through the roasted tomatoes.",
+    "Serve with a squeeze of lemon, crumbled feta and crusty baguette."
+  ],
+  "bulk_up": "More butter beans and more veg.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Reheat in microwave until piping hot.",
+  "notes": "Creator describes this as 'summer on a plate'. Asparagus season makes this feel genuinely spring/summer. Single cream works well but crème fraîche gives a slightly tangier result. Mashing a few beans is the key to a thick, velvety sauce without adding flour.",
+  "twin": {
+    "twin_id": "marry-me-butterbean-potato-bowls",
+    "twin_reason": "Both are creamy butterbean dishes with a rich sauce and fresh herb finish. The potato bowls are heartier and more autumnal; this one is lighter and summery with asparagus."
+  }
+}

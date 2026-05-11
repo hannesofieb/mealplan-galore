@@ -1,0 +1,68 @@
+{
+  "id": "makaronigrateng-med-polse",
+  "name": "Macaroni Gratin with Sausage",
+  "original_title": "Makaronigrateng med pølse",
+  "original_language": "Norwegian",
+  "source_account": "@matprat",
+  "source_url": "https://www.matprat.no/oppskrifter/rask/makaronigrateng-med-polse/",
+  "image": "images/recipes/makaronigrateng-med-polse.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "bake"
+  ],
+  "alternative_proteins": [
+    "bacon lardons",
+    "chicken sausages",
+    "vegetarian sausages"
+  ],
+  "ingredients": {
+    "protein": [
+      "3-4 sausages (sliced)"
+    ],
+    "grains_and_carbs": [
+      "150g macaroni or small pasta"
+    ],
+    "vegetables": [
+      "1 onion (diced)"
+    ],
+    "dairy_and_fats": [
+      "200ml milk",
+      "50g grated cheese (cheddar or jarlsberg)",
+      "1 tbsp butter"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "1 tbsp plain flour",
+      "salt & pepper",
+      "breadcrumbs (optional topping)",
+      "ketchup (to serve)"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C.",
+    "Cook macaroni as per packet instructions. Drain.",
+    "Fry sliced sausages and diced onion in butter until lightly browned.",
+    "Make a simple béchamel: melt butter in a pan, add flour and stir for 1 minute. Gradually whisk in milk until smooth and thickened. Season.",
+    "Mix macaroni, sausages and onion with the béchamel. Pour into an ovenproof dish.",
+    "Top with grated cheese and optional breadcrumbs. Bake for 15 minutes until golden and bubbling.",
+    "Serve with ketchup."
+  ],
+  "bulk_up": "Double all quantities — great for meal prep.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Reheat in oven or microwave.",
+  "notes": "A Norwegian childhood classic — makaronigrateng is essentially mac and cheese with sausage. Ketchup is non-negotiable as a condiment. Simple, cheap and deeply comforting."
+}

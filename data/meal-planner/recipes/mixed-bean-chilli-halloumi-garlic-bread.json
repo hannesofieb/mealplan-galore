@@ -1,0 +1,77 @@
+{
+  "id": "mixed-bean-chilli-halloumi-garlic-bread",
+  "name": "Mixed Bean Chilli & Halloumi Stuffed Garlic Bread",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DQrIlD8ioZ8/",
+  "image": "images/recipes/mixed-bean-chilli-halloumi-garlic-bread.jpg",
+  "servings": "4",
+  "time": "30 min",
+  "meal_type": "dinner",
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "comfort",
+    "meal-prep",
+    "freezer-friendly",
+    "budget"
+  ],
+  "ingredients": {
+    "protein": [
+      "400g mixed beans in chilli sauce",
+      "400g kidney beans (drained)",
+      "1 block halloumi (cubed)"
+    ],
+    "grains_and_carbs": [
+      "1 garlic baguette"
+    ],
+    "vegetables": [
+      "1 white onion",
+      "1 red pepper",
+      "150g mushrooms"
+    ],
+    "dairy_and_fats": [
+      "handful mature cheddar (grated)",
+      "1 tbsp skyr yoghurt"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "fresh parsley",
+      "chilli flakes"
+    ],
+    "pantry": [
+      "400g chopped tomatoes",
+      "1 veggie stock cube",
+      "1 tsp chilli powder",
+      "1 tsp smoked paprika",
+      "1 tsp cayenne pepper",
+      "1 tsp BBQ sauce",
+      "1 tsp mixed herbs",
+      "1 tsp instant coffee (optional — or a cube of dark chocolate)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Fry diced onion and red pepper until softening. Add minced garlic and diced mushrooms and continue to cook.",
+    "Season with chilli powder, smoked paprika and cayenne pepper.",
+    "Add mixed beans with chilli sauce (sauce and all), drained kidney beans and chopped tomatoes. Mix well.",
+    "Add stock cube, a splash of boiling water, BBQ sauce, mixed herbs and instant coffee. Season to taste and simmer.",
+    "Meanwhile, cook the garlic baguette as per packet instructions.",
+    "Pan fry halloumi chunks until golden brown.",
+    "Layer the chilli into the garlic bread with halloumi, yoghurt, grated cheddar, fresh parsley, chilli flakes and black pepper."
+  ],
+  "bulk_up": "Cook both baguettes and spread across all 4 portions.",
+  "bulk_down": "Cook one baguette and freeze remaining chilli portions. Save second baguette for another day.",
+  "storage": "Chilli keeps in fridge up to 3 days or freeze. Store bread separately.",
+  "notes": "Instant coffee deepens the chilli flavour — a cube of dark chocolate works equally well. Use the chilli sauce from the mixed bean tin, don't drain it.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "alternative_proteins": [
+    "beef mince",
+    "pulled pork",
+    "chicken thigh"
+  ]
+}

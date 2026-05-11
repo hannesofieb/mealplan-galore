@@ -1,0 +1,81 @@
+{
+  "id": "hoisin-tofu-baguettes",
+  "name": "Hoisin Tofu Baguettes",
+  "source_account": "@roxyandben",
+  "source_url": "https://www.instagram.com/p/DHEOxgZIQO1/",
+  "image": "images/recipes/hoisin-tofu-baguettes.jpg",
+  "servings": "2",
+  "time": "40 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "high-protein",
+    "comfort",
+    "asian-inspired",
+    "girl-dinner",
+    "hosting",
+    "budget"
+  ],
+  "alternative_proteins": [
+    "chicken breast (scored and marinated the same way)",
+    "pork tenderloin (thin slices)"
+  ],
+  "ingredients": {
+    "protein": [
+      "400g extra firm tofu (drained)"
+    ],
+    "grains_and_carbs": [
+      "2 demi baguettes"
+    ],
+    "vegetables": [
+      "1/3 cucumber (thinly sliced)",
+      "1 avocado",
+      "2 handfuls baby spinach",
+      "juice of 0.5 lime (for pickling cucumber)",
+      "2 handfuls roasted peanuts, chopped (optional)"
+    ],
+    "dairy_and_fats": [
+      "3 tbsp vegan mayonnaise"
+    ],
+    "aromatics": [
+      "juice of 0.5 lime (for avocado mash)"
+    ],
+    "pantry": [
+      "1 tbsp tomato purée",
+      "2 tbsp hoisin sauce",
+      "2 tbsp maple syrup",
+      "2 tbsp soy sauce",
+      "2 tsp sesame oil",
+      "2 tbsp water",
+      "2 tsp sriracha sauce",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 200°C fan. Line a baking tray with parchment covering the sides.",
+    "Slice tofu into 4 rectangular pieces. Score each piece in a criss-cross pattern.",
+    "Mix tomato purée, hoisin sauce, maple syrup, soy sauce, sesame oil, black pepper and water. Pour over tofu, pushing sauce into the grooves.",
+    "Bake for 15 minutes. Spoon sauce from tray back over tofu. Bake for a further 20 minutes.",
+    "Meanwhile, toss sliced cucumber with juice of 0.5 lime and a pinch of salt and pepper. Leave to quick-pickle.",
+    "Mash avocado with juice of remaining lime half.",
+    "Mix sriracha and mayo together.",
+    "Slice baguettes lengthways. Spread avocado on the bottom half. Layer spinach, hoisin tofu, pickled cucumber and peanuts. Add sriracha mayo and the top half of the baguette."
+  ],
+  "bulk_up": "Use 2 blocks of tofu and 4 baguettes for 4 portions.",
+  "bulk_down": null,
+  "storage": "Keep components separate. Reheat tofu in oven or air fryer. Assemble fresh.",
+  "notes": "Scoring the tofu before marinating allows the sauce to penetrate deeply — creates a much more flavourful result. Spooning sauce back over at the 15-minute mark is important for the sticky glaze. Vegan as written. Great for hosting — very impressive looking.",
+  "twin": {
+    "twin_id": "sweet-chili-chicken-bao-buns",
+    "twin_reason": "Both are Asian-inspired sticky glazed protein sandwiches — hoisin tofu in a baguette vs sweet chili chicken in a bao bun. Same satisfying handheld format."
+  }
+}

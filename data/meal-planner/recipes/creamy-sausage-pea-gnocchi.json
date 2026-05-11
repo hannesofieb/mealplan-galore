@@ -1,0 +1,80 @@
+{
+  "id": "creamy-sausage-pea-gnocchi",
+  "name": "Creamy Sausage & Pea Gnocchi",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DWyZeTyKqPt/",
+  "image": "images/recipes/creamy-sausage-pea-gnocchi.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "spring",
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "comfort",
+    "quick",
+    "meal-prep",
+    "budget",
+    "girl-dinner"
+  ],
+  "ingredients": {
+    "protein": [
+      "4 sausages (skins removed)"
+    ],
+    "grains_and_carbs": [
+      "250g potato gnocchi"
+    ],
+    "vegetables": [
+      "1 small red onion (diced)",
+      "240ml frozen peas"
+    ],
+    "dairy_and_fats": [
+      "1-2 tbsp crème fraîche",
+      "50g mature cheddar (grated)",
+      "1 tbsp oil"
+    ],
+    "aromatics": [
+      "1 tsp minced garlic",
+      "handful fresh parsley"
+    ],
+    "pantry": [
+      "0.5 veggie stock cube",
+      "100ml water",
+      "0.5 tsp dijon mustard",
+      "1 tsp mixed herbs",
+      "1 tsp dried parsley",
+      "handful crispy fried onions",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 180°C.",
+    "Remove skins from veggie sausages. Fry in olive oil, breaking into smaller pieces until browned.",
+    "Add diced red onion and cook until softened.",
+    "Add frozen peas, minced garlic, mixed herbs, dried parsley, salt and pepper. Mix well.",
+    "Add gnocchi, half a stock cube and around 100ml water. Combine and simmer for 5 minutes.",
+    "Stir through crème fraîche, dijon mustard and fresh parsley.",
+    "Transfer to an oven-proof dish. Top with grated cheddar and crispy fried onions.",
+    "Bake for 5–10 minutes until cheese is melted and onions are extra crispy."
+  ],
+  "bulk_up": "Double the recipe — all ingredients available in the weekly shop to serve 4.",
+  "bulk_down": null,
+  "storage": "Fridge in airtight container. Reheat in microwave until piping hot.",
+  "notes": "Use an oven-proof frying pan if you have one — one pot to wash up. Leftover gnocchi from this recipe can be air-fried until crispy and used in the peri peri rice bake (meal 4).",
+  "twin": {
+    "twin_id": "creamy-boursin-sausage-sprout-pasta",
+    "twin_reason": "Both are creamy sausage dishes with a similar sauce method — crème fraîche loosened with starchy cooking liquid, finished under a grill or in the oven with melted cheese on top."
+  },
+  "alternative_proteins": [
+    "bacon lardons",
+    "chicken thigh (sliced)",
+    "chorizo"
+  ]
+}

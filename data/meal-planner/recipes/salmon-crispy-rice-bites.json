@@ -1,0 +1,80 @@
+{
+  "id": "salmon-crispy-rice-bites",
+  "name": "Salmon Crispy Rice Bites",
+  "source_account": "@picnicdate",
+  "source_url": "https://picnicdate.substack.com/p/salmon-crispy-rice-bites",
+  "image": "images/recipes/salmon-crispy-rice-bites.jpg",
+  "servings": "16 bites (serves 2-4 as a starter)",
+  "time": "2.5 hours (mostly freezer time — active: 40 min)",
+  "meal_type": [
+    "dinner",
+    "snack"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "hosting",
+    "girl-dinner",
+    "asian-inspired",
+    "spicy"
+  ],
+  "alternative_proteins": [
+    "spicy tuna (same method)",
+    "crab (mixed with mayo and sriracha)",
+    "edamame (vegan version)"
+  ],
+  "ingredients": {
+    "protein": [
+      "approximately 450g salmon (skin removed, cubed)"
+    ],
+    "grains_and_carbs": [
+      "480ml sushi rice"
+    ],
+    "vegetables": [
+      "1 avocado (thinly sliced)",
+      "1 jalapeño (thinly sliced)"
+    ],
+    "dairy_and_fats": [
+      "3 tbsp mayo",
+      "neutral oil (for frying rice bites)"
+    ],
+    "aromatics": [
+      "2 tbsp sliced green onion (plus more to top)",
+      "furikake seasoning (to top)"
+    ],
+    "pantry": [
+      "1.5 tbsp rice vinegar",
+      "1.5 tbsp maple syrup, brown rice syrup or honey",
+      "1.25 tsp salt",
+      "1 tbsp olive oil (for salmon)",
+      "garlic powder (for salmon)",
+      "onion powder (for salmon)",
+      "1-2 tbsp sriracha (less for milder, more for spicier)",
+      "soy sauce or coconut aminos (to serve, optional)"
+    ]
+  },
+  "steps": [
+    "Wash 480ml of sushi rice until water runs clear. Cook in 720ml of water — bring to boil, cover, reduce to low, cook 20 minutes. Remove lid and cool 5 minutes.",
+    "Season cooked rice with rice vinegar, maple syrup and salt. Mix well.",
+    "Line an 8x8 inch baking dish with cling film. Spread rice evenly and pat down firmly. Freeze for at least 2 hours.",
+    "In the last 10 minutes of freezing, make the salmon: cube salmon, toss with olive oil, garlic powder and onion powder. Air fry at 200°C for up to 15 minutes until cooked but not browned.",
+    "Transfer cooked salmon to a bowl with mayo, sriracha and sliced green onion. Shred and mix with a fork until combined.",
+    "Remove rice from freezer and slice into 16 squares.",
+    "Fill a medium pan with about 1cm of neutral oil over medium heat. Fry rice squares in batches for 8–10 minutes total until golden brown on each side. Transfer to paper towels to drain.",
+    "Top each rice bite with avocado slices, a spoonful of salmon mixture and a jalapeño slice.",
+    "Top with furikake and more sliced green onion. Serve with soy sauce for dipping."
+  ],
+  "bulk_up": "Double the rice and salmon for 32 bites — perfect for a party.",
+  "bulk_down": null,
+  "storage": "Best eaten immediately — rice bites lose crispness quickly.",
+  "notes": "The freezer step is essential — it binds the sushi rice so it holds its shape during frying. Don't rush this. Creator calls this their favourite recipe to date. The rice can be frozen a day ahead to save time. If rice browns too quickly, reduce heat to medium-low. Furikake is a Japanese seasoning blend (sesame, seaweed, salt) — available in Asian supermarkets and some large supermarkets.",
+  "twin": {
+    "twin_id": "crispy-rice-salad-peanut-dressing",
+    "twin_reason": "Both are crispy rice dishes with bold toppings and an Asian-inspired flavour profile. The rice bites are fried and formed into individual portions for hosting; the salad has baked loose crispy rice tossed through a bowl."
+  }
+}

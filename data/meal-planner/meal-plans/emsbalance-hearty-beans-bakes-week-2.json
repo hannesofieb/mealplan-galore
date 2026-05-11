@@ -1,0 +1,97 @@
+{
+  "id": "emsbalance-hearty-beans-bakes-week-2",
+  "name": "5 Hearty Veggie Dinners: Beans, Bakes & Comfort Food",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DQgX0L6CjZe/",
+  "image": "images/meal-plans/emsbalance-hearty-beans-bakes-week-2.jpg",
+  "season": "all",
+  "tags": ["vegetarian", "budget", "comfort", "meal-prep", "leftovers-for-lunch", "freezer-friendly"],
+  "total_shop_cost": "£35.96 (Sainsbury's, prices vary)",
+  "series": "Babe on a Budget — Episode 2",
+  "notes": "Heavier and more comfort-food coded than week 1. Strong on beans, cheese and baked dishes. Most recipes are very freezer-friendly so good for batch cooking. Creator notes this technically serves 1 person for a full week but easily covers 2 with a few extras added.",
+  "days": {
+    "monday": {
+      "dinner": "cheesy-mushroom-sausage-pot-pie",
+      "lunch": "leftovers"
+    },
+    "tuesday": {
+      "dinner": "marry-me-butterbean-potato-bowls",
+      "lunch": "leftovers"
+    },
+    "wednesday": {
+      "dinner": "mixed-bean-chilli-halloumi-garlic-bread",
+      "lunch": "leftovers"
+    },
+    "thursday": {
+      "dinner": "spinach-ricotta-spaghetti-bake",
+      "lunch": "leftovers"
+    },
+    "friday": {
+      "dinner": "gnocchi-bolognese-bake",
+      "lunch": "leftovers",
+      "note": "Leftover bolognese sauce can be used to make shakshuka — great fridge-raid option"
+    }
+  },
+  "breakfast_options": "emsbalance-budget-week-2-breakfast",
+  "store_cupboard_staples": [
+    "oil",
+    "salt & pepper",
+    "minced garlic",
+    "garlic granules",
+    "smoked paprika",
+    "cayenne pepper",
+    "chilli powder",
+    "chilli flakes",
+    "mixed herbs",
+    "BBQ sauce",
+    "ketchup",
+    "veggie stock",
+    "cornflour",
+    "instant coffee (optional)",
+    "marmite (optional)"
+  ],
+  "shopping_list": {
+    "protein": [
+      "6-8 veggie sausages",
+      "300g veggie mince",
+      "400g tin kidney beans",
+      "400g tin mixed beans in chilli sauce",
+      "570g butter beans",
+      "225g halloumi",
+      "250g ricotta cheese"
+    ],
+    "grains_and_carbs": [
+      "500g gnocchi",
+      "500g spaghetti",
+      "1 tiger bread baton",
+      "2x garlic bread baguettes",
+      "wholewheat biscuit cereal (weetabix)",
+      "400g digestive biscuits",
+      "2kg white potatoes"
+    ],
+    "vegetables": [
+      "white onions (bag)",
+      "2x red peppers",
+      "2x 300g mushrooms",
+      "200g tenderstem broccoli",
+      "200g baby leaf spinach",
+      "1 carrot",
+      "1 lemon",
+      "100g sun-dried tomatoes",
+      "fresh parsley",
+      "fresh basil"
+    ],
+    "dairy_and_fats": [
+      "220g mature cheddar",
+      "300ml crème fraîche",
+      "1kg skyr yoghurt",
+      "1L almond milk"
+    ],
+    "pantry": [
+      "3x 400g tins chopped tomatoes",
+      "200g tomato puree",
+      "wholegrain mustard",
+      "lemon curd"
+    ]
+  }
+}

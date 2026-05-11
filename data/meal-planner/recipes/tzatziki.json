@@ -1,0 +1,68 @@
+{
+  "id": "tzatziki",
+  "name": "Tzatziki",
+  "source_account": "@aliki.carter",
+  "source_url": "https://www.instagram.com/p/DTEHvc2jmKL/",
+  "image": "images/recipes/tzatziki.jpg",
+  "servings": "6-8 as a dip",
+  "time": "15 min + draining time",
+  "meal_type": [
+    "snack",
+    "lunch"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "spring",
+    "summer"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "gluten-free",
+    "hosting",
+    "girl-dinner",
+    "budget",
+    "no-cook",
+    "quick"
+  ],
+  "scaling_note": "Original uses 895g (900g) Greek yoghurt — enough for a party. Scaled to ~4 portions. Scale back up for hosting.",
+  "ingredients": {
+    "protein": [],
+    "grains_and_carbs": [
+      "flatbread or pita (to serve)"
+    ],
+    "vegetables": [
+      "0.5 English cucumber (grated and well-strained)"
+    ],
+    "dairy_and_fats": [
+      "250g full-fat greek yoghurt",
+      "60g sour cream",
+      "0.25 cup olive oil"
+    ],
+    "aromatics": [
+      "1.5 garlic cloves (minced)",
+      "2 tbsp fresh dill (finely chopped)",
+      "juice of 0.5 lemon"
+    ],
+    "pantry": [
+      "0.25 tsp salt",
+      "0.5 tsp black pepper"
+    ]
+  },
+  "steps": [
+    "Grate cucumber and squeeze out as much liquid as possible — wrap in a clean cloth and wring, or press through a sieve.",
+    "Combine greek yoghurt, sour cream, minced garlic, dill, lemon juice, salt and pepper in a bowl.",
+    "Stir in the drained cucumber.",
+    "Drizzle olive oil over the top.",
+    "Refrigerate for at least 30 minutes before serving to let flavours develop.",
+    "Serve with flatbread or pita, or alongside grilled meats."
+  ],
+  "bulk_up": "Scale back to original — 900g yoghurt, full cucumber, 6 garlic cloves, full cup olive oil. Serves 10+.",
+  "bulk_down": "Halve for 2 portions as a small side.",
+  "storage": "Fridge in airtight container for up to 3 days. Stir before serving.",
+  "notes": "Squeezing every drop of liquid from the cucumber is the most important step — otherwise the tzatziki becomes watery. Full-fat yoghurt is essential for the right thick, creamy texture. The olive oil drizzle on top is not just decorative — it adds richness and helps it keep. Great alongside grilled meats, as a dip or as a sauce on the Greek smash wraps.",
+  "twin": {
+    "twin_id": "crispy-greek-smash-wraps",
+    "twin_reason": "The dill yoghurt sauce in the smash wraps is essentially a simpler version of tzatziki. Make a batch of full tzatziki and use it both as a dip and as the wrap sauce."
+  }
+}

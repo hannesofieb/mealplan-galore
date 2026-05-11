@@ -1,0 +1,86 @@
+{
+  "id": "baked-feta-sausage-chickpea-pasta",
+  "name": "Baked Feta, Sausage & Chickpea Pasta",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DSzmkNmCgLQ/",
+  "image": "images/recipes/baked-feta-sausage-chickpea-pasta.jpg",
+  "servings": "5",
+  "time": "30 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "summer",
+    "spring"
+  ],
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "high-fibre",
+    "bake",
+    "meal-prep",
+    "pasta",
+    "budget",
+    "girl-dinner"
+  ],
+  "nutrition_per_portion": {
+    "protein": "29.4g",
+    "fibre": "17.9g",
+    "total_cost": "£6.66 for 5 portions"
+  },
+  "ingredients": {
+    "protein": [
+      "8 sausages",
+      "400g chickpeas (drained)",
+      "200g feta"
+    ],
+    "grains_and_carbs": [
+      "350g pasta shells"
+    ],
+    "vegetables": [
+      "300g baby plum tomatoes",
+      "1 red onion",
+      "1 red pepper"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp olive oil"
+    ],
+    "aromatics": [
+      "fresh basil"
+    ],
+    "pantry": [
+      "2 tsp chilli flakes",
+      "1 tbsp mixed herbs",
+      "2 tsp garlic granules",
+      "2 tsp dried parsley",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Preheat oven to 180°C.",
+    "Place feta block in the middle of a large baking dish. Surround with baby plum tomatoes, red pepper, red onion and chickpeas.",
+    "Remove skins from sausages and roll into small balls. Add to the baking dish.",
+    "Drizzle everything with olive oil and season with chilli flakes, mixed herbs, garlic granules, dried parsley, salt and pepper.",
+    "Bake for 25 minutes.",
+    "Meanwhile cook pasta as per packet instructions. Save 1–480ml of pasta water before draining.",
+    "Once the feta mix is out of the oven, give everything a good mix. Add half the pasta water and stir to create a sauce.",
+    "Add cooked pasta and continue adding pasta water until at desired consistency.",
+    "Stir through fresh basil, top with black pepper and serve."
+  ],
+  "bulk_up": null,
+  "bulk_down": null,
+  "storage": "Fridge in an airtight container. Reheat in microwave.",
+  "notes": "Make the sausage balls smaller than you think — they cook better and distribute more evenly through the pasta. This is a rogue/standalone recipe, not part of a weekly plan. Originally shared as a high-protein lunch prep recipe.",
+  "season_note": "Available year-round — season tags are suggestions only",
+  "twin": {
+    "twin_id": "creamy-sausage-broccoli-pasta",
+    "twin_reason": "Both are sausage-based pasta dishes. The baked feta version adds chickpeas for extra protein and a baked tomato base — a natural upgrade or variation."
+  },
+  "alternative_proteins": [
+    "chorizo",
+    "bacon lardons",
+    "chicken thigh (diced)"
+  ]
+}

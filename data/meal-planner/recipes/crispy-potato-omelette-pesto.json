@@ -1,0 +1,68 @@
+{
+  "id": "crispy-potato-omelette-pesto",
+  "name": "Crispy Potato Omelette with Pesto",
+  "source_account": "@coconutandbliss",
+  "source_url": "https://www.instagram.com/p/DUDAQuvEWVy/",
+  "image": "images/recipes/crispy-potato-omelette-pesto.jpg",
+  "servings": "1",
+  "time": "15 min",
+  "meal_type": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "high-protein",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "ten-minute-baddies"
+  ],
+  "alternative_proteins": [
+    "add bacon lardons between potato layers",
+    "add smoked salmon on top to serve"
+  ],
+  "ingredients": {
+    "protein": [
+      "2-3 eggs"
+    ],
+    "grains_and_carbs": [
+      "1 potato (peeled, sliced very thin)"
+    ],
+    "vegetables": [
+      "2 tbsp chives (finely chopped)"
+    ],
+    "dairy_and_fats": [
+      "1-2 tbsp parmesan (grated)",
+      "olive oil (to drizzle)"
+    ],
+    "aromatics": [],
+    "pantry": [
+      "1 tbsp pesto (any — green or red)"
+    ]
+  },
+  "steps": [
+    "Heat a drizzle of olive oil in a non-stick pan over medium-high heat.",
+    "Peel potato directly into very thin slices straight into the pan. Arrange in an even, overlapping layer.",
+    "Cover and cook for 4–5 minutes until soft underneath and golden on the base.",
+    "Whisk eggs with chives.",
+    "Dollop pesto gently over the potato layer and spread carefully.",
+    "Pour egg mixture over the top.",
+    "Cover and cook until just set.",
+    "Sprinkle with parmesan, fold with a spatula and cook briefly until the cheese melts."
+  ],
+  "bulk_up": "Use 2 potatoes and 4 eggs — serve open-faced for 2 people.",
+  "bulk_down": null,
+  "storage": "Best eaten immediately.",
+  "notes": "Creator gives this 11/10. Slicing the potato directly into the pan ensures it's thin enough to cook through quickly. The pesto layer between potato and egg is what makes this special — don't skip. Green or red pesto both work.",
+  "twin": {
+    "twin_id": "red-pesto-baked-eggs-sourdough",
+    "twin_reason": "Both are egg dishes with pesto as a key flavour — crispy potato omelette vs baked eggs in tomato pesto. Quick pan method vs oven method."
+  }
+}

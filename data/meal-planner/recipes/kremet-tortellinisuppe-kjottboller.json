@@ -1,0 +1,80 @@
+{
+  "id": "kremet-tortellinisuppe-kjottboller",
+  "name": "Creamy Tortellini Soup with Sausage Meatballs",
+  "original_title": "Kremet tortellinisuppe med kjøttboller",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/kremet-tortellinisuppe-med-kjottboller/",
+  "image": "images/recipes/kremet-tortellinisuppe-kjottboller.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "leftover_lunch": true,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "quick",
+    "one-pot",
+    "girl-dinner",
+    "budget",
+    "hosting"
+  ],
+  "alternative_proteins": [
+    "regular Italian meatballs",
+    "chicken sausage meatballs"
+  ],
+  "ingredients": {
+    "protein": [
+      "150g salsiccia (Italian pork sausage, formed into small balls)"
+    ],
+    "grains_and_carbs": [
+      "200g fresh tortellini (any filling)"
+    ],
+    "vegetables": [
+      "0.5 red onion (diced)",
+      "1 carrot (diced)",
+      "1 celery stalk (sliced)",
+      "handful fresh spinach"
+    ],
+    "dairy_and_fats": [
+      "100ml cream",
+      "1 tbsp olive oil",
+      "parmesan (to serve)"
+    ],
+    "aromatics": [
+      "3 garlic cloves (minced)",
+      "fresh basil (to serve)"
+    ],
+    "pantry": [
+      "400g tinned chopped tomatoes",
+      "400ml chicken or vegetable stock",
+      "1 tsp dried oregano",
+      "0.5 tsp chilli flakes",
+      "1 tsp sugar",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Form salsiccia into small meatballs. Fry in olive oil until browned. Remove and set aside.",
+    "In the same pot, fry red onion, carrot and celery until soft. Add garlic, oregano and chilli flakes.",
+    "Add chopped tomatoes, stock and sugar. Bring to a simmer.",
+    "Add tortellini and cook according to packet instructions (usually 3-5 minutes).",
+    "Return meatballs to the soup. Stir in cream and spinach — let wilt.",
+    "Season with salt and pepper. Serve with parmesan and fresh basil."
+  ],
+  "bulk_up": "Double all quantities for 4 portions.",
+  "bulk_down": null,
+  "storage": "Fridge 2 days — tortellini absorbs liquid. Add stock when reheating.",
+  "notes": "Fresh tortellini goes directly into the soup to cook — no separate boiling needed. The salsiccia meatballs are key — the Italian seasoning in the sausage does a lot of flavour work.",
+  "twin": {
+    "twin_id": "one-pot-pasta-kjottboller",
+    "twin_reason": "Both are Trine's Italian one-pot soups with sausage/meatball protein and pasta cooked directly in the tomato broth — fusilli pasta vs tortellini."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "one-bowl-tuna-chilli-crunch-salad",
+  "name": "One Bowl Tuna Chilli Crunch Salad",
+  "source_account": "@emthenutritionist",
+  "source_url": "https://www.instagram.com/p/DN3bQUNUB6w/",
+  "image": "images/recipes/one-bowl-tuna-chilli-crunch-salad.jpg",
+  "servings": "1",
+  "time": "5 min",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "high-protein",
+    "gluten-free",
+    "quick",
+    "girl-dinner",
+    "budget",
+    "no-cook",
+    "ten-minute-baddies"
+  ],
+  "alternative_proteins": [
+    "salmon (tinned)",
+    "chicken breast (shredded)",
+    "edamame (vegan)",
+    "hard-boiled egg"
+  ],
+  "ingredients": {
+    "protein": [
+      "1 tin tuna (drained)",
+      "2 heaped tbsp chickpeas (drained)"
+    ],
+    "grains_and_carbs": [],
+    "vegetables": [
+      "0.5 cucumber (thinly sliced)",
+      "handful radishes (thinly sliced)",
+      "1 large spring onion (finely diced)",
+      "0.5 medium avocado (diced)",
+      "handful coriander (chopped, optional)"
+    ],
+    "dairy_and_fats": [
+      "1 tsp toasted sesame oil"
+    ],
+    "aromatics": [
+      "1 tbsp garlic ginger paste",
+      "juice of 0.5 lime"
+    ],
+    "pantry": [
+      "1 tbsp yoghurt",
+      "1 tbsp soy sauce",
+      "chilli flakes (optional)",
+      "crispy chilli oil (optional)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Add all ingredients to a large bowl.",
+    "Toss well until everything is coated in the dressing.",
+    "Season with salt and pepper to taste.",
+    "Top with chilli flakes or crispy chilli oil if desired."
+  ],
+  "bulk_up": "Add more tuna and more veg — scales easily.",
+  "bulk_down": null,
+  "storage": "Best eaten immediately — avocado browns quickly.",
+  "notes": "Everything goes in one bowl — no separate dressing required. The yoghurt, soy sauce, garlic ginger paste and sesame oil combine as you toss. Genuinely 5 minutes. Creator estimates approx 390 kcal and 33g protein per serving.",
+  "twin": {
+    "twin_id": "red-pesto-chickpeas-jammy-eggs-feta",
+    "twin_reason": "Both are quick high-protein single-serve bowl meals with chickpeas as a supporting ingredient — one tuna-based, one egg-based. Both done in under 10 minutes."
+  }
+}

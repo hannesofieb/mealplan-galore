@@ -1,0 +1,79 @@
+{
+  "id": "cheesy-smashed-black-bean-quesadillas",
+  "name": "Cheesy Smashed Black Bean Quesadillas",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DUF-SQ8DLn3/",
+  "image": "images/recipes/cheesy-smashed-black-bean-quesadillas.jpg",
+  "servings": "1-2",
+  "time": "10 min",
+  "meal_type": [
+    "dinner",
+    "lunch",
+    "snack"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "all"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "vegetarian",
+    "vegan-adaptable",
+    "quick",
+    "girl-dinner",
+    "hosting",
+    "budget",
+    "flexible",
+    "ten-minute-baddies"
+  ],
+  "series": "Ten Minute Baddies — EP 2",
+  "flexibility_note": "Very loose recipe — the beans carry all the flavour so go light on spice. Could be made with just salt if that's all you have. Fillings and toppings are fully flexible.",
+  "ingredients": {
+    "protein": [
+      "400g black beans (drained, or half a jar)"
+    ],
+    "grains_and_carbs": [
+      "mini tortillas (as many as needed)"
+    ],
+    "vegetables": [
+      "lettuce (optional)",
+      "tomatoes (optional)",
+      "red onion (optional)",
+      "sweetcorn (optional)"
+    ],
+    "dairy_and_fats": [
+      "handful grated cheese",
+      "sour cream or spicy mayo (to serve)",
+      "olive oil (for frying)"
+    ],
+    "aromatics": [
+      "lemon juice (splash)"
+    ],
+    "pantry": [
+      "smoked paprika (light sprinkle)",
+      "ground cumin (light sprinkle)",
+      "cayenne pepper (light sprinkle)",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Mix drained black beans with a little olive oil, salt, smoked paprika, ground cumin, cayenne pepper and a splash of lemon juice. Go light on the spice — the beans have a lot of natural flavour.",
+    "Mash the beans roughly.",
+    "Spread the mashed beans over mini tortillas and cover one half with grated cheese.",
+    "Fold in half and fry in olive oil until crispy and golden on both sides.",
+    "Serve with optional lettuce, tomatoes, red onion, sweetcorn and sour cream or spicy mayo."
+  ],
+  "bulk_up": "Make more tortillas — the bean mix stretches easily.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh and crispy.",
+  "notes": "Could be made with just a sprinkle of salt if that is all you have — the beans carry the flavour. Great fridge/freezer clear-out recipe. Skip the cheese for a vegan version.",
+  "alternative_proteins": [
+    "pulled chicken",
+    "beef mince",
+    "chorizo",
+    "lamb mince",
+    "pork mince",
+    "chicken mince",
+    "turkey mince"
+  ]
+}

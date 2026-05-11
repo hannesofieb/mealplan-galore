@@ -1,0 +1,94 @@
+{
+  "id": "emsbalance-spicy-global-flavours-week-4",
+  "name": "5 Veggie Dinners: Harissa, Piri Piri, Teriyaki & Hot Honey",
+  "source_account": "@emsbalance",
+  "source_url": "https://www.instagram.com/p/DTIMZW3iuUr/",
+  "image": "images/meal-plans/emsbalance-spicy-global-flavours-week-4.jpg",
+  "season": ["all"],
+  "tags": ["vegetarian", "budget", "spicy", "global-flavours", "meal-prep", "leftovers-for-lunch", "girl-dinner"],
+  "total_shop_cost": "£35.80 (Sainsbury's, prices vary)",
+  "series": "Babe on a Budget — Episode 4",
+  "notes": "Most flavour-diverse week so far — harissa, piri peri, teriyaki and hot honey all feature. Meals 4 and 5 are intentionally linked: leftover flatbreads from meal 4 become garlic flatbreads for meal 5. Creator recommends making meal 1 (harissa paneer tray bake) towards the end of the week so the paneer stays fresh.",
+  "days": {
+    "monday": {
+      "dinner": "creamy-sausage-broccoli-pasta",
+      "lunch": "leftovers"
+    },
+    "tuesday": {
+      "dinner": "teriyaki-tofu-noodle-bowls",
+      "lunch": "leftovers"
+    },
+    "wednesday": {
+      "dinner": "piri-piri-nandos-flatbreads",
+      "lunch": "leftovers",
+      "note": "Save leftover flatbreads for meal 5"
+    },
+    "thursday": {
+      "dinner": "hot-honey-harissa-pasta",
+      "lunch": "leftovers",
+      "note": "Uses leftover flatbreads from Wednesday as garlic bread side"
+    },
+    "friday": {
+      "dinner": "harissa-paneer-sweet-potato-tray-bake",
+      "lunch": "leftovers",
+      "note": "Made last to keep paneer as fresh as possible"
+    }
+  },
+  "breakfast_options": "emsbalance-budget-week-4-breakfast",
+  "store_cupboard_staples": [
+    "oil",
+    "salt & pepper",
+    "chilli flakes",
+    "dried parsley",
+    "smoked paprika",
+    "lemon juice",
+    "minced garlic",
+    "mixed herbs",
+    "cornflour",
+    "sesame seeds",
+    "hot chilli powder",
+    "onion granules",
+    "cinnamon",
+    "chilli jam (optional)",
+    "frozen peas (optional)"
+  ],
+  "shopping_list": {
+    "protein": [
+      "200g paneer",
+      "300g super firm tofu",
+      "225g halloumi",
+      "400g chickpeas (tin)",
+      "6-8 veggie sausages",
+      "12 eggs"
+    ],
+    "grains_and_carbs": [
+      "1.25kg sweet potatoes",
+      "500g pasta",
+      "medium noodles (4 nests)",
+      "greek style flatbreads"
+    ],
+    "vegetables": [
+      "3 red onions",
+      "600g mixed peppers",
+      "325g baby plum tomatoes",
+      "1 loose broccoli",
+      "200g tenderstem broccoli",
+      "250g pak choi",
+      "little gem lettuce"
+    ],
+    "dairy_and_fats": [
+      "220g mature cheddar",
+      "200g soft cream cheese",
+      "500g greek style natural yoghurt",
+      "1 pint milk"
+    ],
+    "pantry": [
+      "harissa paste",
+      "nando's peri peri sauce",
+      "teriyaki sauce",
+      "tomato paste",
+      "runny honey",
+      "dried mint"
+    ]
+  }
+}

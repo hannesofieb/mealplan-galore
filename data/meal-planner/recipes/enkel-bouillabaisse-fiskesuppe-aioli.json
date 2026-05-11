@@ -1,0 +1,79 @@
+{
+  "id": "enkel-bouillabaisse-fiskesuppe-aioli",
+  "name": "Easy Bouillabaisse — French Fish Soup with Aioli",
+  "original_title": "Enkel bouillabaisse – fransk fiskesuppe med aioli",
+  "original_language": "Norwegian",
+  "source_account": "@trinesmatblogg",
+  "source_url": "https://trinesmatblogg.no/recipe/enkel-bouillabaisse-fransk-fiskesuppe-med-aioli/",
+  "image": "images/recipes/enkel-bouillabaisse-fiskesuppe-aioli.jpg",
+  "servings": "2",
+  "time": "30 min",
+  "meal_type": [
+    "dinner"
+  ],
+  "leftover_lunch": false,
+  "season": [
+    "autumn",
+    "winter"
+  ],
+  "season_note": "Available year-round — season tags are suggestions only",
+  "tags": [
+    "comfort",
+    "hosting",
+    "french",
+    "gluten-free"
+  ],
+  "alternative_proteins": [
+    "mussels or clams (add with the fish)",
+    "prawns",
+    "mixed seafood"
+  ],
+  "ingredients": {
+    "protein": [
+      "300g white fish fillet (cod, pollock or similar, cut into chunks)"
+    ],
+    "grains_and_carbs": [
+      "crusty bread (to serve)"
+    ],
+    "vegetables": [
+      "1 yellow or white onion (finely diced)",
+      "2 garlic cloves (minced)",
+      "1 fennel bulb (sliced)",
+      "400g tinned chopped tomatoes",
+      "1 carrot (diced)"
+    ],
+    "dairy_and_fats": [
+      "1 tbsp olive oil",
+      "aioli (to serve — shop-bought or homemade)"
+    ],
+    "aromatics": [
+      "fresh parsley (to serve)",
+      "juice of 0.5 lemon"
+    ],
+    "pantry": [
+      "200ml fish or vegetable stock",
+      "100ml white wine (or extra stock)",
+      "0.5 tsp saffron (optional)",
+      "1 bay leaf",
+      "1 tsp smoked paprika",
+      "salt & pepper"
+    ]
+  },
+  "steps": [
+    "Heat olive oil in a large pot. Fry onion until soft, about 5 minutes.",
+    "Add garlic, fennel and carrot. Cook for 3-4 minutes.",
+    "Add paprika, saffron (if using) and bay leaf. Stir for 1 minute.",
+    "Add white wine and let reduce for 1 minute. Add chopped tomatoes and stock.",
+    "Simmer for 15 minutes until vegetables are tender.",
+    "Add fish chunks and cook for 5-6 minutes until just cooked through.",
+    "Add lemon juice and season. Serve with aioli, fresh parsley and crusty bread for dipping."
+  ],
+  "bulk_up": "Double quantities — an impressive hosting dish.",
+  "bulk_down": null,
+  "storage": "Best eaten fresh — fish doesn't keep well. Soup base (without fish) keeps 2 days.",
+  "notes": "An easier home version of the classic Provençal fish soup. Fennel is traditional and adds a subtle anise flavour — don't skip it if you can find it. A dollop of aioli stirred into the bowl is the finishing touch.",
+  "twin": {
+    "twin_id": "fransk-fiskegryte-sei-blaskjell",
+    "twin_reason": "Both are French-inspired fish soups from Trine. The fish stew has mussels and a more complex base; this bouillabaisse is simpler and faster with a single fish and aioli accompaniment."
+  }
+}
